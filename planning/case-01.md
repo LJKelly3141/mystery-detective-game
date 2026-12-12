@@ -28,9 +28,10 @@ The author needs a world in their head they can walk around in, whatever ends up
 - The detective has a personal, emotional connection to the victim. That makes the murder feel heinous to the player even though, in the grand scheme, others don't treat it as the main point. That gap is a source of tension.
 - The detective is impeded twice over: by the murderer, and by the governments involved, who want to protect the secret more than they want the murder solved.
 
-### Era options under discussion
+### Era
 
-- **Postwar (1946 to 1949):** theft of atomic secrets or similar.
-- **Wartime:** theft of something like the Allied D-Day landing plans. Dramatic irony: the player knows what D-Day means and what it would have meant to the Germans; the characters only know something was stolen.
+**Decided:** wartime. The secret is the Allied D-Day landing plans. Dramatic irony: the player knows what D-Day means and what it would have meant to the Germans; the characters only know something was stolen. The invasion date works as a ticking clock the player can see and the characters can't. That points to the months before June 1944 (exact date still open).
+
+**Considered and set aside:** postwar (1946 to 1949) atomic secrets. Murkier, but a modern player already knows how that story ended.
 
 **Parked for a later case:** a 1940s setting with technology slipped in through time travel. Too ambitious for a first case.
