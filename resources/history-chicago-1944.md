@@ -42,6 +42,15 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - **Not found:** any written rule requiring agents to report dating or relationships. The culture alone gives an agent reason to keep his private life out of the office.
 - **A real case on point:** in 1942 the FBI investigated Inga Arvad, a Danish journalist suspected of being a Nazi spy, who was romantically involved with a young Navy officer, John F. Kennedy. (Wikipedia, Inga Arvad) A government man romantically tied to a suspected spy was a real wartime scandal.
 
+## German-Americans in Chicago
+
+- **Immigration peaked in the 1880s** (sources vary between the early 1880s and 1890). Most of Chicago's German arrivals in the 1880s and 1890s came from rural northeast Germany: Mecklenburg, Pomerania, Prussia. (Wikipedia, Germans in Chicago; Encyclopedia of Chicago)
+- **The German-born population of Chicago peaked in 1914** at 191,168, then declined. (Wikipedia, Germans in Chicago)
+- **In 1930, German ancestry was the largest European ethnic group in Chicago.** (Wikipedia, Germans in Chicago)
+- **The 1924 Immigration Act** capped German immigration at 25,957 visas a year; demand was about double. (USHMM; Migration Policy Institute)
+- **Enemy aliens:** German citizens living in the U.S. were enemy aliens in wartime. About 315,000 Germans were registered as aliens in 1940. From 1942, enemy aliens 14 and older had to register and carry identity certificates. About 11,500 people of German ancestry were interned during the war, some of them U.S. citizens. **Most German-born civilians in the U.S. had already become citizens by 1941.** (NPS; Densho; National Archives)
+- **What this means for a Chicago woman in her early 20s in 1944:** most likely her family came in the great wave of the 1880s, so her parents were American-born children of immigrants, keeping the German name, church, clubs and some of the language. Next most likely: parents who came as children before 1914 and naturalized. Least likely: parents still German citizens.
+
 ## 4-F men on the home front
 
 - 4-F meant unfit for service on physical, mental or moral grounds; the military rejected these men entirely. Nearly half of the men examined did not make the cut. (National Park Service)
@@ -56,6 +65,13 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - [J. Edgar Hoover (History.com)](https://www.history.com/topics/us-government/j-edgar-hoover)
 - [Dillinger and the rise of the FBI (PBS American Experience)](https://www.pbs.org/wgbh/americanexperience/features/dillinger-rise-fbi/)
 - [Inga Arvad (Wikipedia)](https://en.wikipedia.org/wiki/Inga_Arvad)
+- [Germans in Chicago (Wikipedia)](https://en.wikipedia.org/wiki/Germans_in_Chicago)
+- [Germans (Encyclopedia of Chicago)](https://encyclopedia.chicagohistory.org/pages/512.html)
+- [How many refugees came to the U.S. 1933-1945 (USHMM)](https://www.ushmm.org/information/exhibitions/online-exhibitions/americans-and-the-holocaust/how-many-refugees-came-to-the-united-states-from-1933-1945)
+- [The 1924 U.S. Immigration Act (Migration Policy Institute)](https://migrationpolicy.org/article/1924-us-immigration-act-history)
+- [WWII Home Front: Incarceration and Martial Law (NPS)](https://www.nps.gov/articles/000/wwii-home-front-incarceration-and-martial-law.htm)
+- [German and Italian detainees (Densho)](https://encyclopedia.densho.org/German%20and%20Italian%20detainees/)
+- [WWII Enemy Alien Control Program (National Archives)](https://www.archives.gov/research/immigration/enemy-aliens/ww2)
 - [Unfit for Service (National Park Service)](https://www.nps.gov/articles/000/unfit-for-service-physical-fitness-and-civic-obligation-in-world-war-ii.htm)
 - [Disability and the WWII Home Front (National Park Service)](https://www.nps.gov/articles/000/disability-and-the-world-war-ii-home-front-introduction.htm)
 - [Smith, 4-F: The Forgotten Unfit (TWU thesis)](https://twu-ir.tdl.org/handle/11274/325)
