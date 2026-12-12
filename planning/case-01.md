@@ -83,6 +83,7 @@ Ideas to develop (not decided):
 - The frame is so complete that whatever she says, nobody will believe her, because everyone believes she was the spy.
 - The spy gets away clean (keeps cover); the frame is meant to close the case.
 
+- **He is not alone. A small spy ring operates out of a safe house, and that is where Greta is held.** This was a crime of opportunity, so the ring is improvising, and improvising means mistakes, which give Tom a way to find them.
 - **The spy's background:** a planted agent. He lived in America for years, went back to Germany in the 1930s, was trained by German military intelligence in Hamburg, and was sent back before the war with a genuine American accent, real or well-made papers, and orders to get a government job and wait. This matches how the Abwehr actually recruited (see `resources/history-chicago-1944.md`). Irony: after 1941 the FBI believed no major German network remained hidden in America.
 - **Getting the papers out:** the spy photographs the papers down to **microdots and hides them in a painting**, sent to Buenos Aires for the onward route to Spain or Portugal and Germany. **It is an amateur painting with no value**, sent to a person because it was made for them: a personal gift, not art-trade goods. (Changed from shipping through the art trade. A falcon statue was considered and rejected as too on the nose.)
 - **It is Greta's drawing portfolio**, pencil or ink drawings, not a painting. She draws as a hobby and **kept the portfolio at her desk at the post office.** The spy steals it from her work area, hides the microdots in it, and sends it addressed in her name, so if it is ever found it convicts her. (Changed from a painting.)
@@ -121,6 +122,8 @@ What history suggests could plausibly have been in them (inference, not record):
 - To check: 1940s Army induction medical standards for an old lung wound.
 - To check: how next of kin learned of a death in 1944 (believed to be a War Department telegram), and where Ernest serves and dies (spring 1944: Italy, the Pacific, or the air war over Europe).
 - How does the spy plan to finish the frame without killing her?
+- What is on the loose portfolio page Tom finds? (Options: microdots on it; a drawing that is itself a clue; something the spy left on it. Can wait for step 3.)
+- The spy ring: how many, who, what the safe house is, and what mistakes they make.
 - Who else knows about the two of them?
 - The missing woman: time at the post office.
 - All characters are fictional; no real people (other than background historical figures) in the cast.
