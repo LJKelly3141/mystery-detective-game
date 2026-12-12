@@ -44,17 +44,38 @@ The author needs a world in their head they can walk around in, whatever ends up
 - Some of the papers go missing.
 - So does one of the young postal workers who saw them.
 - The missing postal worker is falsely accused of espionage.
-- The detective is the postal worker's brother, trying to find them and clear their name.
+- The detective is the missing worker's fiancé, trying to find her and clear her name. (Changed from the brother.)
 - What the missing papers contain may be unknown to the detective, which makes the case hard to investigate. Part of the hook.
 
 **Change from earlier idea:** the surface crime is now a disappearance rather than a murder. The brother relationship supplies the emotional connection.
 
 **Logan's preference:** he doesn't like killing anybody, so he would rather not write a murder mystery. The puzzle this raises: why would a spy who took the papers keep the witness alive?
 
+### The spy and the frame
+
+**Plot hole Logan raised:** the papers reached Chicago by accident. Nobody planned it, so how is a spy there, and how do they find out?
+
+**Decided:**
+- The spy is a **sleeper**, already in place for some other purpose. They see the chance and take it. Afterward they keep their cover and carry on, so the asset is not lost.
+- The spy takes the young woman and **keeps her alive as long as possible, until the papers are out of the country.** Then the spy finishes the frame.
+- The frame is so complete that whatever she says, nobody will believe her, because everyone believes she was the spy.
+- The spy gets away clean (keeps cover); the frame is meant to close the case.
+
+**Considered and dropped:** the missing worker escaping and hiding.
+
+### The detective and the missing woman
+
+**Decided:**
+- **The detective (player):** a young man, some kind of detective (type still open). Classified 4-F because of a disability: a significant limp, walks with a cane, but mobile enough to investigate. He feels guilty for not being at the war.
+- **The missing woman:** a young postal worker who saw the papers. His fiancée.
+- **His arc:** internal redemption. By finding her and stopping the German plot, he contributes to the war effort in some small way. A tortured noir detective.
+
 **Open questions:**
-- What really happened to the missing postal worker?
+- Where does the sleeper work, and how do they learn about the open envelope?
+- How does the spy plan to finish the frame without killing her?
 - What exactly is in the missing papers, and who knows?
-- Who is the detective (police, private eye, someone else)?
+- What kind of detective is he (police, private eye, insurance investigator, something else)?
+- All characters are fictional; no real people (other than background historical figures) in the cast.
 
 **Considered and set aside:** postwar (1946 to 1949) atomic secrets. Murkier, but a modern player already knows how that story ended.
 
