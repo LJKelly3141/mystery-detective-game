@@ -83,6 +83,7 @@ Ideas to develop (not decided):
 - The frame is so complete that whatever she says, nobody will believe her, because everyone believes she was the spy.
 - The spy gets away clean (keeps cover); the frame is meant to close the case.
 
+- **The spy's background:** a planted agent. He lived in America for years, went back to Germany in the 1930s, was trained by German military intelligence in Hamburg, and was sent back before the war with a genuine American accent, real or well-made papers, and orders to get a government job and wait. This matches how the Abwehr actually recruited (see `resources/history-chicago-1944.md`). Irony: after 1941 the FBI believed no major German network remained hidden in America.
 - **The sleeper is a postal inspector**, recently appointed amid the wartime turnover in the Inspection Service (see `resources/history-chicago-1944.md`). Inspectors would be first on the scene, so he can take papers, steer the early investigation and plant the frame from inside.
 
 **Considered and dropped:** the missing worker escaping and hiding.
