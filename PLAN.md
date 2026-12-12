@@ -1,0 +1,32 @@
+# Plan: First Case
+
+We are planning the story, not writing it. The story itself is told in play. Each step works by raising questions and recording the answers.
+
+## Steps
+
+1. **The crime.** The fixed narrative: everything that happened before the detective arrives, which is in the past from the player's point of view. Most of the world building happens here: where and when we are, the victim, the culprit, motive, means and opportunity, the cover-up, and the true timeline.
+2. **The cast.** About five suspects plus witnesses, first as short outlines (who they are, what they hide, where they really were), then as full character sheets.
+3. **The proof chain and clues.** Each link the player must prove, with at least three clues for each, plus the red herrings and the evidence that clears each one.
+4. **The world.** Scene descriptions for each venue and object sheets for each important object, with the clues placed in them.
+5. **Chapters.** What starts each chapter, what happens during it, and any later events such as a second crime.
+6. **Opening, hints and endings.** The first scene, the hint ladder, and what happens after a wrong accusation.
+7. **Consistency check.** Every sheet checked against the true timeline and the checklist in `resources/WRITING_GUIDE.md`.
+8. **Playtest.** Name the repo, push it to GitHub, set up the Claude Project, play it, and fix what breaks.
+9. **Polish.** Revise, then decide whether to make the repo public.
+
+## Status
+
+- [ ] 1. The crime (in progress)
+- [ ] 2. The cast
+- [ ] 3. The proof chain and clues
+- [ ] 4. The world
+- [ ] 5. Chapters
+- [ ] 6. Opening, hints and endings
+- [ ] 7. Consistency check
+- [ ] 8. Playtest
+- [ ] 9. Polish
+
+## Open decisions
+
+- Repo name (needed before pushing to GitHub)
+- Case name (needed for the folder under `cases/`)
