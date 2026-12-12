@@ -70,13 +70,13 @@ The author needs a world in their head they can walk around in, whatever ends up
 **Decided:**
 - **The detective (player):** a young man, some kind of detective (type still open). Classified 4-F because of a disability: a significant limp, walks with a cane, but mobile enough to investigate. He feels guilty for not being at the war.
 - **The missing woman:** a young postal worker who saw the papers. His fiancée.
+- **He is an FBI agent, hired before the war.** The fiancée is a civilian, so the case is the FBI's, and the Army's claim on the papers puts him in direct conflict with Army intelligence. As her fiancé he is ordered off the case (and may himself fall under suspicion), and investigates anyway, risking his badge. (Decided; see `resources/history-chicago-1944.md` for FBI hiring standards.)
 - **His arc:** internal redemption. By finding her and stopping the German plot, he contributes to the war effort in some small way. A tortured noir detective.
 
 **Open questions:**
-- Should the detective be an FBI agent? (Logan's idea: sharpens the clash with Army intelligence.)
+- Does he still need the limp, now that he is an FBI agent?
 - How does the spy plan to finish the frame without killing her?
 - What exactly is in the missing papers, and who knows?
-- What kind of detective is he (police, private eye, insurance investigator, something else)?
 - All characters are fictional; no real people (other than background historical figures) in the cast.
 
 **Considered and set aside:** postwar (1946 to 1949) atomic secrets. Murkier, but a modern player already knows how that story ended.
