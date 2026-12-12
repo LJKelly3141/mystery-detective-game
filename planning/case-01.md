@@ -22,4 +22,15 @@ The author needs a world in their head they can walk around in, whatever ends up
 
 **Decided:** 1940s noir with a gumshoe detective, built around espionage. Inspiration: the stolen-secret-plans setup of Conan Doyle's "The Adventure of the Bruce-Partington Plans." The plot itself will be original.
 
+### The shape of the crime (Logan's idea, works in either era)
+
+- On the surface, a murder. Underneath, the real crime is espionage, and the motive slowly becomes clear.
+- The detective has a personal, emotional connection to the victim. That makes the murder feel heinous to the player even though, in the grand scheme, others don't treat it as the main point. That gap is a source of tension.
+- The detective is impeded twice over: by the murderer, and by the governments involved, who want to protect the secret more than they want the murder solved.
+
+### Era options under discussion
+
+- **Postwar (1946 to 1949):** theft of atomic secrets or similar.
+- **Wartime:** theft of something like the Allied D-Day landing plans. Dramatic irony: the player knows what D-Day means and what it would have meant to the Germans; the characters only know something was stolen.
+
 **Parked for a later case:** a 1940s setting with technology slipped in through time travel. Too ambitious for a first case.
