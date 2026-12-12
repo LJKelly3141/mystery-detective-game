@@ -10,6 +10,7 @@ The truth of every case is written in advance, so Claude cannot change who did i
 GAME_MASTER.md          Rules Claude follows as game master
 templates/              Blank sheets for writing a new case
 resources/              Writing guide and reference material
+planning/               Working notes from planning each case
 cases/<case-name>/
   master.md             Crime, true timeline, chapters, solution, proof chain
   characters/           One sheet per character
