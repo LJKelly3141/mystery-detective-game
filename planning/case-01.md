@@ -65,6 +65,12 @@ The author needs a world in their head they can walk around in, whatever ends up
 
 **Considered and dropped:** the missing worker escaping and hiding.
 
+### The missing papers
+
+**Decided:** stay close to the history. The record says only "secret documents dealing with phases of the OVERLORD operation" (Pogue), and even Washington and London scrambled to learn what had been exposed. In the game, the most anyone will admit is that they are plans sensitive to the war effort, and the detective may have to fight to get even that much. We don't need to pin down more than the history does.
+
+What history suggests could plausibly have been in them (inference, not record): the sender worked at Headquarters, ETOUSA, the U.S. Army's headquarters in London, so the papers may have been the kind of thing that office handled, such as troop, equipment or shipping plans for a phase of the operation. Papers that named the target area or the date would have been BIGOT papers, the most tightly held of all.
+
 ### The detective and the missing woman
 
 **Decided:**
@@ -78,7 +84,6 @@ The author needs a world in their head they can walk around in, whatever ends up
 - To check: 1940s Army induction medical standards for an old lung wound.
 - To check: how next of kin learned of a death in 1944 (believed to be a War Department telegram), and where Fred serves and dies (spring 1944: Italy, the Pacific, or the air war over Europe).
 - How does the spy plan to finish the frame without killing her?
-- What exactly is in the missing papers, and who knows?
 - All characters are fictional; no real people (other than background historical figures) in the cast.
 
 **Considered and set aside:** postwar (1946 to 1949) atomic secrets. Murkier, but a modern player already knows how that story ended.
