@@ -49,6 +49,8 @@ The author needs a world in their head they can walk around in, whatever ends up
 
 **Change from earlier idea:** the surface crime is now a disappearance rather than a murder. The brother relationship supplies the emotional connection.
 
+**Logan's preference:** he doesn't like killing anybody, so he would rather not write a murder mystery. The puzzle this raises: why would a spy who took the papers keep the witness alive?
+
 **Open questions:**
 - What really happened to the missing postal worker?
 - What exactly is in the missing papers, and who knows?
