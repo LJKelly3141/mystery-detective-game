@@ -28,6 +28,20 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - Takeaway: German agents in the U.S. blended into ordinary jobs and communities, and Chicago had a real wartime espionage case.
 - Care point: the real spy cases also brought suspicion on loyal German-Americans. Our story should not paint a whole community as suspect.
 
+## The Chicago Main Post Office
+
+- Built 1921, greatly expanded 1932 to 1934. In the 1930s it was billed as the largest post office in the world, with well over two million square feet; for much of the century, the largest postal distribution center in the world. Now renovated as offices. (Chicago Architecture Center; Wikipedia; Chicago landmark designation report)
+- Staff numbers in sources conflict (4,000 to 28,000) and none is clearly for 1944.
+- Women in the wartime Post Office: women held more than 17,500 of 42,680 postmaster jobs by 1943; women returned to city letter carrying during the war, and a Chicago woman collecting mail in December 1944 was described as the first woman carrier there since World War I. (USPS history) Not yet found: figures for women clerks in Chicago in 1944.
+
+## Damaged and registered mail rules (Postal Laws and Regulations, 1940 edition)
+
+- A postal employee who receives a registered item in bad condition must examine it and **note the facts on the envelope or wrapper and in the records, over his signature**. (PL&R 1940)
+- A damaged registered letter is **rewrapped**, with a split "bad order" or penalty envelope pasted over it. Damaged parcels get a "Bad order" tag, or a Form 5257 when one is missing. (PL&R 1940)
+- Postmasters must **report every complaint or known instance of loss, rifling or damage**. (PL&R 1940)
+- So a damaged secret envelope leaves a paper trail: who found it, who wrote it up, who rewrapped it, who reported it. Whoever signed last before pages went missing is the obvious suspect.
+- Not yet verified: whether the real envelope was sent registered or ordinary mail.
+
 ## The FBI in wartime: agents, standards, the draft
 
 - **Hiring standards:** Hoover ordered background checks, interviews and physical testing for new agent applicants, and required legal or accounting training. (FBI history: J. Edgar Hoover) A Time article gives an age range of 25 to 35, but the date is unconfirmed.
@@ -65,6 +79,14 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - [J. Edgar Hoover (History.com)](https://www.history.com/topics/us-government/j-edgar-hoover)
 - [Dillinger and the rise of the FBI (PBS American Experience)](https://www.pbs.org/wgbh/americanexperience/features/dillinger-rise-fbi/)
 - [Inga Arvad (Wikipedia)](https://en.wikipedia.org/wiki/Inga_Arvad)
+- [Old Chicago Main Post Office (Chicago Architecture Center)](https://www.architecture.org/online-resources/buildings/old-chicago-main-post-office)
+- [Old Chicago Main Post Office (Wikipedia)](https://en.wikipedia.org/wiki/Old_Chicago_Main_Post_Office)
+- [Old Chicago Main Post Office landmark designation report (City of Chicago)](https://www.chicago.gov/content/dam/city/depts/zlup/Historic_Preservation/Publications/Old_Chicago_Main_Post_Office_Bldg.pdf)
+- [Women postmasters (USPS history)](https://webarchive.library.unt.edu/web/20090508194414/https://www.usps.com/postalhistory/_pdf/PostmastersWomen.pdf)
+- [She delivers (USPS News)](https://news.usps.com/2017/11/14/she-delivers)
+- [Postal Laws & Regulations 1940, sec. 4910 (US Postal Bulletins)](http://www.uspostalbulletins.com/pdf/PLandR_/1940/4910.pdf)
+- [Postal Laws & Regulations 1940, sec. 4901 (US Postal Bulletins)](http://www.uspostalbulletins.com/pdf/PLandR_/1940/4901.pdf)
+- [Postal Service v. Konan, citing PL&R sec. 159 (Cornell LII)](https://www.law.cornell.edu/supremecourt/text/24-351)
 - [Germans in Chicago (Wikipedia)](https://en.wikipedia.org/wiki/Germans_in_Chicago)
 - [Germans (Encyclopedia of Chicago)](https://encyclopedia.chicagohistory.org/pages/512.html)
 - [How many refugees came to the U.S. 1933-1945 (USHMM)](https://www.ushmm.org/information/exhibitions/online-exhibitions/americans-and-the-holocaust/how-many-refugees-came-to-the-united-states-from-1933-1945)
