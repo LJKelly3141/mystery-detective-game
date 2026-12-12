@@ -68,13 +68,14 @@ The author needs a world in their head they can walk around in, whatever ends up
 ### The detective and the missing woman
 
 **Decided:**
-- **The detective (player):** a young man, some kind of detective (type still open). Classified 4-F because of a disability: a significant limp, walks with a cane, but mobile enough to investigate. He feels guilty for not being at the war.
+- **The detective (player):** a man somewhat older than first planned (exact age open). Classified 4-F for a **hidden condition** nobody can see, so strangers may take him for a coward. Fully mobile. He feels guilty for not being at the war. (Changed from the earlier limp and cane. Being an FBI agent also gives plenty of reason he is home.)
 - **The missing woman:** a young postal worker who saw the papers. His fiancée.
 - **He is an FBI agent, hired before the war.** The fiancée is a civilian, so the case is the FBI's, and the Army's claim on the papers puts him in direct conflict with Army intelligence. As her fiancé he is ordered off the case (and may himself fall under suspicion), and investigates anyway, risking his badge. (Decided; see `resources/history-chicago-1944.md` for FBI hiring standards.)
 - **His arc:** internal redemption. By finding her and stopping the German plot, he contributes to the war effort in some small way. A tortured noir detective.
 
 **Open questions:**
-- Does he still need the limp, now that he is an FBI agent?
+- How old is he?
+- What is his hidden condition?
 - How does the spy plan to finish the frame without killing her?
 - What exactly is in the missing papers, and who knows?
 - All characters are fictional; no real people (other than background historical figures) in the cast.
