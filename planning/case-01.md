@@ -97,7 +97,7 @@ What history suggests could plausibly have been in them (inference, not record):
 
 **Decided:**
 - **The detective (player):** a man in his early 30s: experienced enough to be a good detective, young enough to still be courting his fiancée. Classified 4-F for a **hidden condition** nobody can see, so strangers may take him for a coward. Fully mobile. **The condition: a bullet through the lung in a 1930s FBI raid**, during the Bureau's gangster era. He healed well enough for Bureau work, but the lung never fully recovered: he gets winded after hard exertion, and the scar is hidden under his shirt. An Army doctor would reject him on sight of it. He feels guilty for not being at the war. (Changed from the earlier limp and cane. Being an FBI agent also gives plenty of reason he is home.)
-- **The missing woman:** a postal worker who saw the papers. His fiancée. **Mid to late 20s**, possibly close to his own age, not much older than that for the 1940s. Her job at the post office is still open.
+- **The missing woman:** a postal worker who saw the papers. His fiancée. **Mid to late 20s**, possibly close to his own age, not much older than that for the 1940s. **Her job: sorting clerk and registry clerk.** She is at the table when the envelope splits open, and, following the 1940 rules for damaged registered mail, she writes up its condition on the wrapper and in the records over her own signature. That makes her the last name on record before pages go missing. The postal inspector who takes her report is the spy. (In our story the envelope went registered; the historical record doesn't say. See `resources/history-chicago-1944.md`.)
 - **He is an FBI agent, hired before the war.** The fiancée is a civilian, so the case is the FBI's, and the Army's claim on the papers puts him in direct conflict with Army intelligence. **He stays on the case because nobody knows he is involved with her.** He keeps the relationship secret and lies about it. Discovery would get him pulled off the case and could make him a suspect himself, so anyone who knows about the two of them is a danger to him. (Changed from being ordered off and investigating anyway.) (Decided; see `resources/history-chicago-1944.md` for FBI hiring standards.)
 - **The relationship:** a newer relationship with a deep connection. **They are secretly engaged.**
 - **Her family is German-American, an old family from the 1880s immigration wave.** Her grandparents immigrated; her parents were born here; she is a natural-born American citizen. The family keeps the German surname, church, clubs and some of the language at home, as many families in the Chicago and Wisconsin region still do. Her parents would remember the anti-German feeling of the First World War. (See `resources/history-chicago-1944.md`.)
@@ -112,7 +112,7 @@ What history suggests could plausibly have been in them (inference, not record):
 - To check: how next of kin learned of a death in 1944 (believed to be a War Department telegram), and where Ernest serves and dies (spring 1944: Italy, the Pacific, or the air war over Europe).
 - How does the spy plan to finish the frame without killing her?
 - Who else knows about the two of them?
-- The missing woman: her job at the post office, time there, how they met.
+- The missing woman: time at the post office, how they met.
 - Names for the detective and the missing woman.
 - All characters are fictional; no real people (other than background historical figures) in the cast.
 
