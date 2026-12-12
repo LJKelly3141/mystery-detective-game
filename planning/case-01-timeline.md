@@ -1,0 +1,88 @@
+# Case 01: True Timeline (draft for review)
+
+What really happened, in order. Built from `case-01.md`.
+
+- **[D]** = decided by Logan.
+- **[P]** = proposed by Claude to fill a gap; needs Logan's yes.
+- **[?]** = open question.
+
+Dates are written relative to **Day 0**, the day the envelope splits open, in late March 1944. The real D-Day is 6 June 1944.
+
+## Before the story
+
+| When | What happened | Tag |
+|------|---------------|-----|
+| 1880s | Greta's grandparents emigrate from northeast Germany to Chicago. | D |
+| c. 1912 | Tom and Ernest Garrity born, twins, Irish-American. | D (year from "early 30s") |
+| c. 1916 to 1919 | Greta Kruger born in Chicago, a natural-born citizen. | D (from "mid to late 20s") |
+| Their boyhood | The Garritys' mother dies. Their father is also dead by 1944, so Ernest is Tom's only family. When and how the father died is open. | D / ? |
+| Mid-1930s | Tom joins the FBI, with the law or accounting training Hoover required. Proposed: 1935 or 1936. | D / P |
+| Mid-1930s | Tom is shot through the lung in a raid during the Bureau's gangster era. Proposed: 1936 or 1937. He recovers well enough to keep his job. | D / P |
+| 1930s | The future spy, who had lived in America for years, returns to Germany, is trained by German military intelligence in Hamburg, and is sent back before the war with an American accent, good papers and orders to get a government job and wait. Proposed: back in the U.S. by 1939. | D / P |
+| c. 1940 to 1943 | The spy joins the Post Office, proposed first as a clerk, and is appointed a postal inspector in 1943 amid the wartime turnover. The ring (four to six) gathers around a farmhouse north of Chicago. Proposed sleeper purpose: low-level reporting on Chicago rail and war-plant traffic, so the ring exists but has never done anything this big. | D / P |
+| Dec 1941 | The U.S. enters the war. | History |
+| 1942 | Tom is rated 4-F at his induction exam because of the lung. Ernest goes into the service and overseas (branch and theater open). | D / P (date) / ? |
+| 1942? | Greta starts at the Chicago Main Post Office as a sorting and registry clerk; her best friend works there too. | D / ? (date) |
+
+## Autumn 1943 to Day 0
+
+| When | What happened | Tag |
+|------|---------------|-----|
+| Autumn 1943 | Tom works a mail fraud case at the post office; Greta helps him; they meet. | D |
+| Autumn 1943 | Proposed: Tom also meets Greta's best friend, and works alongside postal inspectors on the fraud case. Whether he meets the spy then is open. | P / ? |
+| Winter 1943 to 1944 | The relationship deepens. Greta asks to keep it secret to protect his career. She draws a portrait of Tom and keeps it in her portfolio at her desk. | D |
+| Early 1944 | They become secretly engaged. Tom may tell Ernest in a letter. | D / idea |
+| Spring 1944 | Ernest is killed overseas. Proposed: killed shortly before or during the game, so the telegram reaches Tom mid-game. Where and how is open. | D / ? |
+
+## The crime
+
+| When | What happened | Tag |
+|------|---------------|-----|
+| Day 0 | A badly wrapped registered envelope, mailed by mistake by a sergeant at U.S. Army headquarters in London to his sister in Chicago, splits open on Greta's sorting table. About a dozen workers see secret papers. | D (history plus our "registered") |
+| Day 0 | Following the rules for damaged registered mail, Greta writes up its condition on the wrapper and in the records, over her signature. | D |
+| Day 0 | The postal inspector responds first and takes her report. He sees what the papers are and removes some pages before anyone else has counted them. | D / P (how) |
+| Day 0 | Washington and London are alerted; the FBI and Army intelligence are brought in. | D (history) |
+| Day 0 or 1 | The spy takes Greta's portfolio from her desk. One page comes loose and ends up somewhere telling (place open). | D / ? |
+| Night of Day 0 | The ring abducts Greta, proposed after her shift, before the FBI can question her, and takes her to the farmhouse. | D / P (timing) |
+| Day 1 | Proposed: the ring plants evidence in her room to make it look as if she fled with the pages. | P |
+| Day 1 | Greta is missing; pages are missing; her signature is the last on record. She becomes the prime suspect. | D |
+
+## The investigation (the game's present)
+
+| When | What happened | Tag |
+|------|---------------|-----|
+| Day 1 or 2 | Tom is assigned to the case. He starts writing his recusal; Greta's best friend confronts him and insists he stay and find her. Proposed: this is the game's opening scene. | D / P |
+| Day 1 onward | The Army intelligence officer arrives and guards the Army's secret, clashing with Tom. | D |
+| Days 1 to 3 | Proposed: the spy, as the investigating inspector, interviews Greta's coworkers and draws out her best friend, who innocently tells him about Greta's life, her drawing and her "Tom." | D (she is the leak) / P (how) |
+| Days 2 to ? | At the farmhouse darkroom the ring shrinks the stolen pages to microdots. Most go on Greta's drawing of Tom; a few go on the portfolio. They forge a chatty letter home in Greta's voice about her new boyfriend, enclosing the portrait. | D |
+| Day ? | Tom notices the portfolio is missing and starts searching for it. He finds the loose page. | D |
+| Day ? | The best friend begins to realize she was used. The ring stages an accident; she survives, badly hurt, and cannot talk for a while. | D |
+| Day ? | Tom's partner works out that Tom and Greta were involved. They have it out; the partner covers for him. | D |
+| Day ? | The telegram: Ernest is dead. | D |
+| Day ? | The letter with Tom's portrait is mailed toward Buenos Aires, addressed to a mail drop posing as family. | D / ? (address) |
+| Day ? | The ring forges a confession in Greta's name and plants it for Tom to find. It seems to close the case: a major red herring. | D |
+| Day ? | The best friend wakes and tells Tom what she let slip. | D |
+| Day ? | Greta is drugged and moved south by train to New Orleans, with the portfolio, to be put on a ship to Latin America as if she fled. | D |
+
+## The ending (best outcome)
+
+| When | What happened | Tag |
+|------|---------------|-----|
+| Final day | Tom's partner wires or phones ahead to intercept the letter with the microdots. | D |
+| Final day | The Army officer, now an ally, gets Tom onto a military aircraft to New Orleans. | D |
+| Final day | Tom reaches Greta and the portfolio before the ship sails. | D |
+| After | The case is buried in secret files. The record says the Chicago scare was carelessness, not espionage. | D (history as cover-up) |
+| 6 June 1944 | D-Day. | History |
+
+## Gaps the timeline exposes
+
+1. **How long the game lasts.** Proposed: about three weeks, from Day 0 to the sailing in mid-April, long enough for the microdot work, the letter and the train, short enough to feel urgent.
+2. **How the inspector removes pages unnoticed** when a dozen people saw the envelope. Proposed: no one counted the pages at the table; the shortfall only shows when London's list is compared with what Chicago sent on, and by then Greta is gone.
+3. **Why the ring abducts Greta so fast.** Proposed: she was the one who handled and logged the envelope, so she is the obvious suspect and also the one witness who might notice pages missing.
+4. **When the friend talks to the spy:** before Day 0 or after. Proposed: after, during his witness interviews. If before, the spy may already know her boyfriend is FBI.
+5. **Does the ring know Tom is FBI?** If they learn it mid-game, that is a dangerous turn.
+6. **Ernest's service and death:** branch, theater and date.
+7. **The father:** when and how he died.
+8. **The ring's members** and their mistakes; **the Army officer**, **the partner** and **the best friend** need names.
+9. **Where the letter is intercepted** in the best ending, and how 1940s communications reach it in time.
+10. **Lesser endings**, when the player catches only the letter or only Greta.
