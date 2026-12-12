@@ -18,6 +18,17 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - **Not found:** any documented case of a German agent holding a federal government job, or of agents deliberately left dormant as sleepers. Our sleeper fills a gap in the record rather than contradicting it.
 - **Most realistic profile:** a man who had lived in America for years, went back to Germany in the 1930s, was trained in Hamburg or Bremen, and was sent back before the war, with a genuine American accent and real or well-made papers.
 
+## How spies got secrets out of America
+
+- **Microdots were real and in use.** The FBI learned of them in late 1941 from a Spaniard who called himself an Abwehr agent; his microdots showed German interest in U.S. atomic research. Microdots were hidden in letters to dead-letter boxes in Europe, in clothing, and on children's gifts such as dolls. (Spyscape; CI Reader Vol. 2) Hoover's account of who invented the technique is disputed.
+- **The Latin American route:** a German agent in Mexico mailed letters with microdots to Colombia; they were forwarded to drop boxes in Peru, Chile, Argentina or Brazil, then on to Germany directly or via Spain and Portugal. It ran until Mexican officials arrested him in 1942. (Spyscape; NSA history of German intelligence in South America)
+- **Mail drops and secret ink:** letters in secret ink to mail drops, including intermediaries in Spain. (Operation Elster, Wikipedia)
+- **Radio:** many networks used radio, but the FBI secretly ran the Long Island station that carried German spy traffic for 16 months. (FBI)
+- **Ships:** spies traveled to Lisbon on liners (Herman Lang planned to leave the SS Siboney there in 1941; another agent signed on to the SS Gripsholm). No source found for a regular courier-ship system for intelligence.
+- **Art under wartime scrutiny:** in September 1944, Navy Censorship in New York flagged 30 paintings routed through Caracas and offered to a New York dealer; the concern was money and looted assets, not hidden messages. The Office of Censorship worked on Safehaven, the program against Nazi-looted assets, in 1944 and 1945. (plunderedart.org; National Archives) British files show German spies hid messages in fashion drawings to fool censors.
+- **Not found:** any documented case of microdots hidden in a painting. A painting would be a plausible invention: art moved through Latin America and neutral countries, and censors looked at its value, not its varnish.
+- **Most realistic route for our spy:** microdots, sent or carried by way of Latin America or a neutral port, onward to Spain or Portugal, then Germany.
+
 ## Who would investigate
 
 - **The 1940 Delimitation Agreement** (revised February 1942) split spy-hunting among the FBI, Army intelligence (MID) and Naval intelligence (ONI). The FBI covered civilians; MID and ONI covered their own services' personnel. (DoD COMINT history; CIA *Studies in Intelligence*; NCISA policy index)
@@ -102,6 +113,13 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - [Nazi saboteurs (National Interest)](https://nationalinterest.org/blog/buzz/fail-nazi-saboteurs-tried-attack-america-and-it-was-spectacular-failure-53527)
 - [Nikolaus Ritter (Wikipedia)](https://en.wikipedia.org/wiki/Nikolaus_Ritter)
 - [William G. Sebold (Wikipedia)](https://en.wikipedia.org/wiki/William_G._Sebold)
+- [The spy who smuggled US secrets on microdots (Spyscape)](https://spyscape.com/article/the-spy-who-smuggled-us-secrets-to-the-nazis-on-microdot)
+- [CI Reader Vol. 2, Ch. 1 (Dasch, Bodyguard, GARBO)](https://irp.fas.org/ops/ci/docs/ci2/2ch1_d.htm)
+- [German Clandestine Activities in South America (NSA)](https://media.defense.gov/2021/Jun/29/2002751400/-1/-1/0/GERMAN_CLANDESTINE_ACTIVITIES.PDF)
+- [Operation Elster (Wikipedia)](https://en.wikipedia.org/wiki/Operation_Elster)
+- [ND-98: The Long Island Double Agent (FBI)](https://www.fbi.gov/news/stories/2004/february/nd98_022704/)
+- [Wartime art trade between Caracas and New York (plunderedart.org)](https://plunderedart.org/2011/05/29/wartime-art-trade-between-caracas-venezuela-and-new-york/)
+- [Holocaust-era assets: Office of Censorship records (National Archives)](https://www.archives.gov/research/holocaust/finding-aid/civilian/rg-216.html)
 - [Germans in Chicago (Wikipedia)](https://en.wikipedia.org/wiki/Germans_in_Chicago)
 - [Germans (Encyclopedia of Chicago)](https://encyclopedia.chicagohistory.org/pages/512.html)
 - [How many refugees came to the U.S. 1933-1945 (USHMM)](https://www.ushmm.org/information/exhibitions/online-exhibitions/americans-and-the-holocaust/how-many-refugees-came-to-the-united-states-from-1933-1945)
