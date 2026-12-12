@@ -8,6 +8,16 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - A "flurry ensued in Washington and London" until investigators traced it to a sergeant at Headquarters, ETOUSA (U.S. Army headquarters in London), who had addressed it to his sister in Chicago by mistake. Finding: carelessness, not espionage. (Pogue)
 - Not found: the sergeant's name, the sister's name, which agencies investigated, or what happened to the postal workers. That silence leaves room for our story.
 
+## How German agents in America were recruited
+
+- The Abwehr (German military intelligence) ran espionage against the U.S. from Hamburg and its subpost in Bremen. (Spies in America, 1935-1945, PDXScholar thesis)
+- **Most recruits had lived in the U.S.** The German government valued people who had belonged to the German-American Bund or similar groups while living in America. The Ausland Institute helped thousands of German-Americans return to Germany in the 1930s, and it was a source of later agents; the 1942 saboteurs had all once lived in the U.S. (Batvinis, Origins of FBI Counterintelligence; National Interest)
+- Walter Kappe, an Abwehr officer who had lived in the U.S. for 12 years, handled recruiting and training. Nikolaus Ritter ran Abwehr spy rings in the U.S. from 1936 to 1941. (Wikipedia; National Interest)
+- **Official policy under Admiral Canaris was not to recruit through pressure, threats or blackmail** (thesis), though William Sebold later said he had been blackmailed. (Wikipedia)
+- After the Duquesne arrests, the FBI was confident that no major German espionage network remained hidden in American society. (FBI history) Good irony for our story.
+- **Not found:** any documented case of a German agent holding a federal government job, or of agents deliberately left dormant as sleepers. Our sleeper fills a gap in the record rather than contradicting it.
+- **Most realistic profile:** a man who had lived in America for years, went back to Germany in the 1930s, was trained in Hamburg or Bremen, and was sent back before the war, with a genuine American accent and real or well-made papers.
+
 ## Who would investigate
 
 - **The 1940 Delimitation Agreement** (revised February 1942) split spy-hunting among the FBI, Army intelligence (MID) and Naval intelligence (ONI). The FBI covered civilians; MID and ONI covered their own services' personnel. (DoD COMINT history; CIA *Studies in Intelligence*; NCISA policy index)
@@ -87,6 +97,11 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - [Postal Laws & Regulations 1940, sec. 4910 (US Postal Bulletins)](http://www.uspostalbulletins.com/pdf/PLandR_/1940/4910.pdf)
 - [Postal Laws & Regulations 1940, sec. 4901 (US Postal Bulletins)](http://www.uspostalbulletins.com/pdf/PLandR_/1940/4901.pdf)
 - [Postal Service v. Konan, citing PL&R sec. 159 (Cornell LII)](https://www.law.cornell.edu/supremecourt/text/24-351)
+- [Spies in America: German espionage in the United States, 1935-1945 (PDXScholar thesis)](https://pdxscholar.library.pdx.edu/cgi/viewcontent.cgi?article=4588&context=open_access_etds)
+- [Batvinis, The Origins of FBI Counterintelligence, ch. 1](https://fbistudies.com/books/origins-of-fbi-ci/chapter-one/)
+- [Nazi saboteurs (National Interest)](https://nationalinterest.org/blog/buzz/fail-nazi-saboteurs-tried-attack-america-and-it-was-spectacular-failure-53527)
+- [Nikolaus Ritter (Wikipedia)](https://en.wikipedia.org/wiki/Nikolaus_Ritter)
+- [William G. Sebold (Wikipedia)](https://en.wikipedia.org/wiki/William_G._Sebold)
 - [Germans in Chicago (Wikipedia)](https://en.wikipedia.org/wiki/Germans_in_Chicago)
 - [Germans (Encyclopedia of Chicago)](https://encyclopedia.chicagohistory.org/pages/512.html)
 - [How many refugees came to the U.S. 1933-1945 (USHMM)](https://www.ushmm.org/information/exhibitions/online-exhibitions/americans-and-the-holocaust/how-many-refugees-came-to-the-united-states-from-1933-1945)
