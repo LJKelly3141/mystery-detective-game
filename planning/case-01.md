@@ -61,6 +61,8 @@ The author needs a world in their head they can walk around in, whatever ends up
 - The frame is so complete that whatever she says, nobody will believe her, because everyone believes she was the spy.
 - The spy gets away clean (keeps cover); the frame is meant to close the case.
 
+- **The sleeper is a postal inspector**, recently appointed amid the wartime turnover in the Inspection Service (see `resources/history-chicago-1944.md`). Inspectors would be first on the scene, so he can take papers, steer the early investigation and plant the frame from inside.
+
 **Considered and dropped:** the missing worker escaping and hiding.
 
 ### The detective and the missing woman
@@ -71,7 +73,7 @@ The author needs a world in their head they can walk around in, whatever ends up
 - **His arc:** internal redemption. By finding her and stopping the German plot, he contributes to the war effort in some small way. A tortured noir detective.
 
 **Open questions:**
-- Where does the sleeper work, and how do they learn about the open envelope?
+- Should the detective be an FBI agent? (Logan's idea: sharpens the clash with Army intelligence.)
 - How does the spy plan to finish the frame without killing her?
 - What exactly is in the missing papers, and who knows?
 - What kind of detective is he (police, private eye, insurance investigator, something else)?
