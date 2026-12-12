@@ -29,6 +29,15 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - **Not found:** any documented case of microdots hidden in a painting. A painting would be a plausible invention: art moved through Latin America and neutral countries, and censors looked at its value, not its varnish.
 - **Most realistic route for our spy:** microdots, sent or carried by way of Latin America or a neutral port, onward to Spain or Portugal, then Germany.
 
+## Sending a parcel to Argentina in 1944
+
+- **U.S. censorship:** all mail and communications leaving the United States were to be read or examined before they left; postal censorship was the Office of Censorship's largest task. (McDaniel thesis on the Office of Censorship; Wikipedia) An outgoing parcel to Argentina would pass through censors.
+- **Export restrictions on Argentina:** in 1944 the State Department asked the Foreign Economic Administration to restrict export licenses on all commodities to Argentina, not just scarce ones, still allowing shipments for health and safety. (FRUS 1944, vol. VII) Not found: whether this touched personal gift parcels.
+- **Argentina's status:** Argentina broke relations with Germany and Japan on 26 January 1944, under U.S. pressure, and cut radio and telegraph links with them the next day. Neutral ship crews and clandestine radios kept passing information to Berlin. President Ramírez resigned in February 1944; General Farrell succeeded him on 25 February. Argentina declared war on the Axis in March 1945. (UK Hansard; FRUS; Wikipedia)
+- **British censorship in Bermuda:** British Security Coordination ran an Imperial Censorship station at the Princess Hotel, with some 1,500 staff at its height, examining transatlantic mail, radio and telegraph traffic. Its laboratory tested for secret inks and checked for microdots, and it helped uncover several German spy networks in the U.S., including the "Joe K" case in 1941. Telltale signs censors watched for: rambling letters with no point, sent to neutral countries with too many stamps. (Bernews; Royal Gazette; CrimeReads)
+- **Trinidad** also had a censorship station; details not found.
+- **Not found:** shipping schedules between U.S. ports and Buenos Aires in 1944, or whether parcels to South America passed through Bermuda or Trinidad.
+
 ## Who would investigate
 
 - **The 1940 Delimitation Agreement** (revised February 1942) split spy-hunting among the FBI, Army intelligence (MID) and Naval intelligence (ONI). The FBI covered civilians; MID and ONI covered their own services' personnel. (DoD COMINT history; CIA *Studies in Intelligence*; NCISA policy index)
@@ -120,6 +129,13 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - [ND-98: The Long Island Double Agent (FBI)](https://www.fbi.gov/news/stories/2004/february/nd98_022704/)
 - [Wartime art trade between Caracas and New York (plunderedart.org)](https://plunderedart.org/2011/05/29/wartime-art-trade-between-caracas-venezuela-and-new-york/)
 - [Holocaust-era assets: Office of Censorship records (National Archives)](https://www.archives.gov/research/holocaust/finding-aid/civilian/rg-216.html)
+- [McDaniel, The Office of Censorship in World War II (thesis)](https://scholarlycommons.pacific.edu/context/uop_etds/article/2785/viewcontent/McDaniel_Jr.__Alvin_William___May_1982.pdf)
+- [Office of Censorship (Wikipedia)](https://en.wikipedia.org/wiki/Office_of_Censorship)
+- [FRUS 1944, vol. VII, doc. 248 (export licenses, Argentina)](https://history.state.gov/historicaldocuments/frus1944v07/d248)
+- [Argentina and Axis powers, rupture of relations (Hansard, 27 Jan 1944)](https://api.parliament.uk/historic-hansard/commons/1944/jan/27/argentina-and-axis-powers-rupture-of)
+- [Argentina in World War II (Wikipedia)](https://en.wikipedia.org/wiki/Argentina_in_World_War_II)
+- [Wartime spies who read the mail in Bermuda (Bernews)](https://bernews.com/2019/10/wartime-spies-read-mail-bermuda/)
+- [Censorettes (CrimeReads)](https://crimereads.com/censorettes-the-women-wartime-censors-who-kept-the-allies-safe-and-uncovered-a-nest-of-spies-in-brooklyn/)
 - [Germans in Chicago (Wikipedia)](https://en.wikipedia.org/wiki/Germans_in_Chicago)
 - [Germans (Encyclopedia of Chicago)](https://encyclopedia.chicagohistory.org/pages/512.html)
 - [How many refugees came to the U.S. 1933-1945 (USHMM)](https://www.ushmm.org/information/exhibitions/online-exhibitions/americans-and-the-holocaust/how-many-refugees-came-to-the-united-states-from-1933-1945)
