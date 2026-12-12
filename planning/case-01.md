@@ -123,7 +123,7 @@ What history suggests could plausibly have been in them (inference, not record):
 - To check: how next of kin learned of a death in 1944 (believed to be a War Department telegram), and where Ernest serves and dies (spring 1944: Italy, the Pacific, or the air war over Europe).
 - How does the spy plan to finish the frame without killing her?
 - Where Tom finds the loose portfolio page. **Decided: the place it is found is the clue, more than what the drawing shows.** (Considered and rejected: Greta hiding a coded message in it, too contrived.) The place itself is open.
-- The spy ring: how many, who, what the safe house is, and what mistakes they make.
+- The spy ring: **four to six members** (decided), enough for roles such as courier, radio operator and a guard for Greta, and enough people to disagree. Still open: who they are, what the safe house is, and what mistakes they make.
 - Who else knows about the two of them?
 - The missing woman: time at the post office.
 - All characters are fictional; no real people (other than background historical figures) in the cast.
