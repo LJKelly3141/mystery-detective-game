@@ -121,7 +121,7 @@ What history suggests could plausibly have been in them (inference, not record):
 **Open questions:**
 - To check: 1940s Army induction medical standards for an old lung wound.
 - To check: how next of kin learned of a death in 1944 (believed to be a War Department telegram), and where Ernest serves and dies (spring 1944: Italy, the Pacific, or the air war over Europe).
-- How does the spy plan to finish the frame without killing her?
+- **How the ring finishes the frame (decided):** two parts. (1) **A forged confession letter** in Greta's name. (2) **They send her south as if she fled**, along the same route as the portfolio. **Tom finds the confession letter near the end, and it is one of the major red herrings**: it seems to close the case. The player has to push past it to learn where she is being sent, and that leads to where she is. Still open: how she is to be moved.
 - Where Tom finds the loose portfolio page. **Decided: the place it is found is the clue, more than what the drawing shows.** (Considered and rejected: Greta hiding a coded message in it, too contrived.) The place itself is open.
 - The spy ring: **four to six members** (decided), enough for roles such as courier, radio operator and a guard for Greta, and enough people to disagree. **The safe house is a farmhouse north of Chicago, toward Wisconsin** (decided), probably in northern Illinois; the exact spot is not important, in German farm country where a German name raises no eyebrows. The neighbors should be ordinary loyal farmers, not part of the plot. It is isolated, so Greta can be held there, but every trip in and out is a risk. Still open: where exactly, who the members are, and what mistakes they make.
 - Who else knows about the two of them?
