@@ -9,6 +9,7 @@ The truth of every case is written in advance, so Claude cannot change who did i
 ```
 GAME_MASTER.md          Rules Claude follows as game master
 templates/              Blank sheets for writing a new case
+resources/              Writing guide and reference material
 cases/<case-name>/
   master.md             Crime, true timeline, chapters, solution, proof chain
   characters/           One sheet per character
@@ -19,7 +20,7 @@ cases/<case-name>/
 ## Playing a case
 
 1. In the Claude app, create a new Project for the case.
-2. In Project knowledge, tap "+", choose GitHub, and select this repository. Pick only `GAME_MASTER.md` and the folder for the case you want to play. Leave out `templates/` and the other cases.
+2. In Project knowledge, tap "+", choose GitHub, and select this repository. Pick only `GAME_MASTER.md` and the folder for the case you want to play. Leave out `templates/`, `resources/` and the other cases.
 3. In the Project's custom instructions, paste: `You are the game master. Follow GAME_MASTER.md.`
 4. Start a chat in the Project. The case begins.
 5. At the end of a chapter, or whenever you say "save", Claude writes a case summary. Paste it as the first message of a new chat in the same Project to continue.
