@@ -6,6 +6,28 @@ Working notes for the first case: questions raised and Logan's answers. These fe
 
 The author needs a world in their head they can walk around in, whatever ends up on the page. In a game, the player will walk around in it, so it has to hold up.
 
+## Game design decisions (apply to all cases)
+
+### Cutscenes are flashbacks
+
+Some plot has to be delivered rather than played. Logan's approach: deliver it as **flashbacks**. The present is the open world, with no predefined plot; the past is fixed, so telling past events directly makes sense there.
+
+Ideas to develop (not decided):
+- Flashbacks are triggered by play: an object, a place or a remark that stirs a memory.
+- They are the detective's own memories, so he can only remember what he saw or heard. Other people's accounts of the past come through interviews, where they can lie.
+- Flashbacks can carry the relationship backstory (how they met, their last evening) and can hide fair-play clues: something she said that means more later.
+- Noir voice-over suits them.
+
+### Genuine interactions, not rote NPCs
+
+Avoid the old adventure-game feel of walking up to a character and getting a canned line. Characters should feel like real people as the player explores.
+
+Ideas to develop (not decided):
+- Each character sheet gives the character their own wants, fears and agenda in the conversation, not just facts to hand out.
+- Characters react to how the detective treats them (pressure, charm, lies), remember earlier conversations, ask questions back, and volunteer, evade or change the subject.
+- Characters have their own lives and schedules, and relationships with each other that color what they say.
+- Rules in `GAME_MASTER.md` and the character template will need updating to support this.
+
 ## Step 1: The crime
 
 ### When and where
