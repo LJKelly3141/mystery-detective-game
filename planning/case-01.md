@@ -8,9 +8,11 @@ The author needs a world in their head they can walk around in, whatever ends up
 
 ## Game design decisions (apply to all cases)
 
-### Cutscenes are flashbacks
+### Cutscenes are the detective telling the story
 
-Some plot has to be delivered rather than played. Logan's approach: deliver it as **flashbacks**. The present is the open world, with no predefined plot; the past is fixed, so telling past events directly makes sense there.
+**Decided (replaces flashbacks):** plot that has to be delivered rather than played comes as **the detective telling the story after the fact**, in a brisk, wry first-person voice in the manner of Rex Stout's Archie Goodwin. Logan hates flashbacks (and his mother did too); a narrator recounting what happened is a different, better device. It also frames the opening. Model: `planning/case-01-narrative.md`, approved by Logan as "perfect."
+
+Earlier version, superseded: deliver it as flashbacks. The present is the open world, with no predefined plot; the past is fixed, so telling past events directly makes sense there.
 
 Ideas to develop (not decided):
 - Flashbacks are triggered by play: an object, a place or a remark that stirs a memory.
