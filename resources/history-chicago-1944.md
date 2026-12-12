@@ -1,0 +1,46 @@
+# Chicago 1944: Spies, Mail and Investigators
+
+Research for case 01: where a sleeper agent could realistically be placed to learn about the open envelope. Companion to `history-dday-security.md`.
+
+## The incident itself
+
+- Late March 1944, about three months before D-Day. A badly wrapped envelope split open on a sorting table at Chicago's central post office. About a dozen postal employees saw the contents, which dealt with phases of Overlord. (Pogue; Cornelius Ryan, *The Longest Day*, as excerpted)
+- A "flurry ensued in Washington and London" until investigators traced it to a sergeant at Headquarters, ETOUSA (U.S. Army headquarters in London), who had addressed it to his sister in Chicago by mistake. Finding: carelessness, not espionage. (Pogue)
+- Not found: the sergeant's name, the sister's name, which agencies investigated, or what happened to the postal workers. That silence leaves room for our story.
+
+## Who would investigate
+
+- **The 1940 Delimitation Agreement** (revised February 1942) split spy-hunting among the FBI, Army intelligence (MID) and Naval intelligence (ONI). The FBI covered civilians; MID and ONI covered their own services' personnel. (DoD COMINT history; CIA *Studies in Intelligence*; NCISA policy index)
+- So in our case: the postal workers are civilians, which puts them under the **FBI**. The sergeant and the papers are Army, which brings in **Army intelligence and the Counter Intelligence Corps (CIC)**. Two agencies on one case, each guarding its turf: a natural source of the government obstruction in our plot.
+- The CIC investigated military personnel suspected of espionage or of violating AR 380-5, "Safeguarding Military Information." (CI Reader, Vol. 2)
+
+## The Post Office in wartime
+
+- **Postal Inspection Service:** by 1943, 225 inspectors and clerks had left for the armed forces. By 1944 the service went through massive restructuring: new inspectors and clerks appointed every month, others moved between divisions. (USPIS history) New faces were normal, which is useful cover for someone placed recently.
+- **Office of Censorship:** civilian mail censorship began December 1941. Chicago had a censor station, and from May 1942 it housed a special unit examining all international mail of prisoners of war and interned civilians. The Office had no authority over domestic mail. At its peak more than 10,000 civilians worked in its postal division nationwide. (Fiset, *Prologue*, National Archives; postalcensorship.com)
+- **How people hid messages:** invisible ink (milk, starch, citrus juice) on the inside of steamed-open envelopes, and messages under postage stamps. The Office ran a lab in Washington with chemical and x-ray tests, but could only sample a fraction of the mail. (Fiset) Good material for clues.
+- Not verified: whether a letter from an Army sergeant in London to Chicago would pass through a censor station on the way.
+
+## Real German spies in America
+
+- **The Duquesne spy ring** (arrested June 1941): 33 members, convicted with sentences totaling over 300 years. Members held ordinary jobs; one ran a restaurant that picked up information from defense-industry customers, and one, a model, served as a courier. The FBI broke it through a double agent, William Sebold, filming meetings through a two-way mirror. (FBI; NEH; Spyscape)
+- **Operation Pastorius** (June 1942): eight saboteurs landed by U-boat. Herbert Haupt took the train to Chicago, stayed with his parents and visited his girlfriend. His parents and others in Chicago were charged with helping. (FBI; Wikipedia, secondary)
+- Takeaway: German agents in the U.S. blended into ordinary jobs and communities, and Chicago had a real wartime espionage case.
+- Care point: the real spy cases also brought suspicion on loyal German-Americans. Our story should not paint a whole community as suspect.
+
+## Sources
+
+- [Pogue, The Supreme Command, Chapter IX (HyperWar)](https://ibiblio.org/hyperwar/USA/USA-E-Supreme/USA-E-Supreme-9.html)
+- [Cornelius Ryan, The Longest Day (Amazon listing with excerpt)](https://www.amazon.com/Longest-Day-Classic-Epic-D-Day/dp/0671890913)
+- [Army-Navy-FBI COMINT history (DoD)](https://media.defense.gov/2021/Jun/30/2002752755/-1/-1/0/ARMY%20NAVY%20FBI%20COMINT.PDF)
+- [New Insights into Hoover's Role (CIA Studies in Intelligence)](https://www.cia.gov/resources/csi/static/New-Insights-Hoovers-Role.pdf)
+- [NCISA policy index](https://ncisahistory.org/policy/)
+- [CI Reader Vol. 2, Ch. 1: CIC in World War II](https://irp.fas.org/ops/ci/docs/ci2/2ch1_c.htm)
+- [The U.S. Postal Inspection Service in WWII (USPIS)](https://www.uspis.gov/?p=14663)
+- [Fiset, "Return to Sender," Prologue (National Archives)](https://www.archives.gov/publications/prologue/2001/spring/mail-censorship-in-world-war-two-1.html)
+- [WWII civilian censorship (postalcensorship.com)](https://www.postalcensorship.com/examples/ww2civilus/ww2civil_us1.html)
+- [Duquesne Spy Ring (FBI)](https://www.fbi.gov/history/famous-cases/duquesne-spy-ring)
+- [Nazi spies in America (NEH)](https://www.neh.gov/article/nazi-spies-america)
+- [How the FBI brought down the Duquesne ring (Spyscape)](https://spyscape.com/article/hitlers-spies-how-the-fbi-brought-down-the-biggest-spy-ring-in-us-history)
+- [Nazi Saboteurs and George Dasch (FBI)](https://www.fbi.gov/history/famous-cases/nazi-saboteurs-and-george-dasch)
+- [Herbert Hans Haupt (Wikipedia)](https://en.wikipedia.org/wiki/Herbert_Hans_Haupt)
