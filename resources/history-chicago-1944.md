@@ -28,7 +28,28 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - Takeaway: German agents in the U.S. blended into ordinary jobs and communities, and Chicago had a real wartime espionage case.
 - Care point: the real spy cases also brought suspicion on loyal German-Americans. Our story should not paint a whole community as suspect.
 
+## The FBI in wartime: agents, standards, the draft
+
+- **Hiring standards:** Hoover ordered background checks, interviews and physical testing for new agent applicants, and required legal or accounting training. (FBI history: J. Edgar Hoover) A Time article gives an age range of 25 to 35, but the date is unconfirmed.
+- **Growth:** FBI employees rose from 7,400 to over 13,000, including about 4,000 agents, by the end of 1943. (FBI history) The Bureau was expanding fast and short of trained people.
+- **Agents and military service:** one agent, Walter Walsh, took leave in 1942 to serve in the Marine Corps; afterward Hoover reportedly refused to let active agents belong to any military reserve. (Wikipedia, Walter Walsh; secondary)
+- **Not found:** any record of draft deferments for FBI agents, any 1940s physical fitness rulebook for serving agents, or any policy on agents injured or disabled on duty.
+
+## 4-F men on the home front
+
+- 4-F meant unfit for service on physical, mental or moral grounds; the military rejected these men entirely. Nearly half of the men examined did not make the cut. (National Park Service)
+- 4-F men faced real social stigma, studied in a 2013 thesis covering public, business and political responses and effects on dating and family life. (Smith, Texas Woman's University) Many tried to get reclassified. (NPS)
+- A man without a visible handicap was often assumed to be a coward. (RPGnet wiki; anecdotal) A cane makes the cause visible, but does not remove the guilt.
+
 ## Sources
+
+- [J. Edgar Hoover (FBI history)](https://www.fbi.gov/history/directors/j-edgar-hoover)
+- [World War, Cold War, 1939-1953 (FBI history)](https://www.fbi.gov/history/brief-history/world-war-cold-war)
+- [Walter Walsh (Wikipedia)](https://en.wikipedia.org/wiki/Walter_Walsh)
+- [Unfit for Service (National Park Service)](https://www.nps.gov/articles/000/unfit-for-service-physical-fitness-and-civic-obligation-in-world-war-ii.htm)
+- [Disability and the WWII Home Front (National Park Service)](https://www.nps.gov/articles/000/disability-and-the-world-war-ii-home-front-introduction.htm)
+- [Smith, 4-F: The Forgotten Unfit (TWU thesis)](https://twu-ir.tdl.org/handle/11274/325)
+- [Military Service Record (RPGnet wiki)](https://wiki.rpg.net/index.php/Military_Service_Record)
 
 - [Pogue, The Supreme Command, Chapter IX (HyperWar)](https://ibiblio.org/hyperwar/USA/USA-E-Supreme/USA-E-Supreme-9.html)
 - [Cornelius Ryan, The Longest Day (Amazon listing with excerpt)](https://www.amazon.com/Longest-Day-Classic-Epic-D-Day/dp/0671890913)
