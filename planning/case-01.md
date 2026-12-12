@@ -32,6 +32,28 @@ The author needs a world in their head they can walk around in, whatever ends up
 
 **Decided:** wartime. The secret is the Allied D-Day landing plans. Dramatic irony: the player knows what D-Day means and what it would have meant to the Germans; the characters only know something was stolen. The invasion date works as a ticking clock the player can see and the characters can't. That points to the months before June 1944 (exact date still open).
 
+### Grounded in history
+
+**Decided:** historical fiction, founded entirely in real history. D-Day and its planning happened; spies were everywhere. Our story is made up but plausible: it could have happened, and if a detective had stopped it, the files would still be secret. A first case benefits because history has already done much of the world building.
+
+### Where, and the hook
+
+**Decided:** Chicago, built on the real Chicago post office incident of late March 1944 (see `resources/history-dday-security.md`). In history, a badly wrapped envelope of Overlord documents, mailed by mistake by a sergeant at ETOUSA headquarters in London to his sister, came open in the Chicago post office, and about a dozen postal workers saw the contents. Investigators found carelessness, not espionage.
+
+**Our twist:**
+- Some of the papers go missing.
+- So does one of the young postal workers who saw them.
+- The missing postal worker is falsely accused of espionage.
+- The detective is the postal worker's brother, trying to find them and clear their name.
+- What the missing papers contain may be unknown to the detective, which makes the case hard to investigate. Part of the hook.
+
+**Change from earlier idea:** the surface crime is now a disappearance rather than a murder. The brother relationship supplies the emotional connection.
+
+**Open questions:**
+- What really happened to the missing postal worker?
+- What exactly is in the missing papers, and who knows?
+- Who is the detective (police, private eye, someone else)?
+
 **Considered and set aside:** postwar (1946 to 1949) atomic secrets. Murkier, but a modern player already knows how that story ended.
 
 **Parked for a later case:** a 1940s setting with technology slipped in through time travel. Too ambitious for a first case.
