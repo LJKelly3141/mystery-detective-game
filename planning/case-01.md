@@ -77,6 +77,8 @@ What history suggests could plausibly have been in them (inference, not record):
 - **The detective (player):** a man in his early 30s: experienced enough to be a good detective, young enough to still be courting his fiancée. Classified 4-F for a **hidden condition** nobody can see, so strangers may take him for a coward. Fully mobile. **The condition: a bullet through the lung in a 1930s FBI raid**, during the Bureau's gangster era. He healed well enough for Bureau work, but the lung never fully recovered: he gets winded after hard exertion, and the scar is hidden under his shirt. An Army doctor would reject him on sight of it. He feels guilty for not being at the war. (Changed from the earlier limp and cane. Being an FBI agent also gives plenty of reason he is home.)
 - **The missing woman:** a young postal worker who saw the papers. His fiancée.
 - **He is an FBI agent, hired before the war.** The fiancée is a civilian, so the case is the FBI's, and the Army's claim on the papers puts him in direct conflict with Army intelligence. **He stays on the case because nobody knows he is involved with her.** He keeps the relationship secret and lies about it. Discovery would get him pulled off the case and could make him a suspect himself, so anyone who knows about the two of them is a danger to him. (Changed from being ordered off and investigating anyway.) (Decided; see `resources/history-chicago-1944.md` for FBI hiring standards.)
+- **The relationship:** newer, and maybe not an engagement. They have been dating long enough to have a fairly deep connection, deep enough that he feels compelled to find her. ("Fiancée" elsewhere in these notes now means this relationship.)
+- **Why nobody knows:** partly him. His only family is his brother, whom he may have told; otherwise he has no one to tell, and he never developed the habit of telling people things. Partly the Bureau: Hoover's FBI ran on a strict code of conduct (see `resources/history-chicago-1944.md`). Partly her: she has her own reason for keeping it quiet (open).
 - **His twin brother** named Ernest is serving overseas. **At some point during the game, word comes that Ernest has been killed.** It drives home the detective's guilt over flying a desk instead of fighting. A twin passed the physical that he could not. **Ernest is his only living relative**, so the detective is Ernest's next of kin and receives the notice himself. After it, he is alone in the world except for the fiancée he is searching for.
 - **His arc:** internal redemption. By finding her and stopping the German plot, he contributes to the war effort in some small way. A tortured noir detective.
 
@@ -84,9 +86,9 @@ What history suggests could plausibly have been in them (inference, not record):
 - To check: 1940s Army induction medical standards for an old lung wound.
 - To check: how next of kin learned of a death in 1944 (believed to be a War Department telegram), and where Ernest serves and dies (spring 1944: Italy, the Pacific, or the air war over Europe).
 - How does the spy plan to finish the frame without killing her?
-- Why was the relationship secret before she vanished?
+- Her own reason for keeping the relationship quiet.
 - Who else knows about the two of them?
-- The fiancée: age, background, time at the post office, how they met.
+- The missing woman: age, background, time at the post office, how they met.
 - All characters are fictional; no real people (other than background historical figures) in the cast.
 
 **Considered and set aside:** postwar (1946 to 1949) atomic secrets. Murkier, but a modern player already knows how that story ended.

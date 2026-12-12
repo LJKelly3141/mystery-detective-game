@@ -35,6 +35,13 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - **Agents and military service:** one agent, Walter Walsh, took leave in 1942 to serve in the Marine Corps; afterward Hoover reportedly refused to let active agents belong to any military reserve. (Wikipedia, Walter Walsh; secondary)
 - **Not found:** any record of draft deferments for FBI agents, any 1940s physical fitness rulebook for serving agents, or any policy on agents injured or disabled on duty.
 
+## Hoover's code of conduct and agents' private lives
+
+- Hoover set a strict code of conduct for all agents and tried to standardize their lives to head off corruption, including rules on dress and conduct. Loose-leaf manuals from 1927 spelled out procedures and rules. Desks were inspected regularly, and agents were disciplined for arriving late. The rules later demoralized many agents. (History.com; PBS American Experience)
+- Only white men could be special agents in this period. (History.com)
+- **Not found:** any written rule requiring agents to report dating or relationships. The culture alone gives an agent reason to keep his private life out of the office.
+- **A real case on point:** in 1942 the FBI investigated Inga Arvad, a Danish journalist suspected of being a Nazi spy, who was romantically involved with a young Navy officer, John F. Kennedy. (Wikipedia, Inga Arvad) A government man romantically tied to a suspected spy was a real wartime scandal.
+
 ## 4-F men on the home front
 
 - 4-F meant unfit for service on physical, mental or moral grounds; the military rejected these men entirely. Nearly half of the men examined did not make the cut. (National Park Service)
@@ -46,6 +53,9 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - [J. Edgar Hoover (FBI history)](https://www.fbi.gov/history/directors/j-edgar-hoover)
 - [World War, Cold War, 1939-1953 (FBI history)](https://www.fbi.gov/history/brief-history/world-war-cold-war)
 - [Walter Walsh (Wikipedia)](https://en.wikipedia.org/wiki/Walter_Walsh)
+- [J. Edgar Hoover (History.com)](https://www.history.com/topics/us-government/j-edgar-hoover)
+- [Dillinger and the rise of the FBI (PBS American Experience)](https://www.pbs.org/wgbh/americanexperience/features/dillinger-rise-fbi/)
+- [Inga Arvad (Wikipedia)](https://en.wikipedia.org/wiki/Inga_Arvad)
 - [Unfit for Service (National Park Service)](https://www.nps.gov/articles/000/unfit-for-service-physical-fitness-and-civic-obligation-in-world-war-ii.htm)
 - [Disability and the WWII Home Front (National Park Service)](https://www.nps.gov/articles/000/disability-and-the-world-war-ii-home-front-introduction.htm)
 - [Smith, 4-F: The Forgotten Unfit (TWU thesis)](https://twu-ir.tdl.org/handle/11274/325)
