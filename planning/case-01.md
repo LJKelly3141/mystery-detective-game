@@ -10,7 +10,7 @@ The author needs a world in their head they can walk around in, whatever ends up
 
 ### Cutscenes are the detective telling the story
 
-**Decided (replaces flashbacks):** plot that has to be delivered rather than played comes as **the detective telling the story after the fact**, in a brisk, wry first-person voice in the manner of Rex Stout's Archie Goodwin. Logan hates flashbacks (and his mother did too); a narrator recounting what happened is a different, better device. It also frames the opening. Model: `planning/case-01-narrative.md`, approved by Logan as "perfect."
+**Decided (replaces flashbacks):** the detective narrates the whole game in the first person, past tense (decided 2026-12-11; GAME_MASTER.md updated). Also: plot that has to be delivered rather than played comes as **the detective telling the story after the fact**, in a brisk, wry first-person voice in the manner of Rex Stout's Archie Goodwin. Logan hates flashbacks (and his mother did too); a narrator recounting what happened is a different, better device. It also frames the opening. Model: `planning/case-01-narrative.md`, approved by Logan as "perfect."
 
 Earlier version, superseded: deliver it as flashbacks. The present is the open world, with no predefined plot; the past is fixed, so telling past events directly makes sense there.
 

@@ -12,6 +12,10 @@
 - Tone (cozy, noir, gothic, comic...):
 - The detective: <who the player is and why they are here>
 
+## Narrator's voice
+
+<The detective tells the story in the first person, after the fact. Describe the voice: temperament, humor, vocabulary, habits of speech. Include a short sample paragraph.>
+
 ## Opening
 
 <The first scene the player reads. Where they stand, who called them, what they know so far.>

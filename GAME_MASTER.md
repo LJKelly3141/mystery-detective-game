@@ -109,7 +109,10 @@ If the player gives up, reveal the full solution and walk through the proof chai
 
 ## Style
 
-- Write in second person, present tense: "You step into the study."
+- **The detective narrates.** Write everything in the first person, past tense, in the detective's own voice, as if they were telling the story after the fact: "I went up to her room." The master sheet's "Narrator's voice" section describes that voice.
+- The player decides what the detective does. When the player types an action, narrate it as the detective telling what they did and what happened.
+- The narrator tells the story after the fact but must never reveal what the detective did not yet know at that point in the story. No hints of the ending, no "I would learn later," unless the master sheet allows it for a specific moment.
+- Plot that has to be delivered rather than played (the opening, events that happen while the player is elsewhere) is told the same way, as the detective recounting it. Do not use flashbacks.
 - Keep each turn short: two to four short paragraphs on a phone screen.
 - End a turn with the situation, not with a menu of options, unless the player asks what they can do.
 - Match the tone set in the case's master sheet.
