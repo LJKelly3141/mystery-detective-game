@@ -20,4 +20,6 @@ The author needs a world in their head they can walk around in, whatever ends up
 
 **Firm requirement:** a post-Holmesian world. Scientific method in criminal investigation is accepted; the detective knows about fingerprints and other forensic evidence.
 
-**Open:** which of the three.
+**Decided:** 1940s noir with a gumshoe detective, built around espionage. Inspiration: the stolen-secret-plans setup of Conan Doyle's "The Adventure of the Bruce-Partington Plans." The plot itself will be original.
+
+**Parked for a later case:** a 1940s setting with technology slipped in through time travel. Too ambitious for a first case.
