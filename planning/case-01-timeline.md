@@ -53,7 +53,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 |------|---------------|-----|
 | Day 1 or 2 | Tom is assigned to the case. He starts writing his recusal; Greta's best friend confronts him and insists he stay and find her. Proposed: this is the game's opening scene. | D / P |
 | Day 1 onward | The Army intelligence officer arrives and guards the Army's secret, clashing with Tom. | D |
-| Days 1 to 3 | Proposed: the spy, as the investigating inspector, interviews Greta's coworkers and draws out her best friend, who innocently tells him about Greta's life, her drawing and her "Tom." | D (she is the leak) / P (how) |
+| Days 1 to 3 | (DECIDED 2026-12-13) The spy, as the investigating inspector, interviews Greta's coworkers and draws out her best friend, who innocently tells him about Greta's life, her drawing and her "Tom." | D |
 | Days 2 to ? | At the farmhouse darkroom the ring shrinks the stolen pages to microdots. Most go on Greta's drawing of Tom; a few go on the portfolio. They forge a chatty letter home in Greta's voice about her new boyfriend, enclosing the portrait. | D |
 | Day ? | Tom notices the portfolio is missing and starts searching for it. He finds the loose page. | D |
 | Day ? | The best friend begins to realize she was used. The ring stages an accident; she survives, badly hurt, and cannot talk for a while. | D |
@@ -79,7 +79,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 1. **How long the game lasts.** DECIDED 2026-12-13: about three weeks, from Day 0 to the sailing in mid-April, long enough for the microdot work, the letter and the train, short enough to feel urgent.
 2. **How the inspector removes pages unnoticed** when a dozen people saw the envelope. DECIDED 2026-12-13: no one counted the pages at the table; the shortfall only shows when London's list is compared with what Chicago sent on, and by then Greta is gone.
 3. **Why the ring abducts Greta so fast.** Proposed: she was the one who handled and logged the envelope, so she is the obvious suspect and also the one witness who might notice pages missing.
-4. **When the friend talks to the spy:** before Day 0 or after. Proposed: after, during his witness interviews. If before, the spy may already know her boyfriend is FBI.
+4. **When the friend talks to the spy:** before Day 0 or after. DECIDED 2026-12-13: after, during his witness interviews. If before, the spy may already know her boyfriend is FBI.
 5. **Does the ring know Tom is FBI?** If they learn it mid-game, that is a dangerous turn.
 6. **Ernest's service and death:** branch, theater and date.
 7. **The father:** when and how he died.
