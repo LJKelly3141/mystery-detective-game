@@ -7,7 +7,7 @@ Contains Claude's PROPOSED fill-ins, not yet approved by Logan:
 - [DECIDED 2026-12-13] the game lasts about three weeks (Day 0 in late March to a sailing in mid-April)
 - [DECIDED 2026-12-13] nobody counted the pages at the sorting table; the shortfall shows only against London's list
 - [DECIDED 2026-12-13] the ring takes Greta the same night, before the FBI can question her
-- the ring plants evidence in her room
+- [DECIDED 2026-12-13] the ring plants evidence in her room
 - the spy draws out Greta's friend while interviewing witnesses
 - the opening scene is Tom writing his recusal when the friend arrives
 - Tom joined the Bureau in the mid-1930s and was shot in 1936 or 1937; 4-F in 1942

@@ -44,7 +44,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | Day 0 | Washington and London are alerted; the FBI and Army intelligence are brought in. | D (history) |
 | Day 0 or 1 | The spy takes Greta's portfolio from her desk. One page comes loose and ends up somewhere telling (place open). | D / ? |
 | Night of Day 0 | The ring abducts Greta, after her shift, before the FBI can question her (timing DECIDED 2026-12-13), and takes her to the farmhouse. | D / P (timing) |
-| Day 1 | Proposed: the ring plants evidence in her room to make it look as if she fled with the pages. | P |
+| Day 1 | The ring plants evidence in her room to make it look as if she fled with the pages (DECIDED 2026-12-13). Each planted item is a little too neat, so a sharp detective can tell it was staged. | D |
 | Day 1 | Greta is missing; pages are missing; her signature is the last on record. She becomes the prime suspect. | D |
 
 ## The investigation (the game's present)
