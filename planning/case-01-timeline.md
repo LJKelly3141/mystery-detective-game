@@ -76,7 +76,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 
 ## Gaps the timeline exposes
 
-1. **How long the game lasts.** Proposed: about three weeks, from Day 0 to the sailing in mid-April, long enough for the microdot work, the letter and the train, short enough to feel urgent.
+1. **How long the game lasts.** DECIDED 2026-12-13: about three weeks, from Day 0 to the sailing in mid-April, long enough for the microdot work, the letter and the train, short enough to feel urgent.
 2. **How the inspector removes pages unnoticed** when a dozen people saw the envelope. Proposed: no one counted the pages at the table; the shortfall only shows when London's list is compared with what Chicago sent on, and by then Greta is gone.
 3. **Why the ring abducts Greta so fast.** Proposed: she was the one who handled and logged the envelope, so she is the obvious suspect and also the one witness who might notice pages missing.
 4. **When the friend talks to the spy:** before Day 0 or after. Proposed: after, during his witness interviews. If before, the spy may already know her boyfriend is FBI.
