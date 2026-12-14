@@ -5,7 +5,7 @@ Built from planning/case-01-timeline.md. Tone target: Rex Stout's Nero Wolfe boo
 
 Contains Claude's PROPOSED fill-ins, not yet approved by Logan:
 - [DECIDED 2026-12-13] the game lasts about three weeks (Day 0 in late March to a sailing in mid-April)
-- nobody counted the pages at the sorting table; the shortfall shows only against London's list
+- [DECIDED 2026-12-13] nobody counted the pages at the sorting table; the shortfall shows only against London's list
 - the ring takes Greta the same night, before the FBI can question her
 - the ring plants evidence in her room
 - the spy draws out Greta's friend while interviewing witnesses
