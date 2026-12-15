@@ -12,9 +12,13 @@ Contains Claude's PROPOSED fill-ins, not yet approved by Logan:
 - [DECIDED 2026-12-15] the opening scene is Tom writing his recusal when the friend arrives
 - [DECIDED 2026-12-15] Tom born 1912, joined the Bureau 1935, shot by a bank robber 1937; 4-F in 1942
 - [DECIDED 2026-12-15, CHANGED] the ring is a capable sleeper cell; this is the biggest thing they have ever had; mistakes come from improvising
-- details invented for texture: Tom is 32 with a law degree and was shot by a bank robber;
-  Greta is 26; her family came from Pomerania; he proposed on the Michigan Avenue bridge;
-  the sergeant's sister lives on the West Side; Tom and his partner have known each other ten years
+- details invented for texture:
+  - [DECIDED 2026-12-15] Tom is 32 with a law degree and was shot by a bank robber
+  - [DECIDED 2026-12-15] Greta is 26 (born 1917 or 1918)
+  - her family came from Pomerania
+  - he proposed on the Michigan Avenue bridge
+  - the sergeant's sister lives on the West Side
+  - Tom and his partner have known each other ten years
 Left deliberately vague because still open: names of the partner, the friend, the Army
 officer, the spy and the ring; Ernest's branch and theater; the father's death; where the
 loose page turns up; where the letter is intercepted.
