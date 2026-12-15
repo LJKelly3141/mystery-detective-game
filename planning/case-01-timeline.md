@@ -62,6 +62,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | Day ? | The letter with Tom's portrait is mailed toward Buenos Aires, addressed to a mail drop posing as family. | D / ? (address) |
 | Day ? | The ring forges a confession in Greta's name and plants it for Tom to find. It seems to close the case: a major red herring. | D |
 | Day ? | The best friend wakes and tells Tom what she let slip. | D |
+| Day ? (turning point, near the climax) | Stone realizes the FBI agent on the case is Greta's "Tom." Until now he has not connected the two. From here events move fast. (DECIDED 2026-12-15) | D / ? (what tips him off; exact order relative to neighboring rows) |
 | Day ? | Greta is drugged and moved south by train to New Orleans, with the portfolio, to be put on a ship to Latin America as if she fled. | D |
 
 ## The ending (best outcome)
@@ -80,7 +81,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 2. **How the inspector removes pages unnoticed** when a dozen people saw the envelope. DECIDED 2026-12-13: no one counted the pages at the table; the shortfall only shows when London's list is compared with what Chicago sent on, and by then Greta is gone.
 3. **Why the ring abducts Greta so fast.** DECIDED 2026-12-15: she was the one who handled and logged the envelope, so she is the obvious suspect and also the one witness who might notice pages missing.
 4. **When the friend talks to the spy:** before Day 0 or after. DECIDED 2026-12-13: after, during his witness interviews. If before, the spy may already know her boyfriend is FBI.
-5. **Does the ring know Tom is FBI?** If they learn it mid-game, that is a dangerous turn. DECIDED 2026-12-15: they know he is FBI as soon as he starts investigating the incident (Stone, as the inspector on the case, sees him on it).
+5. **Does the ring know Tom is FBI?** If they learn it mid-game, that is a dangerous turn. DECIDED 2026-12-15: they know he is FBI as soon as he starts investigating the incident (Stone, as the inspector on the case, sees him on it). Stone does not connect the agent to Greta's "Tom" until the turning point near the climax.
 6. **Ernest's service and death:** branch, theater and date.
 7. **The father:** when and how he died.
 8. **The ring's members** and their mistakes; **the Army officer**, **the partner** and **the best friend** need names.
