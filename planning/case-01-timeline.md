@@ -62,7 +62,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | Day ? | The letter with Tom's portrait is mailed toward Buenos Aires, addressed to a mail drop posing as family. | D / ? (address) |
 | Day ? | The ring forges a confession in Greta's name and plants it for Tom to find. It seems to close the case: a major red herring. | D |
 | Day ? | The best friend wakes and tells Tom what she let slip. | D |
-| Day ? (turning point, near the climax) | Stone realizes the FBI agent on the case is Greta's "Tom." Until now he has not connected the two. What tips him off: the portrait of Tom that carries the microdots; he recognizes the face as the agent he has been working beside (DECIDED 2026-12-15). From here events move fast. | D / ? (why he did not see the drawing earlier; exact order relative to neighboring rows) |
+| Day ? (turning point, near the climax) | Stone realizes the FBI agent on the case is Greta's "Tom." Until now he has not connected the two. What tips him off: the portrait of Tom that carries the microdots; he recognizes the face as the agent he has been working beside (DECIDED 2026-12-15). From here events move fast.  Why not sooner: he took the portfolio but never paged through it; Hartwig and the Brauers chose the drawing, and Stone first looks at it when he checks the finished letter before it is mailed (DECIDED 2026-12-15). Consequence: the letter goes out near the climax, so the mailing row above belongs at this point. | D / ? (exact order of the other Day ? rows) |
 | Day ? | Greta is drugged and moved south by train to New Orleans, with the portfolio, to be put on a ship to Latin America as if she fled. | D |
 
 ## The ending (best outcome)
