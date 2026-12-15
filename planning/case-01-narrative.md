@@ -11,7 +11,7 @@ Contains Claude's PROPOSED fill-ins, not yet approved by Logan:
 - [DECIDED 2026-12-13] the spy draws out Greta's friend while interviewing witnesses
 - [DECIDED 2026-12-15] the opening scene is Tom writing his recusal when the friend arrives
 - [DECIDED 2026-12-15] Tom born 1912, joined the Bureau 1935, shot by a bank robber 1937; 4-F in 1942
-- the ring's sleeper work before Day 0 was low-level reporting on rail and war plants
+- [DECIDED 2026-12-15, CHANGED] the ring is a capable sleeper cell; this is the biggest thing they have ever had; mistakes come from improvising
 - details invented for texture: Tom is 32 with a law degree and was shot by a bank robber;
   Greta is 26; her family came from Pomerania; he proposed on the Michigan Avenue bridge;
   the sergeant's sister lives on the West Side; Tom and his partner have known each other ten years
