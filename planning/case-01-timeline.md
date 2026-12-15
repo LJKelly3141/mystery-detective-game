@@ -80,7 +80,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 2. **How the inspector removes pages unnoticed** when a dozen people saw the envelope. DECIDED 2026-12-13: no one counted the pages at the table; the shortfall only shows when London's list is compared with what Chicago sent on, and by then Greta is gone.
 3. **Why the ring abducts Greta so fast.** DECIDED 2026-12-15: she was the one who handled and logged the envelope, so she is the obvious suspect and also the one witness who might notice pages missing.
 4. **When the friend talks to the spy:** before Day 0 or after. DECIDED 2026-12-13: after, during his witness interviews. If before, the spy may already know her boyfriend is FBI.
-5. **Does the ring know Tom is FBI?** If they learn it mid-game, that is a dangerous turn.
+5. **Does the ring know Tom is FBI?** If they learn it mid-game, that is a dangerous turn. DECIDED 2026-12-15: they know he is FBI as soon as he starts investigating the incident (Stone, as the inspector on the case, sees him on it).
 6. **Ernest's service and death:** branch, theater and date.
 7. **The father:** when and how he died.
 8. **The ring's members** and their mistakes; **the Army officer**, **the partner** and **the best friend** need names.
