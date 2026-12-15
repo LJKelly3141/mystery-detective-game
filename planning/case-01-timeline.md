@@ -16,12 +16,12 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | c. 1912 | Tom and Ernest Garrity born, twins, Irish-American. | D (year from "early 30s") |
 | c. 1916 to 1919 | Greta Kruger born in Chicago, a natural-born citizen. | D (from "mid to late 20s") |
 | Their boyhood | The Garritys' mother dies. Their father is also dead by 1944, so Ernest is Tom's only family. When and how the father died is open. | D / ? |
-| Mid-1930s | Tom joins the FBI, with the law or accounting training Hoover required. Proposed: 1935 or 1936. | D / P |
-| Mid-1930s | Tom is shot through the lung in a raid during the Bureau's gangster era. Proposed: 1936 or 1937. He recovers well enough to keep his job. | D / P |
+| 1935 | Tom (born 1912) joins the FBI at 23, with the law degree Hoover required. DECIDED 2026-12-15. | D |
+| 1937 | A bank robber shoots Tom through the left lung during a raid. He recovers well enough to keep his job. DECIDED 2026-12-15. | D |
 | 1930s | The future spy, who had lived in America for years, returns to Germany, is trained by German military intelligence in Hamburg, and is sent back before the war with an American accent, good papers and orders to get a government job and wait. Proposed: back in the U.S. by 1939. | D / P |
 | c. 1940 to 1943 | The spy joins the Post Office, proposed first as a clerk, and is appointed a postal inspector in 1943 amid the wartime turnover. The ring (four to six) gathers around a farmhouse north of Chicago. Proposed sleeper purpose: low-level reporting on Chicago rail and war-plant traffic, so the ring exists but has never done anything this big. | D / P |
 | Dec 1941 | The U.S. enters the war. | History |
-| 1942 | Tom is rated 4-F at his induction exam because of the lung. Ernest goes into the service and overseas (branch and theater open). | D / P (date) / ? |
+| 1942 | Tom is rated 4-F at his induction exam because of the lung. Ernest goes into the service and overseas (branch and theater open). | D (4-F date DECIDED 2026-12-15) / ? |
 | 1942? | Greta starts at the Chicago Main Post Office as a sorting and registry clerk; her best friend works there too. | D / ? (date) |
 
 ## Autumn 1943 to Day 0
