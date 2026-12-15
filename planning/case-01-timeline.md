@@ -18,8 +18,8 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | Their boyhood | The Garritys' mother dies. Their father is also dead by 1944, so Ernest is Tom's only family. When and how the father died is open. | D / ? |
 | 1935 | Tom (born 1912) joins the FBI at 23, with the law degree Hoover required. DECIDED 2026-12-15. | D |
 | 1937 | A bank robber shoots Tom through the left lung during a raid. He recovers well enough to keep his job. DECIDED 2026-12-15. | D |
-| 1930s | The future spy, who had lived in America for years, returns to Germany, is trained by German military intelligence in Hamburg, and is sent back before the war with an American accent, good papers and orders to get a government job and wait. Proposed: back in the U.S. by 1939. | D / P |
-| c. 1940 to 1943 | The spy joins the Post Office, proposed first as a clerk, and is appointed a postal inspector in 1943 amid the wartime turnover. The ring (four to six) gathers around a farmhouse north of Chicago. DECIDED 2026-12-15: a capable, well-trained sleeper cell, kept quiet and waiting; this is the biggest thing they have ever had. Their mistakes come from having to improvise on a job they did not plan, not from incompetence. | D (spy as clerk first still P) |
+| 1930s | The future spy, who had lived in America for years, returns to Germany, is trained by German military intelligence in Hamburg, and is sent back before the war with an American accent, good papers and orders to get a government job and wait. Back in the U.S. by 1939 (DECIDED 2026-12-15). | D |
+| c. 1940 to 1943 | The spy joins the Post Office, first as a clerk (DECIDED 2026-12-15), and is appointed a postal inspector in 1943 amid the wartime turnover. The ring (four to six) gathers around a farmhouse north of Chicago. DECIDED 2026-12-15: a capable, well-trained sleeper cell, kept quiet and waiting; this is the biggest thing they have ever had. Their mistakes come from having to improvise on a job they did not plan, not from incompetence. | D |
 | Dec 1941 | The U.S. enters the war. | History |
 | 1942 | Tom is rated 4-F at his induction exam because of the lung. Ernest goes into the service and overseas (branch and theater open). | D (4-F date DECIDED 2026-12-15) / ? |
 | 1942? | Greta starts at the Chicago Main Post Office as a sorting and registry clerk; her best friend works there too. | D / ? (date) |
@@ -29,7 +29,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | When | What happened | Tag |
 |------|---------------|-----|
 | Autumn 1943 | Tom works a mail fraud case at the post office; Greta helps him; they meet. | D |
-| Autumn 1943 | Proposed: Tom also meets Greta's best friend, and works alongside postal inspectors on the fraud case. Whether he meets the spy then is open. | P / ? |
+| Autumn 1943 | Tom also meets Greta's best friend, and works alongside postal inspectors on the fraud case. He does not meet the spy then (DECIDED 2026-12-15). | D |
 | Winter 1943 to 1944 | The relationship deepens. Greta asks to keep it secret to protect his career. She draws a portrait of Tom and keeps it in her portfolio at her desk. | D |
 | Early 1944 | They become secretly engaged. Tom may tell Ernest in a letter. | D / idea |
 | Spring 1944 | Ernest is killed overseas. Proposed: killed shortly before or during the game, so the telegram reaches Tom mid-game. Where and how is open. | D / ? |
@@ -78,7 +78,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 
 1. **How long the game lasts.** DECIDED 2026-12-13: about three weeks, from Day 0 to the sailing in mid-April, long enough for the microdot work, the letter and the train, short enough to feel urgent.
 2. **How the inspector removes pages unnoticed** when a dozen people saw the envelope. DECIDED 2026-12-13: no one counted the pages at the table; the shortfall only shows when London's list is compared with what Chicago sent on, and by then Greta is gone.
-3. **Why the ring abducts Greta so fast.** Proposed: she was the one who handled and logged the envelope, so she is the obvious suspect and also the one witness who might notice pages missing.
+3. **Why the ring abducts Greta so fast.** DECIDED 2026-12-15: she was the one who handled and logged the envelope, so she is the obvious suspect and also the one witness who might notice pages missing.
 4. **When the friend talks to the spy:** before Day 0 or after. DECIDED 2026-12-13: after, during his witness interviews. If before, the spy may already know her boyfriend is FBI.
 5. **Does the ring know Tom is FBI?** If they learn it mid-game, that is a dangerous turn.
 6. **Ernest's service and death:** branch, theater and date.
