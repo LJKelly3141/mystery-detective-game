@@ -9,7 +9,7 @@ Contains Claude's PROPOSED fill-ins, not yet approved by Logan:
 - [DECIDED 2026-12-13] the ring takes Greta the same night, before the FBI can question her
 - [DECIDED 2026-12-13] the ring plants evidence in her room
 - [DECIDED 2026-12-13] the spy draws out Greta's friend while interviewing witnesses
-- the opening scene is Tom writing his recusal when the friend arrives
+- [DECIDED 2026-12-15] the opening scene is Tom writing his recusal when the friend arrives
 - Tom joined the Bureau in the mid-1930s and was shot in 1936 or 1937; 4-F in 1942
 - the ring's sleeper work before Day 0 was low-level reporting on rail and war plants
 - details invented for texture: Tom is 32 with a law degree and was shot by a bank robber;

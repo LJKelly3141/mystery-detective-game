@@ -51,7 +51,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 
 | When | What happened | Tag |
 |------|---------------|-----|
-| Day 1 or 2 | Tom is assigned to the case. He starts writing his recusal; Greta's best friend confronts him and insists he stay and find her. Proposed: this is the game's opening scene. | D / P |
+| Day 1 or 2 | Tom is assigned to the case. He starts writing his recusal; Greta's best friend confronts him and insists he stay and find her. DECIDED 2026-12-15: this is the game's opening scene. | D |
 | Day 1 onward | The Army intelligence officer arrives and guards the Army's secret, clashing with Tom. | D |
 | Days 1 to 3 | (DECIDED 2026-12-13) The spy, as the investigating inspector, interviews Greta's coworkers and draws out her best friend, who innocently tells him about Greta's life, her drawing and her "Tom." | D |
 | Days 2 to ? | At the farmhouse darkroom the ring shrinks the stolen pages to microdots. Most go on Greta's drawing of Tom; a few go on the portfolio. They forge a chatty letter home in Greta's voice about her new boyfriend, enclosing the portrait. | D |
