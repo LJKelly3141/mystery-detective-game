@@ -41,7 +41,7 @@ Harold Stone, who leads them, has his own sheet. The four are capable and well t
 - **Role:** ring member. Courier and driver.
 - **Appearance:** twenty-five, good-looking, fair, a leather jacket. Restless.
 - **Manner and voice:** Chicago accent, joking, cocky. Sweats when he lies.
-- **Background:** born in Chicago to German immigrants. His car is registered in care of Hartwig's studio. His draft board has him down as a farm hand for August Brauer of Johnsburg.
+- **Background:** born in Chicago to German immigrants. His car is registered in care of Hartwig's studio. His draft board has him down as a farm hand for August Brauer, with the town left out.
 - **During the crime:**
   - Day 0: idles his car for twenty minutes at the post office loading dock, tells Greta that her father is ill, and drives her to the farm.
   - Day 1: plants the evidence in her room, posing as a telephone man.
@@ -50,7 +50,7 @@ Harold Stone, who leads them, has his own sheet. The four are capable and well t
 - **Says:** that he hauls feed.
 - **Cracks:** if caught in a lie he runs or jokes. He never names Stone.
 
-**Three ways to Johnsburg:** the coupons at the pump, his draft record, and the landlady's telephone man, whom she can describe.
+**The way to the farm:** the coupons name the town, and the draft record names the farmer. Mrs. Pell can identify Kranz as the telephone man.
 
 ## By episode
 

@@ -44,3 +44,7 @@ Total: about 4 to 8 hours. The player reads about 35,200 words (saved games incl
 ## Still not tested
 
 Asking for the answer, losing and going back to a checkpoint, the Claude app itself, and a real person.
+
+## Changed since
+
+All twelve problems were fixed on 2026-12-24, with Logan's approval. An independent read then found every episode solvable and 14 small gaps, which were closed. Those last changes have not been reread, and none of it has been played.

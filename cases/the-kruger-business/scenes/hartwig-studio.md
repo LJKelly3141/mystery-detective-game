@@ -6,7 +6,7 @@ A shop front on the North Side with brides in the window. A card on the door say
 
 ## Found by searching
 
-- **The neighbor, a baker:** Mr. Hartwig has been gone two weeks. A young fellow in a leather jacket comes by for boxes.
+- **The neighbor, a baker:** Mr. Hartwig has been gone two weeks. A young fellow in a leather jacket comes by for boxes. Takes them out to the country, he says, up past the lakes.
 - **The supply bills in the letter box:** film and plates far finer than a wedding calls for.
 - **The brides in the window:** retouched so well that it takes a while to see it.
 

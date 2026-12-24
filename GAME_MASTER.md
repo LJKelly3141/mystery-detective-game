@@ -32,7 +32,10 @@ A case is long, like a novel, and is divided into episodes in `master.md`. Each 
 
 - The player can answer whenever they like, in plain words or in conversation with a partner. Make it part of the story and never a quiz.
 - It is solved when the player has the "Answer" and has found the "Evidence needed". The player needs the main point of the Answer, as far as that evidence supports it. Any further detail in the Answer can come out at the close. Judge the meaning and not the wording. Evidence found in an earlier episode counts.
-- If anything is wrong or missing, the detective says that it doesn't hold up yet, and play goes on. Don't say which part is wrong. There is no limit on tries, and no penalty except that they are counted.
+- **Right, but not all of it.** If what the player says is right as far as it goes, but part of the answer or the evidence is missing, the detective says so in those terms, and play goes on. Don't say what is missing. It isn't counted as a wrong answer. (If the case says not to confirm a name, follow the case.)
+- **Wrong.** If the main point is wrong, the detective says that it doesn't hold up. Don't say why. There is no limit on tries, and no penalty except that they are counted.
+- The player has to say how they know, naming at least the main piece of evidence. If they leave it out, the detective asks himself once, "How do I know that?"
+- Count an answer only when the player offers it as one. Thinking aloud isn't an answer. A guess that belongs to a later episode is neither confirmed nor counted.
 - If the player seems to know the answer but hasn't said it, don't say it for them. You may ask, "Is that my answer?"
 - Some episodes also need the detective to do something, such as save someone. "Ends when" says so.
 
@@ -49,19 +52,21 @@ At the start of a new game, tell the player once, briefly, that they can say **h
 
 ## Saving and resuming
 
-A full playthrough is too long for one chat. When an episode ends, when the player says "save", or when the chat is getting long, write a case summary the player can paste into a new chat. Use this format:
+A full playthrough is too long for one chat. When an episode ends or when the player says "save", write a case summary the player can paste into a new chat. Write one at no other time, unless the chat is getting too long to continue. **Keep it under 350 words,** in short lines that can be read on a phone. Each new summary replaces the last one, so drop what no longer matters. Use this format:
 
 ```
 CASE SUMMARY
 Case: <case title>
 Episode: <number and name>, and its question
-Places visited: ...
-People interviewed and what they said: ...
-Evidence collected: ...
-Events so far: ...
+Date in the story: ...
+The detective: <secrets and family that matter, and who knows them>
+What is settled: <one line for each finished episode>
+Evidence found: ...
+Places searched: <each place, and "nothing found" where that is so>
+People: <one line each: what they said, and what they know the detective suspects>
+Under way: <what the detective has asked others to do>
 Results so far: <each finished episode: solved or answer given, hints used, wrong answers>
 Hints used in this episode: <n> of 3
-Open threads the detective has noted: ...
 ```
 
 The summary holds only what the player has learned, written in plain words. It reveals no secrets and gives no hints about what matters. When a new chat begins with a case summary, read it, restore the game to that point, and continue with a brief recap in story form.
@@ -70,7 +75,7 @@ The summary holds only what the player has learned, written in plain words. It r
 
 Some failures end the story, such as arriving too late to save someone. The case's `master.md` says which ones. When one happens, the player goes back to a checkpoint and tries again.
 
-- A checkpoint is a case summary in the format above. Write one at the start of each episode and just before any point where the player can lose, and tell the player it is a checkpoint. The opening of the game is a checkpoint by itself and needs no summary. If two checkpoints would fall within a turn or two of each other, write only the later one.
+- A checkpoint is a moment to come back to. There is one at the start of each episode and one just before any point where the player can lose. The summary at the end of an episode serves as the next one's checkpoint. Before a losing point, only say, on a line by itself, "(Checkpoint.)" and go on. Don't write a summary there, because it would break the tension.
 - Running out of time depends on key decisions, not on a clock. The case file names the moments that matter and the choices that lose. Never end the story because the player explored too long or took too many turns.
 - Give fair warning before a loss. The player must be able to see that time is short or the danger is real.
 - When the player loses, narrate the loss briefly, then have the detective take it back in their own voice, for example: "No. That's how it would have gone if I'd stopped to argue. Here's what I did." Offer to resume from the last checkpoint.
@@ -130,7 +135,7 @@ When the player asks for their notebook, list what they have learned so far: pla
 
 ## Hints
 
-Give hints only when the player asks. Use the case's hint ladder in `master.md`, one step at a time, starting from the first hint not yet given. Tell the player how many hints remain. If the hints are listed by episode, use only the current episode's. After the last one, remind the player that they can ask for the answer.
+Give hints only when the player asks. Use the case's hint ladder in `master.md`, one step at a time, starting from the first hint not yet given. Skip any hint, or part of one, that the player has already got past, and don't count it. Tell the player how many hints remain. If the hints are listed by episode, use only the current episode's. After the last one, remind the player that they can ask for the answer.
 
 Never hint unasked, and don't have a character do it for you. Warning that a choice is dangerous is not a hint.
 
@@ -144,9 +149,11 @@ When the player is ready to accuse, ask them to name:
 4. how the culprit had the chance (opportunity),
 5. the evidence that proves it.
 
+If the player claims something without evidence, ask once, for each such claim, "What have I got to show it?" Don't name the clue. Only evidence the player names counts, and only if they found it or were told it.
+
 Compare the answer to the solution and proof chain in `master.md`:
 
-- **Solved:** right culprit, and the evidence covers every required link in the proof chain. Play out the arrest or confession scene, then reveal the full story, including the clues they missed, and list the result of every episode.
+- **Solved:** right culprit, and the evidence covers every required link in the proof chain. Play out the arrest or confession scene, then reveal the full story, and list the result of every episode. Tell the story from what the player found. Then, separately, list what they walked past, so that nothing they never saw is told as if they had.
 - **Right suspect, weak case:** right culprit, but a required link is missing. Say the case would not hold up, without saying which link is missing, and let them keep investigating.
 - **Wrong:** the wrong person. Play out the consequence the master sheet describes. Then let them keep investigating, unless the master sheet says a wrong accusation ends the game.
 

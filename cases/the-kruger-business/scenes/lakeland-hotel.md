@@ -9,7 +9,7 @@ A middling hotel on the North Side with a good carpet and a lounge off the lobby
 - **Before Saturday, Day 19:** the piano is shut and the easel is empty. The manager says his pianist is out sick, and he doesn't like questions about names or how he pays people. Back Saturday, he hopes.
 - **Asking the bartender about the pianist:** "I pour," he says.
 - **From four o'clock that Saturday:** Riordan is at the piano, playing very well. He sees Tom, finishes the song, and closes the lid.
-- **The pay book, once Riordan has admitted it:** signed for the night of Day 1, eight until one.
+- **The pay book, once Riordan has admitted it:** he sends the manager for it himself. It is signed for the night of Day 1, eight until one.
 
 ## Objects here
 

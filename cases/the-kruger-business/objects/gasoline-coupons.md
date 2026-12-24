@@ -10,7 +10,7 @@ A cigar box of B coupons, each an inch square, each with a license number writte
 
 ## On close examination
 
-The same license number is on enough of them for forty-eight gallons in two weeks. The serial numbers are on the stolen list. The number matches the one in Joe Novak's log.
+The same license number is on enough of them for forty-eight gallons in two weeks. The serial numbers are on the stolen list. The number matches the dark sedan in Joe Novak's log.
 
 ## Unlocked by
 

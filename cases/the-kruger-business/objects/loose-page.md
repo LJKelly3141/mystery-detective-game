@@ -14,7 +14,7 @@ A pencil drawing of Clara Lindquist at her desk, stern and rather beautiful, sig
 
 ## Unlocked by
 
-Getting into the gallery and searching with a light.
+Getting into the gallery and looking around. Any light will do.
 
 ## Link to the crime
 

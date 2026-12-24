@@ -22,8 +22,8 @@ Witnesses and officials with small parts. All of them tell the truth unless note
 
 - **Where:** the post office loading dock, nights. On leave from Day 2 until Episode 5.
 - **Manner:** patriotic and easily annoyed. He has a boy in the Navy.
-- **Knows:** on the night of Day 0 a car sat idling for twenty minutes. He wrote down the license number, because of the wasted gasoline. A girl got in.
-- **Says:** the number if asked about that night. He mentions the girl only if asked whether anyone got in. He didn't see her face.
+- **Knows:** on the night of Day 0 three cars waited at his dock, and he wrote down all three numbers, because of the wasted gasoline. See the loading dock scene for the times and who got in.
+- **Says:** what he saw, if asked. He doesn't know which one matters, and he never saw any of the girls' faces.
 - **Also knows:** Inspector Riordan often leaves by the street stair after seven, with something flat under his arm. He can't say about lately, because he has been away. Asked about Tuesday night itself, he saw Riordan go a little after seven, and then the trucks came in and he saw nobody. He says so if asked about inspectors or the street stair.
 
 ## Agnes Riordan, the inspector's sister

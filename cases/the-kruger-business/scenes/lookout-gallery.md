@@ -6,7 +6,7 @@ A door that looks like a cupboard, a steep stair, and then a wooden tunnel barel
 
 ## Found by searching
 
-- **Searching the floor with a light (Day 2 on):** the loose page from Greta's portfolio, against the wall near the second stair.
+- **Looking around up there at all, with any light (Day 2 on):** the loose page from Greta's portfolio, against the wall near the second stair.
 - **The second stair:** leads down to the street side of the building. A man could leave this way without crossing the work floor. The dust on it is worn in the middle, as if someone does so often.
 - **A folding chair and a cigar end, halfway along:** Whitcomb's.
 
@@ -25,5 +25,5 @@ Sorting floor, the street.
 ## By episode
 
 - **Getting in:** the player needs an inspector's key. Whitcomb refuses. From Day 2, Stone lends his without being asked twice, because he does not know the page is there.
-- **After the loose page is found:** the lock has been changed, on Whitcomb's orders.
+- **After the loose page is found:** the lock has been changed, on Whitcomb's orders. Stone lends the new key as readily as the old one.
 

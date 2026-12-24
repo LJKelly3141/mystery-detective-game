@@ -372,3 +372,17 @@ Details chosen for him, and overturnable: the eight questions, what evidence eac
 A fast mode was also discussed. Logan decided on 2026-12-23 that it is not needed now.
 
 An independent read checked that every episode can be solved (2026-12-23). It found no missing evidence, but three answers asked for facts the player couldn't know and several lines could give Stone away early. Those were fixed, and the fixes have not been reread or played.
+
+## Fixes after the second playtest
+
+Made 2026-12-24, approved by Logan as a group. He can overturn any detail.
+
+- **Episode 1:** the first day is a cut scene after a move or two. The loose page is now required, and anyone who looks around the gallery finds it.
+- **Episode 3:** the question is now what happened in the gallery, and the second man's name isn't part of the answer.
+- **Episode 5:** the dock guard's log has three cars, and the player works out which was Greta's.
+- **Episode 6:** Pruitt has three slips (a pump, a car, a farm hand's employer), and the player works out where to go. The confession comes on Thursday and the farm is on Friday.
+- **Episode 7:** the player must have evidence against Stone and must also clear Riordan. Riordan's hotel matches are seen early.
+- **Saved games:** under 350 words, only between episodes or when asked.
+- **"Right, but not all of it"** is now a reply of its own, and isn't counted as wrong.
+- **The accusation:** only evidence the player names counts.
+- **The closing explanation** lists what the player missed separately.

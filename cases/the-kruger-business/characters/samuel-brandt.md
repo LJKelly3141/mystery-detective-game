@@ -30,6 +30,7 @@ Not in Chicago until Day 1. Receives the envelope from Whitcomb that morning, an
 
 ## What he knows
 
+- The sealed envelope weighed 1 pound 5 ounces when it reached him on Tuesday, before it was opened.
 - How many pages are missing. He will not say what they were.
 - The original wrapper is his (it is in Washington until event 7), with Greta's note and the weight she wrote. It means nothing to him until Tom compares it with the vault ledger.
 - Enough to guess what they were for. His son is one of the men it is for.
