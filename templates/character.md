@@ -34,6 +34,6 @@
 
 <The evidence or condition that changes their story, and what they say then.>
 
-## By chapter
+## By episode
 
-<How their location, knowledge, or behavior changes in each chapter.>
+<How their location, knowledge, or behavior changes in each episode.>

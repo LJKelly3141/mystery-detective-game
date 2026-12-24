@@ -357,3 +357,18 @@ Made 2026-12-23, approved by Logan as a group. He can overturn any detail.
 - **The afterword** follows the approved narrative. Added: Lindquist keeps her post, Whitcomb gets his full pension, Riordan keeps his badge, Dot recovers.
 - **Cut scenes:** a new rule in `GAME_MASTER.md` and a list in `master.md`. They cover travel, waiting and dull errands, and are never flashbacks.
 - **The narrator no longer draws conclusions** for the player.
+
+## Eight episodes
+
+Decided by Logan 2026-12-23, replacing the six chapters.
+
+- **Each episode has its own question** and moves the whole mystery one step.
+- **The player must solve each one to move on,** with the right answer and the evidence for it.
+- **Hints only when asked.** The built-in nudges from Dot, Pruitt and Stone were taken out.
+- **The player can ask for the answer and move on,** so nobody is stuck for good.
+
+Details chosen for him, and overturnable: the eight questions, what evidence each one needs, three hints apiece, unlimited tries, a tally of hints and wrong answers, a note in Dot's pocketbook that makes Episode 4 solvable, and Clara's remark that leads to Whitcomb.
+
+A fast mode was also discussed: the player would choose it at the start of an episode, and cut scenes would hand over the routine clues. Not built.
+
+An independent read checked that every episode can be solved (2026-12-23). It found no missing evidence, but three answers asked for facts the player couldn't know and several lines could give Stone away early. Those were fixed, and the fixes have not been reread or played.

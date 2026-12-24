@@ -25,7 +25,7 @@ Sunday, about eleven. A long upstairs room full of empty desks, ceiling fans, an
 
 The docks.
 
-## By chapter
+## By episode
 
 - **Event 10 only.**
 

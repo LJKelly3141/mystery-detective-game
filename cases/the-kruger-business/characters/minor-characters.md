@@ -20,7 +20,7 @@ Witnesses and officials with small parts. All of them tell the truth unless note
 
 ## Joe Novak, loading dock guard
 
-- **Where:** the post office loading dock, nights. On leave from Day 2 until Chapter 3.
+- **Where:** the post office loading dock, nights. On leave from Day 2 until Episode 5.
 - **Manner:** patriotic and easily annoyed. He has a boy in the Navy.
 - **Knows:** on the night of Day 0 a car sat idling for twenty minutes. He wrote down the license number, because of the wasted gasoline. A girl got in.
 - **Says:** the number if asked about that night. He mentions the girl only if asked whether anyone got in. He didn't see her face.

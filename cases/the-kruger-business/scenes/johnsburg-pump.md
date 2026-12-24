@@ -22,8 +22,8 @@ One pump, a tin roof, a church steeple over the bare trees. The talk at the coun
 
 The farmhouse, Chicago.
 
-## By chapter
+## By episode
 
-- **Before Chapter 4:** there is no reason to come here.
-- **Chapter 4:** on the way to the farm. Stopping here doesn't make the player late.
+- **Before Episode 6:** there is no reason to come here.
+- **Episode 6:** on the way to the farm. Stopping here doesn't make the player late.
 

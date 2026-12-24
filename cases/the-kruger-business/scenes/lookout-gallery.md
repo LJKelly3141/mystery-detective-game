@@ -22,7 +22,7 @@ A door that looks like a cupboard, a steep stair, and then a wooden tunnel barel
 
 Sorting floor, the street.
 
-## By chapter
+## By episode
 
 - **Getting in:** the player needs an inspector's key. Whitcomb refuses. From Day 2, Stone lends his without being asked twice, because he does not know the page is there.
 - **After the loose page is found:** the lock has been changed, on Whitcomb's orders.

@@ -53,9 +53,9 @@ To the Bureau, the plain truth: she was taken, she was held, and she wrote no co
 
 ## What makes her crack
 
-Nothing. She is telling the truth. Alone with Tom, or in the back of the car, she tells him her two clues if he asks what the ring knew and what they called her.
+Nothing. She is telling the truth. Alone with Tom, or in the back of the car, she tells him her two clues: what the ring knew, and what they called her.
 
-## By chapter
+## By episode
 
 - **Before event 8:** missing. She can't be found or contacted.
 - **Event 8:** at the farmhouse. Tom has to arrest her.

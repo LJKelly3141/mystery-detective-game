@@ -26,7 +26,7 @@ Eleven desks, two of them empty for the duration of the war. A wall map of Illin
 
 Sorting floor, registry section, lookout gallery.
 
-## By chapter
+## By episode
 
 - **Event 8 onward:** Stone is often out.
 - **Event 9, Saturday:** closed from one o'clock, as on every Saturday. Nobody thinks anything of it.

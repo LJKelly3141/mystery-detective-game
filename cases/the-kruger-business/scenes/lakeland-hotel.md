@@ -24,7 +24,7 @@ A middling hotel on the North Side with a good carpet and a lounge off the lobby
 
 FBI office, the hospital, post office.
 
-## By chapter
+## By episode
 
 - **Before the matchbook is found:** there is no reason to come here.
-- **Chapter 5:** the hospital is near enough that Tom can be back before Dot wakes. Coming here doesn't make the player late.
+- **Episode 7:** the hospital is near enough that Tom can be back before Dot wakes. Coming here doesn't make the player late.

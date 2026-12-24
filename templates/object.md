@@ -4,7 +4,7 @@
 
 ## Where it is
 
-<Venue, and where in it. Note if it moves between chapters.>
+<Venue, and where in it. Note if it moves between episodes.>
 
 ## At a glance
 

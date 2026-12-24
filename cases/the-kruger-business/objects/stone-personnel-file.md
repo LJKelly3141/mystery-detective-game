@@ -16,7 +16,7 @@ A thin folder. Clerk, then inspector from 1943. Good reports.
 
 ## Unlocked by
 
-Asking Pruitt to look into the inspectors. He looks into all nine if asked, and takes a day longer. Riordan's file has a gap of its own. It gives him as a traveling salesman out of Davenport, Iowa, for a firm that closed in 1932, and nobody is left to ask. (He was playing in dance bands.) He has also turned down every night shift for three years.
+Asking Pruitt to look into the inspectors. If the player never asks, Pruitt writes on his own, and the answer comes that same Saturday. He looks into all nine if asked, and takes a day longer. Riordan's file has a gap of its own. It gives him as a traveling salesman out of Davenport, Iowa, for a firm that closed in 1932, and nobody is left to ask. (He was playing in dance bands.) He has also turned down every night shift for three years.
 
 ## Link to the crime
 

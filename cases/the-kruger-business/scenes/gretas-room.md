@@ -25,7 +25,7 @@ The second floor of a rooming house, up a stair that reports every step to Mrs. 
 
 The Krugers' house, FBI office, post office.
 
-## By chapter
+## By episode
 
 - **After event 7:** Mrs. Pell has rented the room. Greta's things are in a box in the hall.
 

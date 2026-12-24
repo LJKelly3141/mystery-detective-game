@@ -26,7 +26,7 @@ A white house at the end of a long lane, with a barn, a dog and no telephone lin
 
 The road back to Chicago.
 
-## By chapter
+## By episode
 
 - **Event 8:** the arrest. Tom must arrest Greta to stay on the case.
 - **If the player comes too late:** the house is empty and the stove is cold. The player goes back to the checkpoint.

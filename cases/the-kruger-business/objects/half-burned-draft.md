@@ -23,5 +23,5 @@ A real clue, link 4. It tells Tom that the portrait was mailed, and where. Pruit
 ## Who knows about it
 
 - **Greta's parents:** the family has no one in Argentina.
-- **Pruitt:** sees the four tries, and says that nobody practices her own handwriting.
+- **Pruitt:** sees the four tries. Asked what he makes of them, he says that nobody practices her own handwriting.
 

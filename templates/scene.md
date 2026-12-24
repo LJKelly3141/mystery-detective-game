@@ -20,12 +20,12 @@
 
 ## Who may be here
 
-<Characters and when, by chapter or time.>
+<Characters and when, by episode or time.>
 
 ## Exits
 
 <Venues reachable from here.>
 
-## By chapter
+## By episode
 
-<How this place changes in later chapters: locked, searched, a new body, and so on.>
+<How this place changes in later episodes: locked, searched, a new body, and so on.>

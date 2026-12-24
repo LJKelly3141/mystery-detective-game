@@ -43,20 +43,25 @@
 |------|-------|-----|-------|
 |      |       |     |       |
 
-## Chapters
+## Episodes
 
-<!-- Repeat this block for each chapter. -->
+<!-- Repeat this block for each episode. Aim for one sitting each. Every clue an episode needs must be findable in it or before it. -->
 
-### Chapter 1: <name>
+### Episode 1: <name>
 
 - Begins when: the game starts
 - Situation: <where characters are, which venues are open>
-- Events during this chapter: <what happens, and what triggers it>
-- Ends when: <the condition that moves the story to the next chapter>
+- Question: <open wording that doesn't give anything away>
+- Events: <what happens, and what triggers it>
+- Answer: <the one step this episode adds>
+- Evidence needed: <what the player must have found>
+- Ends when: <only if something must also be done>
+- Hints: <three, from gentle to direct; the third says exactly what to do>
+- Closes on: <the last moment, with a hook>
 
 ## Losing points and checkpoints
 
-<The failures the story can't survive, if any. A checkpoint falls at the start of every chapter and just before each losing point. Repeat this block for each.>
+<The failures the story can't survive, if any. A checkpoint falls at the start of every episode and just before each losing point. Repeat this block for each.>
 
 ### <Name of the moment>
 

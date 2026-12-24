@@ -26,7 +26,7 @@ None. What matters here is what is gone.
 
 Registry section, inspectors' office, loading dock, lookout gallery (with an inspector's key).
 
-## By chapter
+## By episode
 
 - **After event 1:** the clerks have started to say Greta's name in the past tense.
 - **After event 7:** they have stopped saying it.

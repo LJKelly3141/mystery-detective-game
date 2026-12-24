@@ -52,9 +52,9 @@ Harold Stone, who leads them, has his own sheet. The four are capable and well t
 
 **Three ways to Johnsburg:** the coupons at the pump, his draft record, and the landlady's telephone man, whom she can describe.
 
-## By chapter
+## By episode
 
-- **Events 1 to 4:** out of sight. Kranz can be glimpsed near the post office or the hospital.
+- **Events 1 to 4:** out of sight. Kranz can be glimpsed near the post office or the hospital, but never caught or followed.
 - **Event 5:** Kranz's coupons are found, but not his name.
 - **Event 7:** Kranz can be named and traced. Hartwig's studio is shut, with a sign saying he is ill.
 - **Event 8:** all four at the farmhouse, getting Greta ready to move.

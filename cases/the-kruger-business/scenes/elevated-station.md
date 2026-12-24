@@ -22,7 +22,7 @@ None.
 
 The hospital, post office.
 
-## By chapter
+## By episode
 
 - **Before event 2:** just a station.
 

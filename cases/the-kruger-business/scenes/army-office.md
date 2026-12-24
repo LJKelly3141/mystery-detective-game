@@ -24,7 +24,7 @@ A borrowed room in a federal building, with a soldier at the door. A desk, a loc
 
 FBI office, post office.
 
-## By chapter
+## By episode
 
 - **Event 7:** he wants the case closed. Stopping here for the wrapper doesn't make the player late.
 - **Event 9:** Tom comes before dawn. There is a second chair.

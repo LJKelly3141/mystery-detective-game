@@ -34,6 +34,7 @@ On the evening of Day 0 she left at seven to sit with Nils and gave Greta the va
 
 - Stone gathered the papers and Riordan sealed the envelope in front of everyone, and nobody counted the pages. She will say so if asked.
 - Greta had the key, alone, for three hours.
+- Whitcomb goes up to the lookout gallery at night. She says so once she has told the truth about herself, and not before.
 - The seal was unbroken when Whitcomb signed the envelope out.
 - The vault ledger records what the sealed envelope weighed when it went in. She has never seen Greta's note on the wrapper, which gives a higher weight.
 
@@ -53,8 +54,8 @@ When shown the book, or told the truth to her face, she sits down for the first 
 
 **What clears her:** the visitors' book, and the lookout gallery, which she has no key to enter.
 
-## By chapter
+## By episode
 
 - **Events 1 to 5:** at her desk in the registry section, days.
-- **After the confession turns up (event 7):** she says flatly that Greta did not write it. "She would never have misused a semicolon."
+- **After the confession turns up (event 7):** shown it, she says flatly that Greta did not write it. "She would never have misused a semicolon."
 - **After the arrest (event 8):** she asks whether Greta is being fed.

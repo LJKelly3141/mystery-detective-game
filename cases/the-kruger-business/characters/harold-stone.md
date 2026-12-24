@@ -63,9 +63,10 @@ He does not confess. Only the trap at the docks beats him (event 10). He offers 
 
 **Clues that point to him before then:** the report on Dot, which leaves out the drawings, and which he initialed; Riordan's half hour on the telephone; the page in the gallery; Whitcomb's polite voice in the dark; the ring's knowledge of what only Dot was told; the phrase "bad order piece"; the 1918 change of name; the gap in his 1930s.
 
-## By chapter
+## By episode
 
 - **Events 1 to 5:** at the post office every day. Friendly, available, helpful.
 - **Event 6 onward:** a little warmer to Tom than before. Asks after his family.
-- **Event 9:** asks to question Greta, and is refused by Pruitt. Hears that Dot is awake and takes the 3:15 p.m. train.
+- **The day of the arrest (event 8):** asks to question Greta, and is refused by Pruitt.
+- **Event 9:** hears that Dot is awake and takes the 3:15 p.m. train.
 - **Event 10:** signs for the letter at the New Orleans censor station, then goes to the ship.

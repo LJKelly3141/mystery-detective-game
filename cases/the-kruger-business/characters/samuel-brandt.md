@@ -48,7 +48,7 @@ That the contents are the Army's business. That the seal was whole when he took 
 - The wrapper comes back the day the confession arrives (event 7). From then on he will show it to Tom if asked. After Greta's arrest he sends both the number and the wrapper to Pruitt without being asked, whether or not Tom ever won him over.
 - Told the whole truth at event 9, Greta included, he looks at Tom for a while and picks up the telephone. If the player holds something back, he asks what it is before he will help.
 
-## By chapter
+## By episode
 
 - **Events 1 to 5:** blocks access to the envelope and the list. Can be worn down by honesty and persistence, never by threats.
 - **Event 7:** wants the case closed and says so.

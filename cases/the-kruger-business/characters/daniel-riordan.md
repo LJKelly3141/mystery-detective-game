@@ -67,9 +67,9 @@ Once he admits it, he tells Tom everything, including the half hour on the telep
 
 **What clears him:** the hotel's pay book. He signed for the night of Day 1, eight until one. The portfolio was taken at half past nine.
 
-## By chapter
+## By episode
 
-- **Chapters 1 to 3:** at the post office every day, polite and evasive.
-- **Chapter 4:** Fitch has stopped asking questions, so nobody presses him.
-- **Chapter 5:** at the piano on Saturday from four o'clock.
+- **Episodes 1 to 5:** at the post office every day, polite and evasive.
+- **Episode 6:** Fitch has stopped asking questions, so nobody presses him.
+- **Episode 7:** at the piano on Saturday from four o'clock.
 - **Afterward:** Whitcomb learns about the piano and says he never heard a word of it.

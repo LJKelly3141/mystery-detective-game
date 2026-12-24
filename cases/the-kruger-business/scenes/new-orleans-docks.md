@@ -21,7 +21,7 @@ Heat, coffee, tar and river. An Argentine freighter with steam up and one gangwa
 
 None until it is over.
 
-## By chapter
+## By episode
 
 - **Event 10:** the trap. Tom greets Stone as a colleague and asks him to sign the letter over. Stone offers his bargain. If Tom refuses it, still in front of the two men, the customs man asks to see what Stone is carrying.
 - **The letter is lost** if the player takes the bargain or rushes at Stone. The player goes back to the checkpoint.

@@ -39,7 +39,7 @@ That Greta is innocent, that she kept a portfolio of drawings in her desk, and t
 
 The engagement. If it comes out he is off the case, and may be a suspect.
 
-## By chapter
+## By episode
 
 - **Opening scene:** typing his recusal when Dot comes in.
 - **Event 4:** receives the telegram about Ernest.

@@ -31,7 +31,7 @@ He was not at the table on Day 0. On the morning of Day 1 he signed the envelope
 
 ## What he knows
 
-- A man went through the gallery that night with something flat. The voice was polite and one he knew. There are nine inspectors, and he will not swear to which.
+- At about half past nine on Tuesday night (Day 1), a man went through the gallery with something flat. He can't tell of it before it happens. The voice was polite and one he knew. There are nine inspectors, and he will not swear to which.
 - The seal felt whole when he signed for the envelope. He never saw Greta's note, because the torn wrapper was sealed inside the new one.
 
 ## What he hides, and why
@@ -54,7 +54,7 @@ He then tells the truth about the envelope and the man in the gallery. If the pl
 
 **What clears him:** he could not have picked out the pages that mattered, because he could not read them. The eye doctor confirms it.
 
-## By chapter
+## By episode
 
 - **Events 1 to 5:** in the inspectors' office, or in the gallery after nine at night.
 - **After the loose page is found (event 1):** hostile. He sees that it points at him.

@@ -38,7 +38,7 @@ At work on Day 0, in the cage and away from the table. Went home before Greta di
 
 ## What she hides, and why
 
-At first, nothing on purpose. If the player asks who she has talked to about Greta, she says: "Nobody. I answered their questions, same as everybody." She does not see that this is the answer. After event 1 she begins to, and she is ashamed.
+At first, nothing on purpose. If the player asks who she has talked to about Greta, on Day 1 she says only that they are being called in one by one. From Day 2 she says: "Nobody. I answered their questions, same as everybody." She does not see that this is the answer. After event 1 she begins to, and she is ashamed.
 
 ## What she says
 
@@ -48,9 +48,9 @@ Asked which of them she told, she doesn't know. One of them stepped out for a wh
 
 ## What makes her crack
 
-Learning that the portfolio is missing. She goes white and says she has to think. On Day 5 she remembers that Riordan was out of the room when she talked about the drawings. She wants to be fair, so she asks Stone first whether he told anyone else. Then she leaves a message at Tom's office: "It's about the drawings. Call me." Late that afternoon a false call about a War Department telegram sends her running for the train, and Kranz pushes her down the stairs of an elevated station. Witnesses call it a fall. One saw a young man hurry away.
+Learning that the portfolio is missing. She goes white and says she has to think. On Day 5 she is sure that one of them was out of the room when she talked about the drawings, but still not which. She wants to be fair, so she asks Stone whether he told anyone else. She doesn't mention to Tom that she asked him. Then she leaves a message at Tom's office: "It's about the drawings. Call me." Late that afternoon a false call about a War Department telegram sends her running for the train, and Kranz pushes her down the stairs of an elevated station. Witnesses call it a fall. One saw a young man hurry away.
 
-## By chapter
+## By episode
 
 - **Opening scene:** stops Tom from recusing himself.
 - **Days 1 to 5:** at the registry cage.

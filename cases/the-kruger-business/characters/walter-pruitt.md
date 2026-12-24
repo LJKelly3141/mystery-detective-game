@@ -45,11 +45,10 @@ The truth, always, though he may choose not to volunteer it.
 
 He confronts Tom at event 3. If the player tells him the truth, he covers for Tom. If the player lies, he says he will ask again tomorrow, and does. He will not help with anything outside the rules until he has the truth.
 
-## By chapter
+## By episode
 
 - **Events 1 to 4:** available for records, accounts and background checks.
 - **Event 5:** matches the dock guard's license number to stolen gasoline coupons.
 - **Event 7:** learns which pump took the coupons, and who owns the car.
-- **Event 8:** at the farmhouse. Phones the New Orleans censors about the letter.
-- **Event 9:** keeps Stone away from Greta with paperwork.
+- **Event 8:** at the farmhouse. Phones the New Orleans censors about the letter, and keeps Stone away from Greta with paperwork.
 - **Event 10:** stays in Chicago. Shows Hedwig Brauer the drawing of her hands and takes her confession.

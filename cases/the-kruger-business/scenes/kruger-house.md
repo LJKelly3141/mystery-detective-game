@@ -23,7 +23,7 @@ None.
 
 Greta's room, FBI office, the hospital.
 
-## By chapter
+## By episode
 
 - **After event 7:** a window has been broken and mended with cardboard.
 - **After event 8:** Louise has packed a small bag for Greta and asks Tom to take it to her.

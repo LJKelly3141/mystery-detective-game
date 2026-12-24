@@ -8,7 +8,7 @@ We are planning the story, not writing it. The story itself is told in play. Eac
 2. **The cast.** About five suspects plus witnesses, first as short outlines (who they are, what they hide, where they really were), then as full character sheets.
 3. **The proof chain and clues.** Each link the player must prove, with at least three clues for each, plus the red herrings and the evidence that clears each one.
 4. **The world.** Scene descriptions for each venue and object sheets for each important object, with the clues placed in them.
-5. **Chapters.** What starts each chapter, what happens during it, and any later events such as a second crime.
+5. **Episodes** (first planned as chapters). What starts each one, what happens during it, and any later events such as a second crime.
 6. **Opening, hints and endings.** The first scene, the hint ladder, and what happens after a wrong accusation.
 7. **Consistency check.** Every sheet checked against the true timeline and the checklist in `resources/WRITING_GUIDE.md`.
 8. **Playtest.** Name the repo, push it to GitHub, set up the Claude Project, play it, and fix what breaks.
@@ -17,10 +17,10 @@ We are planning the story, not writing it. The story itself is told in play. Eac
 ## Status
 
 - [x] 1. The crime (finished 2026-12-23)
-- [x] 2. The cast (sheets written 2026-12-23; the table under "Chapters" in `master.md` maps event numbers to chapters)
+- [x] 2. The cast (sheets written 2026-12-23; the table under "Episodes" in `master.md` maps event numbers to episodes)
 - [x] 3. The proof chain and clues (in `cases/the-kruger-business/master.md`)
 - [x] 4. The world (16 scenes and 17 objects in `cases/the-kruger-business/`)
-- [x] 5. Chapters (six, with four losing points)
+- [x] 5. Episodes (first six chapters; rebuilt as eight episodes on 2026-12-23, with four losing points)
 - [x] 6. Opening, hints and endings (opening approved 2026-12-23)
 - [x] 7. Consistency check (finished 2026-12-23)
 - [ ] 8. Playtest (first simulated run done 2026-12-23; findings in `planning/playtest-01/findings.md`)
