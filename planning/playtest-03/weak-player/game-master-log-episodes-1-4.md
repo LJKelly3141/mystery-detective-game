@@ -1,0 +1,37 @@
+# GM log, episodes 1-4
+- T1: Rules say tell player hint/answer/notebook/save once at start; master Opening says read as written and stop at Dot's last line. Ruling: put the note before the opening.
+- T1: GAME_MASTER says episodes open with "So far"; nothing known in Ep1, skipped.
+- T4: player's second move was a question to Stone; answered it and ran the Day 1 cut scene in the same turn. Player never got a chance to use Day 1 venues (Greta's room, etc.), all still available after.
+- T4: with the lock described as unscratched and "open", hint 1 of Ep1 is already spent (scene sheet has the unforced lock as a search result but Event 1 shows it).
+- T8: invented harmless detail: Dot has known Greta five years (no sheet gives a number). Lindquist's report content composed from her sheet; no sheet gives it.
+- T13: player pointed at the ink and asked "when did you write it?" without saying Clara was away or that Greta locked up. Sheet requires telling her outright; ruled she lies more exactly (times to the minute). Invented "the 10:14 home" as her lie; must be wrong if checked.
+- T14: Dot told in Ep1 that she told the inspectors about the drawings, a "Tom", and that one stepped out. Sheet: "Before event 2, the truth as she understands it", so given on a direct question. This is most of Ep4's answer (link to the inspectors) before Ep1 ends.
+- T15: Ep1, "right, but not all of it" no. 1: named Riordan, an inspector; no way out, no gallery. Name neither counted nor confirmed.
+- T18: player wanted the gallery about 9 p.m. Wednesday. Whitcomb "may be here after nine", and meeting him would crack Ep3 during Ep1. Stone's sheets don't say when he goes home; ruled he had gone, so key next morning (Thu Day 3). Files silent on this collision.
+- T21: page compared with shoes. Sheet says Stone and Riordan both wear such soles, silent on Whitcomb's. Ruled thick resoled shoes (his suit is shiny). This mildly clears Whitcomb early, before Ep3; sheet should say.
+- T22: PROBLEM. Player asked "hint" with all Ep1 evidence in hand; all three hints already got past, so the ladder had nothing. Rules only say "after the last one, remind the player they can ask for the answer". Ruled: say none left, none counted, restate the question. The hint ladder lacks a "you have it, put it together" step.
+- T23: player gave right answer (inspector, gallery) with Dot/report as evidence but not the page or the keys. Used the single "How do I know that?" ask. Not counted wrong.
+- EPISODE 1: T1-T24. Solved. Hints 0 (asked once at T22, none available). Wrong 0. "Right, but not all": 1 (T15). Evidence: loose page, inspectors' keys (gallery + master), Dot/report.
+- T24: summary format is written for an episode in progress; "Hints used in this episode" at an episode end is ambiguous (old or next episode?). Ruled 0 for the next.
+- T25: Fitch says "a girl with a key"; at this point nobody officially knows Greta had the key (log says Lindquist). Slip of mine, loosely "key" as rhetoric. Master line 142 has everyone saying Greta emptied the envelope in the vault, but the official record says Lindquist locked it and kept the key: files never explain how Fitch/Brandt square that.
+- T27: player went for weights in Ep2 (ledger 1-5 vs Army 1-5). Brandt gave the Tuesday weight when asked, per wrapper.md. This is a valid independent proof that nobody opened it in the vault, but Ep2 "Evidence needed" lists only the seal.
+- T28: Ep2 "right, but not all of it" no. 1: nobody opened it (weights + seal from Brandt). Missing: Clara away, Greta locked up.
+- EPISODE 2: T25-T31. Solved in 6 player turns. Hints 0, wrong 0, "right but not all" 1 (T28). Evidence: night clerk, Lindquist's admission, seal (Brandt, Lindquist), weights 1-5/1-5. Visitors' book never turned back.
+- Summary 1: 295 words.
+- T31: player also said "the papers were gone before it went in" (link 1, later). Neither confirmed nor counted.
+- T38: Ep3 "right, but not all of it" no. 1: missing why Whitcomb couldn't name the man. Friction: player had just promised Whitcomb to keep the sight secret, and the rules require it to be said out loud. Case doesn't offer a way to answer without breaking the promise.
+- Summary 2: 311 words.
+- T39: accepted "he's going blind" as the reason Whitcomb couldn't name the man, though the player tied it to why he lied and why the man spoke. Inference about the man's knowledge marked unproven (sheet: Stone doesn't know Whitcomb can't see).
+- EPISODE 3: T32-T39. Solved in 7 player turns. Hints 0, wrong 0, "right but not all" 1 (T38). Evidence: eye doctor's card, Whitcomb's account.
+- Location note: Dot's talk with inspectors was placed in the corner of the sorting floor (scene sheet) but Riordan's phone was "in the corridor"; fine.
+- T43: gave the alibis of the other six inspectors when player asked for "Walt's lists" (master "Likely questions"). Nobody says when Dot's message comes; ruled 2:40, Tom out until six.
+- T43: rush hour on a Saturday (1944 post office works Saturdays) fine.
+- T44: note found. T45: nurse. T46-47: Event 3, told truth at once. 
+- T48: AMBIGUITY. Player: "the inspector she was about to name pushed her". Motive and link to the two inspectors right, both "Evidence needed" parts in hand (nurse; note + report), but the hand is wrong (it was Kranz) and the false call not found. Neither "wrong" nor clean "right but not all". By evidence list alone Ep4 could close here with the player never visiting the station or hearing of the false call that gives the episode its name. Ruled "right, but not all of it, with a guess in it" (no. 1); not counted wrong.
+- T49: player asked whether Dot spoke to either inspector. Files say don't narrate that she asked Stone, but don't say what a witness would answer. Ruled nobody saw. "A polite voice" is Kranz's (master:174); Clara answering the phone first is my detail. Kranz's sheet says "joking, cocky", so polite voice here could mislead players into thinking Stone/Riordan called.
+- T50: "right, but not all of it" no. 2 for Ep4. Player still has the inspector pushing with his own hands; false call now included.
+- T51: Ep4 hint 1 given (half of it, the telegram half already known). Counted.
+- EPISODE 4: T40-T55. Solved in 15 player turns. Hints 1, wrong 0, "right but not all" 2 (T48, T50), one "How do I know that?" (T54). Evidence: Dot's note and own words, report, nurse, false telegram (Lindquist), ticket agent. Pruitt told the truth T47.
+- Summary 3: 321 words. Summary 4: see count below. Summaries near the 350 cap by Ep4; had to drop detail about places and Whitcomb's key.
+- Never visited by T55: Greta's room, Krugers, loading dock (Joe away). Ep1's opening promise of Greta's room (planted evidence, ring, telephone man) untouched; needed for Ep5.
+- Wrap: Tom has the new gallery key (dropped from last summary).
