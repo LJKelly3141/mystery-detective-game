@@ -1,5 +1,7 @@
 # Mystery Detective Game
 
+> **SPOILER WARNING: this repository gives away who did it.** If you want to play, read only this page. Don't look inside `cases/` or `planning/`, and don't read the commit history. All of them reveal the solution.
+
 A detective text adventure played in the Claude app. You are the detective: you visit scenes, examine evidence, interview witnesses and suspects, and name the culprit with proof. Claude is the game master. Each case is long, like a novel, and is played in episodes, about one sitting each.
 
 The truth of every case is written in advance, so Claude cannot change who did it partway through.
@@ -19,6 +21,8 @@ cases/<case-name>/
 ```
 
 ## Playing a case
+
+> **Spoilers:** you will handle the game's files during setup. Add them without looking inside. Even some of the file names give things away, so choose whole folders and don't browse them.
 
 Set the game up on a computer, at claude.ai or in the desktop app. After that you can play on a phone.
 
@@ -61,7 +65,7 @@ Each episode asks one question. Answer it, with the evidence you found, and the 
 
 ## Spoilers
 
-Every file under `cases/` contains the solution. Do not read a case you plan to play.
+Every file under `cases/` contains the solution. Do not read a case you plan to play. The files under `planning/`, which include complete test games, give it away too, and so do the commit messages.
 
 ## Writing a new case
 
