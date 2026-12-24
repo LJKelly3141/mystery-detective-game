@@ -29,7 +29,7 @@ Born in Chicago to American-born parents. Her grandparents came from Pomerania i
 
 ## During the crime
 
-- **Day 0, afternoon:** the envelope splits at her table. She writes up its condition over her signature and calls an inspector. Stone takes her report.
+- **Day 0, afternoon:** the envelope splits at her table. She writes up its condition over her signature and calls an inspector. Two come. Stone takes her report and gathers the papers, and Riordan seals them up.
 - **Day 0, evening:** Clara leaves at seven and gives her the vault key. She locks the vault at ten and puts the key in Clara's desk.
 - **Day 0, after ten:** a young man at the loading dock says her father has been taken ill and he has been sent to fetch her. It is Kranz. He takes her to the farmhouse.
 

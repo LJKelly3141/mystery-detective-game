@@ -24,6 +24,14 @@ Witnesses and officials with small parts. All of them tell the truth unless note
 - **Manner:** patriotic and easily annoyed. He has a boy in the Navy.
 - **Knows:** on the night of Day 0 a car sat idling for twenty minutes. He wrote down the license number, because of the wasted gasoline. A girl got in.
 - **Says:** the number if asked about that night. He mentions the girl only if asked whether anyone got in. He didn't see her face.
+- **Also knows:** Inspector Riordan often leaves by the street stair after seven, with something flat under his arm. Not since that Tuesday, though. Asked about Tuesday night itself, he saw Riordan go a little after seven, and then the trucks came in and he saw nobody. He says so if asked about inspectors or the street stair.
+
+## Agnes Riordan, the inspector's sister
+
+- **Where:** the flat she shares with him on the West Side. She answers the door and the telephone.
+- **Manner:** proud, talkative, devout.
+- **Knows:** he is out four nights a week at choir practice, and has been staying home since the trouble at the post office. Tuesday, Day 1, he came in after one.
+- **Doesn't know:** that the choir hasn't seen him since 1941.
 
 ## Roy Schmitt, filling station owner in Johnsburg
 
@@ -41,7 +49,7 @@ Witnesses and officials with small parts. All of them tell the truth unless note
 ## The witnesses at the sorting table
 
 - **Who:** about a dozen clerks.
-- **Say:** they saw the papers, they stopped talking, and the inspector sealed the envelope in front of them. **Asked whether anyone counted the pages, every one of them says no.**
+- **Say:** they saw the papers, they stopped talking, and two inspectors came. One gathered the papers, and the tall one sealed the envelope in front of them. **Asked whether anyone counted the pages, every one of them says no.**
 
 ## Evelyn Landry, censor in New Orleans
 

@@ -11,7 +11,7 @@ A ledger that every visitor signs, with times.
 ## On close examination
 
 - **Day 0:** Clara Lindquist, in at half past seven, out after eleven.
-- **From Day 5:** Harold Stone, twice, to see Miss Kowalczyk.
+- **From Day 5:** Harold Stone and Daniel Riordan, once each, to see Miss Kowalczyk.
 
 ## Unlocked by
 
@@ -19,7 +19,7 @@ Nothing. Tom has to sign it himself to get in.
 
 ## Link to the crime
 
-It clears Lindquist. Stone's visits look like kindness until the player knows better.
+It clears Lindquist. The two inspectors' visits look like kindness, and one of them was.
 
 ## Who knows about it
 

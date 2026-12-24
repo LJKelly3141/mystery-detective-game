@@ -7,7 +7,7 @@ A door that looks like a cupboard, a steep stair, and then a wooden tunnel barel
 ## Found by searching
 
 - **Searching the floor with a light (Day 2 on):** the loose page from Greta's portfolio, against the wall near the second stair.
-- **The second stair:** leads down to the street side of the building. A man could leave this way without crossing the work floor.
+- **The second stair:** leads down to the street side of the building. A man could leave this way without crossing the work floor. The dust on it is worn in the middle, as if someone does so often.
 - **A folding chair and a cigar end, halfway along:** Whitcomb's.
 
 ## Objects here

@@ -7,7 +7,7 @@ The fourth floor, typewriters and cold coffee. Two desks pushed face to face: To
 ## Found by searching
 
 - **Asking Pruitt for records** gets, a day later: Stone's personnel file by way of the Post Office, Kranz's draft record once Kranz is named, the 1918 change of name if the player asks about Stone's family.
-- **Pruitt's file:** a copy of the inspectors' interview list and of Stone's report on Dot, from Day 2 on.
+- **Pruitt's file:** a copy of the inspectors' interview list and of the report on Dot, from Day 2 on.
 - **Tom's own drawer:** the torn half of his recusal, and Ernest's last letter.
 
 ## Objects here

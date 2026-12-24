@@ -49,7 +49,7 @@ Either of these, put to him directly:
 - the appointment card from an eye doctor, in his coat or his desk;
 - handing him a page and asking him to read it aloud.
 
-He then tells the truth about the envelope and the man in the gallery. If the player asks about the voice, he says: "He knew me in the dark. I'd have had to ask who he was." Asked outright whether it was Stone, or anyone else by name: "Could have been. Could have been any man here who was brought up properly. I won't hang a fellow for saying good evening." He answers the same way for every name.
+He then tells the truth about the envelope and the man in the gallery. If the player asks about the voice, he says: "He knew me in the dark. I'd have had to ask who he was." Asked outright whether it was Stone, or anyone else by name: "Could have been. Could have been any man here who was brought up properly. I won't hang a fellow for saying good evening." He answers the same way for every name, Riordan's included.
 
 **What clears him:** he could not have picked out the pages that mattered, because he could not read them. The eye doctor confirms it.
 

@@ -10,7 +10,7 @@ A sheet of drawing paper with a dusty shoe print across one corner.
 
 ## On close examination
 
-A pencil drawing of Clara Lindquist at her desk, stern and rather beautiful, signed G.K. The shoe is a man's, with a smooth, expensive sole. Several of the inspectors wear shoes like that.
+A pencil drawing of Clara Lindquist at her desk, stern and rather beautiful, signed G.K. The shoe is a man's, with a smooth, expensive sole. Stone wears shoes like that, and so does Riordan.
 
 ## Unlocked by
 

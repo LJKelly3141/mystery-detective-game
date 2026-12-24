@@ -29,12 +29,13 @@ His account of the 1930s is that he sold farm machinery in Nebraska. He is vague
 - **Greta:** took her report on Day 0. She remembers him only as polite.
 - **Dot:** drew her out during the interviews. Everything the ring knows about Greta came from her.
 - **Whitcomb:** reads reports to him "to save time" and has not worked out why. Points suspicion at him.
+- **Riordan:** his partner. Knows that he slips out at night, and saves it for when Whitcomb is cleared.
 - **Tom:** works beside him, agrees with him, and steers him toward Whitcomb. Does not connect him with Greta's "Tom" until event 6.
 
 ## During the crime
 
-- **Day 0:** called to the damaged envelope. He slips pages out as he gathers the papers, then has the envelope sealed in front of the witnesses. That night Kranz takes Greta on his orders.
-- **Day 1:** interviews Dot and learns about the drawings and the portfolio. At about half past nine that night he takes the portfolio from Greta's desk and leaves through the lookout gallery. One page drops out. He passes Whitcomb and speaks to him.
+- **Day 0:** called to the damaged envelope. He slips pages out as he gathers the papers, then hands the stack to Riordan, who seals it in front of the witnesses. That night Kranz takes Greta on his orders.
+- **Day 1:** questions Dot with Riordan. While Riordan is out on the telephone, he learns about the drawings and the portfolio. At about half past nine that night he takes the portfolio from Greta's desk and leaves through the lookout gallery. One page drops out. He passes Whitcomb and speaks to him.
 - **Day 5:** Dot asks him whether he told anyone else about the drawings. He says no, kindly, and has Kranz stage her accident that evening.
 - **Day 16:** checks the finished letter, sees the portrait for the first time, and recognizes Tom. He mails it anyway and tells the ring to move Greta.
 
@@ -48,13 +49,13 @@ All of it.
 
 ## What he says
 
-That he took Miss Kruger's report, gathered the papers, had the envelope sealed in front of a dozen people, and never saw it again. Every word is true. It leaves out that it was already short. If asked whether anyone counted the pages, he says at once that no one did, and that he blames himself.
+That he took Miss Kruger's report, gathered the papers, handed them to Riordan to seal in front of a dozen people, and never saw the envelope again. Every word is true. It leaves out that it was already short. If asked whether anyone counted the pages, he says at once that no one did, and that he blames himself.
 
 ## What makes him crack
 
 He does not confess. Only the trap at the docks beats him (event 10). He offers Tom a bargain there: silence about Greta in return for letting him sail. If Tom refuses and the customs man asks to see what he is carrying, he gives up the letter.
 
-**Clues that point to him before then:** his four-line report on Dot, who talked to him for most of an hour; the page in the gallery; Whitcomb's polite voice in the dark; the ring's knowledge of what only Dot was told; the phrase "bad order piece"; the 1918 change of name; the gap in his 1930s.
+**Clues that point to him before then:** the report on Dot, which leaves out the drawings, and which he initialed; Riordan's half hour on the telephone; the page in the gallery; Whitcomb's polite voice in the dark; the ring's knowledge of what only Dot was told; the phrase "bad order piece"; the 1918 change of name; the gap in his 1930s.
 
 ## By chapter
 

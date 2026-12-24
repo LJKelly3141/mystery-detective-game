@@ -41,3 +41,18 @@ Hints, losing and returning to a checkpoint, wrong accusations, resuming in a ne
 - `transcript.md`: every turn, as played
 - `game-master-log.md`: rulings made where the case was silent
 - `player-notes.md`: the player's suspicions and complaints as they went
+
+## How long it would take a person
+
+Counted from the transcript: the player reads about 24,900 words and typed about 5,400, over 90 turns.
+
+- **Reading:** about 95 minutes at 260 words a minute, the average for fiction (Brysbaert 2019; most adults read 200 to 320).
+- **Typing:** about 105 minutes for what this player wrote, at 52 words a minute (Aalto and Cambridge typing study, copying text). About 25 minutes if a person types 15 words a turn, which is an assumption.
+- **Thinking and waiting:** no source. Assumed 45 seconds to 2 minutes of thinking, and 10 to 30 seconds of waiting, for each turn.
+- **Total:** roughly 3 to 7.5 hours. A person who wanders will need more turns than this player did.
+
+By turns: Chapter 1, 22; Chapter 2, 28; Chapter 3, 8; Chapter 4, 10; Chapter 5, 15; Chapter 6 and the ending, 7.
+
+## Changed since
+
+- Finding 1: a second suspect, Daniel Riordan, was added on 2026-12-23. This also gives Dot a reason for finding 2.

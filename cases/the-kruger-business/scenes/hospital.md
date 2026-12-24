@@ -9,7 +9,7 @@ Green walls, soap, soft shoes. A nun at the front desk with a visitors' book, wh
 - **The visitors' book, turned back to Day 0:** Clara Lindquist, in at half past seven, out after eleven.
 - **Nils Lindquist's ward:** he is proud of his wife and says she never misses a night.
 - **Dot's room (from event 2):** bruises that don't fit a simple fall, two hand-shaped marks high on her back, according to the nurse.
-- **Asking the nun who else has visited Dot:** a nice inspector, twice. He brought flowers.
+- **Asking the nun who else has visited Dot:** two very polite inspectors, on different days. One brought flowers and one brought candy, and she has forgotten which was which.
 
 ## Objects here
 

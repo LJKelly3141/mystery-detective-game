@@ -328,3 +328,17 @@ Done 2026-12-23. An outside read of every sheet found 29 problems. Logan approve
 - **The torn wrapper** was sealed inside the new envelope, so the weights prove what they should.
 
 The approved narrative was not changed. It still says Pruitt has known Tom ten years; the case says "nearly ten."
+
+## A second believable inspector (after the first playtest)
+
+Added 2026-12-23. In the playtest the player was sure of Stone by the middle of the game. Logan approved adding a second suspect among the inspectors. He can overturn any of the details.
+
+- **Daniel Riordan** handled the loose papers with Stone, sealed the envelope, questioned Dot with him, has a gallery key and lies about his nights.
+- **His secret is harmless:** he plays the piano in a hotel lounge as "Danny Rhodes," which the service forbids. The flat thing under his arm is sheet music.
+- **What clears him:** the hotel's pay book for the night the portfolio was taken. He can't be caught at the piano until Saturday, Day 19.
+- **The report on Dot** is no longer four lines by Stone. Both men initialed it, and it leaves out the drawings.
+- **Dot now has a reason not to name anyone:** two men questioned her, one stepped out, and she can't remember which. She won't guess, because guessing is what people did to Greta.
+- **Stone's false job history and his birth name** both arrive on that Saturday.
+- **Accusing either inspector early** gets the same answer, so it can't be used as a test.
+
+The approved narrative has not been changed and does not mention Riordan. An outside read found several places where Stone could still be picked out early; they were closed, and that last round was not reread or played.
