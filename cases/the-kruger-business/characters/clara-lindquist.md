@@ -41,7 +41,7 @@ On the evening of Day 0 she left at seven to sit with Nils and gave Greta the va
 
 That the log is false. It would cost her the job and the pay that covers the hospital, and she knows the truth makes Greta look guilty.
 
-## What they say
+## What she says
 
 That she locked the vault at ten o'clock herself and took the key home.
 
