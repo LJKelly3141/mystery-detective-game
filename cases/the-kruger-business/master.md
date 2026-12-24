@@ -27,25 +27,21 @@ Sample:
 
 <!-- DRAFT, awaiting Logan's approval. Read this text to the player as written, then stop at Dot's last line. -->
 
-> My name is Thomas Garrity. In the spring of 1944 I was a Special Agent of the Federal Bureau of Investigation, Chicago office, thirty-two years old, with a law degree I had stopped noticing and a hole in my left lung that had kept me out of the war.
+> It was the last week of March, 1944, and Chicago was still cold. The radiator beside my desk knocked all day and never got warm. I had my coat on, and I was typing a letter asking the FBI to give my case to somebody else.
 >
-> On Tuesday the twenty-eighth of March, at about ten in the morning, I was typing a memorandum. I type with two fingers. It was slow going.
+> Everybody else in the office wanted it. The day before, an envelope from London had split open at the main post office, and secret Army papers slid out across a sorting table in front of a dozen clerks. The envelope was sealed up again and locked away for the night. By morning some of the papers were gone, and so was the girl who had been working that table. Her name was Greta Kruger. In 1944, with a name like that, most people didn't need to hear any more.
 >
-> The facts were these. The afternoon before, an envelope from London had come apart on a sorting table at the Main Post Office, and what slid out of it belonged to the Army and was not supposed to be in Chicago. An inspector gathered it up. It was sealed, locked in the vault overnight, and handed to the Army at eight. At nine the Army compared it with a list and found it was short. By then somebody had noticed that the clerk who wrote it up hadn't come to work, and hadn't slept in her bed.
+> I had asked her to marry me in February. She said yes, and then she made me promise not to tell anyone, because a German wife could finish a man at the Bureau. So nobody there knew. Dot Kowalczyk knew, because she was Greta's best friend and you couldn't keep anything from her. She came through my door without knocking, still in her post office apron, and read the letter over my shoulder.
 >
-> Her name was Margaret Kruger. It was a German name, and it was the last one on the record. By half past nine she was a spy, and by a quarter to ten she was mine.
+> "You're quitting," she said.
 >
-> *I respectfully request to be relieved of this assignment,* I typed, *on the grounds of a personal connection.*
+> "I have to, Dot. If they find out about us, I'm through."
 >
-> I looked at that for a while. The personal connection was that I was going to marry her. Two people in Chicago knew it besides me. One of them was missing, and the other one came through the door just then without knocking.
+> "And who looks for her then? Everyone already thinks she did it."
 >
-> Dot Kowalczyk still had her post office apron on. She read the page over my shoulder, which took her about a second.
+> I didn't have an answer for that.
 >
-> "You're going to sit there and type a letter?" she said. "Greta's gone, and you're typing a letter?"
->
-> "I can't take it, Dot. If they find out..."
->
-> "If you give this to somebody who doesn't love her, they'll find just what they've been told to find." She put her finger on the paper, hard enough to move the carriage. "She didn't do it. You know it and I know it, and that's the whole list. So what are you going to do, Tom?"
+> She put her hand flat on the typewriter so I couldn't go on. "She didn't do it, Tom. You know she didn't. So what are you going to do?"
 
 **Then let the player act.** The case begins when Tom gives up the recusal. If the player tries to send it, Dot won't leave, and she asks him who he thinks will look for Greta if he doesn't. She has all day.
 
