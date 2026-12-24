@@ -44,10 +44,11 @@ That he checked the envelope over carefully, that everything was in order, and t
 
 ## What makes him crack
 
-Either of these, put to him directly:
+Any of these, put to him directly:
 
 - the appointment card from an eye doctor, in his coat or his desk;
-- handing him a page and asking him to read it aloud.
+- handing him a page and asking him to read it aloud;
+- telling him outright that he can't see, with anything the player has noticed to back it up (the door frames, the papers handed back, Stone reading to him).
 
 He then tells the truth about the envelope and the man in the gallery. If the player asks about the voice, he says: "He knew me in the dark. I'd have had to ask who he was." Asked outright whether it was Stone, or anyone else by name: "Could have been. Could have been any man here who was brought up properly. I won't hang a fellow for saying good evening." He answers the same way for every name, Riordan's included.
 

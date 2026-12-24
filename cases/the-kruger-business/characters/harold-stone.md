@@ -51,6 +51,12 @@ All of it.
 
 That he took Miss Kruger's report, gathered the papers, handed them to Riordan to seal in front of a dozen people, and never saw the envelope again. Every word is true. It leaves out that it was already short. If asked whether anyone counted the pages, he says at once that no one did, and that he blames himself.
 
+**Where he was:** on the night of Day 0, home by eight. On the night of Day 1, he left at about half past eight, he says, and walked home. Nobody can say otherwise. He rents two rooms off Lawrence Avenue. There is nothing personal in them, and his landlady thinks the world of him.
+
+**If the player baits him** (with news that Dot is waking, say): he telephones the hospital himself, politely, learns that it isn't so, and sends flowers. He is a shade kinder to Tom the next day. It proves nothing. Riordan, given the same bait, says he is very glad to hear it.
+
+**If the player tells him he is a suspect:** he says he would think less of Tom if he weren't.
+
 ## What makes him crack
 
 He does not confess. Only the trap at the docks beats him (event 10). He offers Tom a bargain there: silence about Greta in return for letting him sail. If Tom refuses and the customs man asks to see what he is carrying, he gives up the letter.

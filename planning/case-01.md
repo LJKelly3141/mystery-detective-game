@@ -342,3 +342,18 @@ Added 2026-12-23. In the playtest the player was sure of Stone by the middle of 
 - **Accusing either inspector early** gets the same answer, so it can't be used as a test.
 
 The approved narrative has not been changed and does not mention Riordan. An outside read found several places where Stone could still be picked out early; they were closed, and that last round was not reread or played.
+
+## Fixes after the first playtest
+
+Made 2026-12-23, approved by Logan as a group. He can overturn any detail.
+
+- **Dot's fall:** a false telephone call about a War Department telegram sends her running for the train. No precaution could hold against that. All four brothers are well.
+- **Dot's waking:** she opens her eyes at noon on Day 19, and the doctor puts her under again until after midnight.
+- **The dock guard is on leave** until Chapter 3, so the license number turns up when the story is ready for it.
+- **Going to Brandt early** works, but fog holds the airplane until first light.
+- **Whitcomb and Lindquist** now give way to a correct deduction with something behind it, as well as to the documents.
+- **Early mentions** of Ernest and of the drawings in Chapter 1.
+- **"Likely questions"** in `master.md` answers what the playtester asked and no sheet covered.
+- **The afterword** follows the approved narrative. Added: Lindquist keeps her post, Whitcomb gets his full pension, Riordan keeps his badge, Dot recovers.
+- **Cut scenes:** a new rule in `GAME_MASTER.md` and a list in `master.md`. They cover travel, waiting and dull errands, and are never flashbacks.
+- **The narrator no longer draws conclusions** for the player.

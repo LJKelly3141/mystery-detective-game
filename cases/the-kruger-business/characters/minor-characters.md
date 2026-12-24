@@ -14,17 +14,17 @@ Witnesses and officials with small parts. All of them tell the truth unless note
 
 - **Where:** the rooming house where Greta lives.
 - **Manner:** nosy, aggrieved and precise about the comings and goings of men.
-- **Knows:** a telephone man went up to Greta's room on Day 1. Young, fair, leather jacket. There is no telephone in that room.
+- **Knows:** a telephone man went up to Greta's room early on Day 1, before eight, ahead of the Bureau's men. Young, fair, leather jacket. There is no telephone in that room.
 - **Clue:** the evidence in the room was planted, and Kranz planted it.
 - **Also knows:** Greta left her winter coat and her bankbook behind.
 
 ## Joe Novak, loading dock guard
 
-- **Where:** the post office loading dock, nights.
+- **Where:** the post office loading dock, nights. On leave from Day 2 until Chapter 3.
 - **Manner:** patriotic and easily annoyed. He has a boy in the Navy.
 - **Knows:** on the night of Day 0 a car sat idling for twenty minutes. He wrote down the license number, because of the wasted gasoline. A girl got in.
 - **Says:** the number if asked about that night. He mentions the girl only if asked whether anyone got in. He didn't see her face.
-- **Also knows:** Inspector Riordan often leaves by the street stair after seven, with something flat under his arm. Not since that Tuesday, though. Asked about Tuesday night itself, he saw Riordan go a little after seven, and then the trucks came in and he saw nobody. He says so if asked about inspectors or the street stair.
+- **Also knows:** Inspector Riordan often leaves by the street stair after seven, with something flat under his arm. He can't say about lately, because he has been away. Asked about Tuesday night itself, he saw Riordan go a little after seven, and then the trucks came in and he saw nobody. He says so if asked about inspectors or the street stair.
 
 ## Agnes Riordan, the inspector's sister
 

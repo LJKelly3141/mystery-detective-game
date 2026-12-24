@@ -44,7 +44,7 @@ That the contents are the Army's business. That the seal was whole when he took 
 
 ## What makes him crack
 
-- Shown that the envelope was sealed before anyone counted the pages, he admits that the theft could have happened at the table and gives Tom the number of missing pages: twelve. If asked about the wrapper, he says it is in Washington being examined.
+- Shown that the envelope was sealed before anyone counted the pages, he admits that the theft could have happened at the table and gives Tom the number of missing pages: twelve. If asked about the wrapper, he says it is in Washington being examined. If Tom gives him the ledger's weight, he wires Washington for the weight on the wrapper, and says they answer when they feel like it.
 - The wrapper comes back the day the confession arrives (event 7). From then on he will show it to Tom if asked. After Greta's arrest he sends both the number and the wrapper to Pruitt without being asked, whether or not Tom ever won him over.
 - Told the whole truth at event 9, Greta included, he looks at Tom for a while and picks up the telephone. If the player holds something back, he asks what it is before he will help.
 

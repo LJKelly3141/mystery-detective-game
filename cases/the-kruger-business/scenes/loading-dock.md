@@ -16,7 +16,8 @@ None that move. The number can be copied.
 
 ## Who may be here
 
-- Joe Novak, nights only. The day guard knows nothing and says so at length.
+- Joe Novak, nights, from Chapter 3. Until then he is on leave, seeing his boy off to sea.
+- The relief guard. He knows nothing about Day 0 and says so at length. Joe's log is locked in Joe's locker, and Joe has the key.
 
 ## Exits
 
@@ -24,5 +25,6 @@ Sorting floor, the street.
 
 ## By chapter
 
-No change.
+- **Chapters 1 and 2:** Joe is away, back in time for Easter.
+- **Chapter 3 onward:** Joe is back.
 

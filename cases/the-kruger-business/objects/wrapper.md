@@ -18,7 +18,7 @@ Event 7. See Brandt's sheet.
 
 ## Link to the crime
 
-A real clue, link 1. Compared with the vault ledger, it shows that pages were gone before the envelope was sealed.
+A real clue, link 1. Compared with the vault ledger, it shows that pages were gone before the envelope was sealed. If anyone asks for the Army's papers to be weighed again, they still come to 1 pound 5 ounces, so nothing left the envelope in the vault.
 
 ## Who knows about it
 

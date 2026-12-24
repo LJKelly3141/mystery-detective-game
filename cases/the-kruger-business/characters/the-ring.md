@@ -45,7 +45,7 @@ Harold Stone, who leads them, has his own sheet. The four are capable and well t
 - **During the crime:**
   - Day 0: idles his car for twenty minutes at the post office loading dock, tells Greta that her father is ill, and drives her to the farm.
   - Day 1: plants the evidence in her room, posing as a telephone man.
-  - Day 5: pushes Dot down the station stairs.
+  - Day 5: telephones Dot about a telegram that doesn't exist, waits at the station, and pushes her down the stairs.
 - **Mistakes:** the idling car, whose license number the dock guard wrote down; and the stolen gasoline coupons, each with his license number on it, all used at the same pump.
 - **Says:** that he hauls feed.
 - **Cracks:** if caught in a lie he runs or jokes. He never names Stone.

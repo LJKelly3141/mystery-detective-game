@@ -48,11 +48,11 @@ Asked which of them she told, she doesn't know. One of them stepped out for a wh
 
 ## What makes her crack
 
-Learning that the portfolio is missing. She goes white and says she has to think. On Day 5 she remembers that Riordan was out of the room when she talked about the drawings. She wants to be fair, so she asks Stone first whether he told anyone else. Then she leaves a message at Tom's office: "It's about the drawings. Call me." That evening, before he can, Kranz pushes her down the stairs of an elevated station. Witnesses call it a fall. One saw a young man hurry away.
+Learning that the portfolio is missing. She goes white and says she has to think. On Day 5 she remembers that Riordan was out of the room when she talked about the drawings. She wants to be fair, so she asks Stone first whether he told anyone else. Then she leaves a message at Tom's office: "It's about the drawings. Call me." Late that afternoon a false call about a War Department telegram sends her running for the train, and Kranz pushes her down the stairs of an elevated station. Witnesses call it a fall. One saw a young man hurry away.
 
 ## By chapter
 
 - **Opening scene:** stops Tom from recusing himself.
 - **Days 1 to 5:** at the registry cage.
 - **Event 2:** in the hospital, unconscious. Visitors may sit with her. She can't speak.
-- **Event 9:** opens her eyes around noon on Day 19. Can speak in the early hours of Day 20. Asked who she told, she says, "That nice inspector," and names Stone. "The other one wasn't there. He'd gone out to use the telephone."
+- **Event 9:** opens her eyes around noon on Day 19, and the doctor puts her under again. Can speak in the early hours of Day 20. Asked who she told, she says, "That nice inspector," and names Stone. "The other one wasn't there. He'd gone out to use the telephone."

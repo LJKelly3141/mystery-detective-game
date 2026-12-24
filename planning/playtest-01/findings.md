@@ -56,3 +56,4 @@ By turns: Chapter 1, 22; Chapter 2, 28; Chapter 3, 8; Chapter 4, 10; Chapter 5, 
 ## Changed since
 
 - Finding 1: a second suspect, Daniel Riordan, was added on 2026-12-23. This also gives Dot a reason for finding 2.
+- Findings 2 to 16: fixed on 2026-12-23, with Logan's approval. Chapter 2 and the middle of Chapter 5 were tightened, and dull stretches became cut scenes. None of this has been played or independently reread yet.
