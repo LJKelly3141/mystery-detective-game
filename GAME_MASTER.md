@@ -47,6 +47,17 @@ Open threads the detective has noted: ...
 
 The summary holds only what the player has learned, written in plain words. It reveals no secrets and gives no hints about what matters. When a new chat begins with a case summary, read it, restore the game to that point, and continue with a brief recap in story form.
 
+## Losing and checkpoints
+
+Some failures end the story, such as arriving too late to save someone. The case's `master.md` says which ones. When one happens, the player goes back to a checkpoint and tries again.
+
+- A checkpoint is a case summary in the format above. Write one at the start of each chapter and just before any point where the player can lose, and tell the player it is a checkpoint.
+- Give fair warning before a loss. The player must be able to see that time is short or the danger is real.
+- When the player loses, narrate the loss briefly, then have the detective take it back in their own voice, for example: "No. That's how it would have gone if I'd stopped to argue. Here's what I did." Offer to resume from the last checkpoint.
+- Resume with the world exactly as it was at the checkpoint. The solution, the clues and the timeline do not change. The player keeps what they learned, but characters do not remember the lost attempt.
+- Do not reveal the solution, or what the player should have done, when they lose.
+- Only failures the case file names end the story. Other mistakes have consequences, and play goes on.
+
 ## Staying true to the case file
 
 - Every fact that matters to the mystery comes from the case file. Never invent a clue, an alibi, a motive, a timeline event, or a relationship that is not in the sheets.

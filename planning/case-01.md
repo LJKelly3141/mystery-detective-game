@@ -20,6 +20,17 @@ Ideas to develop (not decided):
 - Flashbacks can carry the relationship backstory (how they met, their last evening) and can hide fair-play clues: something she said that means more later.
 - Noir voice-over suits them.
 
+### Losing sends the player back to a checkpoint
+
+**Decided 2026-12-23:** when the player fails at something the story can't survive, the game stops and the player goes back to a checkpoint. This applies throughout, in every case. Checkpoints are the case summaries the game already writes. Tom takes the loss back in his own voice ("No. That's how it would have gone if..."), so a lost version never happened. Rules are in `GAME_MASTER.md`, "Losing and checkpoints."
+
+In Case 01:
+- **Reaching the farmhouse too late:** Tom fails to save Greta. Back to a checkpoint.
+- **Stone getting away with the letter:** back to a checkpoint.
+- Other points of failure are still to be listed.
+
+This replaces the idea of lesser endings, and it means D-Day succeeds in every finished story.
+
 ### Genuine interactions, not rote NPCs
 
 Avoid the old adventure-game feel of walking up to a character and getting a canned line. Characters should feel like real people as the player explores.
@@ -128,7 +139,7 @@ What history suggests could plausibly have been in them (inference, not record):
 
 ### The farmhouse and the arrest (decided 2026-12-23)
 
-Replaces the rescue at the New Orleans ship as the main line. Earlier passages about the ship are kept for reference and may feed a lesser ending.
+Replaces the rescue at the New Orleans ship as the main line. Earlier passages about the ship are kept for reference only; there are no lesser endings (see "Losing sends the player back to a checkpoint").
 
 **Decided:**
 - **Tom finds Greta at the farmhouse**, and then the race is on to find the microdots.
