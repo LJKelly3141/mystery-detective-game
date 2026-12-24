@@ -1,7 +1,7 @@
 # The Kruger Business
 
-<!-- Master sheet, in progress. Done: everything through the clues, the red herrings and the index
-(Steps 1 to 4). Still to come: chapters (Step 5), opening, hint ladder and wrong accusation
+<!-- Master sheet, in progress. Done: everything except the parts named here
+(Steps 1 to 5). Still to come: opening, hint ladder and wrong accusation
 (Step 6). Everything here is secret. -->
 
 ## Teaser
@@ -63,6 +63,131 @@ Sample:
 | After | | Hedwig Brauer confesses to Pruitt. Greta is cleared. Stone exposes Tom's secret, and the Bureau buries it with the case. |
 
 Events 1 to 5 can be explored in almost any order. The days are the default when nothing the player does changes them.
+
+## Chapters
+
+The character, scene and object sheets refer to events by number. This is where each event falls:
+
+| Chapter | Events | Default days |
+|---------|--------|--------------|
+| 1. The Empty Drawer | Opening, 1 | 1 to 3 |
+| 2. The Walkway | 2, 3 | 4 to 9 |
+| 3. The Day Before Easter | 4, 5 | 10 to 15 |
+| 4. A Lid on a Box | 6, 7, 8 | 16 to 18 |
+| 5. The Bad Order Piece | 9 | 18 to 20 |
+| 6. New Orleans | 10 | 20 |
+
+In Chapters 1 to 3 nothing can be lost by exploring. Dates move to fit the player. From Chapter 4 on, time is short, and the story says so.
+
+### Chapter 1: The Empty Drawer
+
+- **Begins when:** the game starts.
+- **Situation:** Day 1. Tom has just been given the case and is typing his recusal. Every Chicago venue can be visited except the elevated station, Hartwig's studio and Johnsburg, which nobody has a reason to go to yet.
+- **Events during this chapter:**
+  - The opening scene: Dot stops him.
+  - Stone introduces himself, and offers his reports, his time and his gallery key.
+  - Event 1: Tom finds Greta's drawer empty. If the player hasn't looked in the desk after a few visits, Dot asks him whether he has "got her drawings somewhere safe."
+- **Ends when:** Tom knows the portfolio is gone, and has either found the loose page or spoken to two of these: Lindquist, Whitcomb, Brandt, Mrs. Pell, the Krugers.
+
+### Chapter 2: The Walkway
+
+- **Begins when:** Chapter 1 ends.
+- **Situation:** suspicion settles on the inspectors, and on Whitcomb most of all. Lindquist's log and Whitcomb's evasions can both be broken here.
+- **Events during this chapter:**
+  - Event 2: Dot learns that the portfolio is gone, from Tom or from floor gossip, and goes quiet. She leaves a message at his office: "It's about the drawings. Call me." Before he can reach her, she is found at the foot of the station stairs. The player can't prevent this, and the narration doesn't blame him for it.
+  - If the loose page hasn't been found, it can still be found here. The lock on the gallery is changed only after it is.
+  - Event 3: Pruitt confronts Tom after hours. It comes after event 2, once the player has seen Dot in the hospital, or at once if Tom shows him the ring.
+- **Ends when:** Pruitt has the truth. If the player lies to him, he asks again the next day, until he gets it.
+
+### Chapter 3: The Day Before Easter
+
+- **Begins when:** Pruitt is on Tom's side.
+- **Situation:** the city is getting ready for Easter. All the Chicago leads are still available, and Pruitt can now help with anything, on the record or off it.
+- **Events during this chapter:**
+  - Event 4: the telegram, soon after the chapter begins. Let the player set the pace afterward.
+  - Event 5: Pruitt takes the license number from the loading dock and goes looking for it in the stolen coupon lists. If the player hasn't been to see Joe Novak, Pruitt says: "She left the building somehow. I would ask who was on the doors."
+  - The lists take time. While Pruitt works, the player can follow anything else that is unfinished.
+- **Ends when:** the player has given Pruitt the license number and followed at least one other lead since the telegram. Pruitt then comes back with one word: Johnsburg.
+
+### Chapter 4: A Lid on a Box
+
+- **Begins when:** Pruitt names Johnsburg.
+- **Situation:** Greta has only a day left at the farm. The player doesn't know that, but should feel it.
+- **Events during this chapter:**
+  - Event 6 has just happened out of sight. Don't narrate it. The only sign is Stone, who is a little warmer than before and asks whether Tom has any family.
+  - Event 7: the confession arrives within the hour. Fitch closes the case and tells Tom to write the report.
+  - **Losing point A** (below).
+  - Event 8: the farmhouse.
+  - **Losing point B** (below).
+- **Ends when:** Greta is under arrest and on the way to Chicago. In the car she gives Tom her two clues, if he asks what the ring knew and what they called her. If he doesn't ask, she finds a way to say it.
+
+### Chapter 5: The Bad Order Piece
+
+- **Begins when:** Greta is in custody.
+- **Situation:** the evidence against her has never looked better. Four microdots on the portfolio, twelve missing pages, and half a letter.
+- **Events during this chapter:**
+  - The laboratory reports. The player can work out that eight pages are on the portrait. If he doesn't, Pruitt does the subtraction.
+  - Pruitt telephones New Orleans and asks the censors to hold the letter.
+  - Stone asks to see the prisoner. Pruitt refuses him over a form.
+  - Event 9: Dot opens her eyes around noon. Tom sits with her until she can speak.
+  - **The naming moment:** before she answers, ask the player whom Tom expects her to name.
+  - Pruitt starts calling New Orleans again, and gets an empty desk.
+  - **Losing point C** (below).
+- **Ends when:** Brandt picks up his telephone.
+
+### Chapter 6: New Orleans
+
+- **Begins when:** the airplane lands.
+- **Situation:** Sunday, about eleven. The ship sails this afternoon.
+- **Events during this chapter:**
+  - The censor station: "It's you." The register.
+  - The docks: Tom gets there first.
+  - **Losing point D** (below).
+- **Ends when:** Stone gives up the letter.
+
+### Afterward
+
+Told by Tom, not played: Hedwig Brauer's confession; the two halves of the proof; Greta released by a side door; Stone telling the Bureau about the engagement; three men on a carpet who can't punish him without writing down why; the file that says it was carelessness. Before this, ask the player to make the formal accusation if he hasn't already.
+
+## Losing points and checkpoints
+
+**Checkpoints:** the start of every chapter, and just before each losing point.
+
+A choice loses only if it is on this list or plainly amounts to the same thing. Any other sensible plan that achieves what the winning choice achieves also wins. Give the warning first, every time. If the player starts toward a losing choice, give the warning once more in different words before it costs him anything.
+
+### A. The confession (Chapter 4)
+
+- **The moment:** the case is closed, and Tom has the name of a town.
+- **Warning:** Pruitt squares the confession on the desk. "This is an ending. Somebody has written her an ending. I don't think they mean to keep her once it's been read."
+- **Wins:** going to Johnsburg now, with Pruitt and men, whatever Fitch says.
+- **Loses:** arguing it out with Fitch first; writing the report first; waiting for permission; telling Stone where he is going.
+- **The loss:** an empty house, a cold stove, a nailed window. Tom fails to save Greta.
+
+### B. The back bedroom (Chapter 4)
+
+- **The moment:** Tom finds Greta, with four of the Bureau's men behind him.
+- **Warning:** she calls him Agent Garrity. Pruitt, very quietly: "They have a signed confession, Tom. If you're off this case, who has her then?"
+- **Wins:** arresting her and keeping the secret.
+- **Loses:** telling the men the truth; refusing to arrest her; trying to slip her away.
+- **The loss:** Tom is sent home by nightfall and Greta is handed to people who think the case is solved. Nobody looks for the letter.
+
+### C. The hour before dawn (Chapter 5)
+
+- **The moment:** Dot has named Stone. His desk is clear and his hat is gone.
+- **Warning:** Pruitt has the railway timetable. "The three-fifteen gets in at nine-fifteen. He has been on it since yesterday."
+- **Wins:** going to Brandt and telling him everything, Greta included.
+- **Loses:** searching Chicago for Stone; waiting for Fitch to come in; taking a train; lying to Brandt twice. The first lie only makes him say, "I'll ask you once more."
+- **The loss:** by the time Tom reaches New Orleans, the ship is a smudge on the river.
+
+### D. The gangway (Chapter 6)
+
+- **The moment:** Stone comes along the wharf with the letter in his coat.
+- **Warning:** Tom is still short of breath from the taxi. The gangway is twenty feet long, and past the top of it is Argentina.
+- **Wins:** making Stone account for the letter in front of the customs man and the ship's officer, and turning down his bargain.
+- **Loses:** taking the bargain; rushing at him or chasing him; letting him go aboard; speaking to him alone and letting him walk on.
+- **The loss:** the letter goes with him, or into the river, where no one can prove what it was.
+
+Nobody dies in any of the losses. Tell each one briefly, then have Tom take it back.
 
 ## Proof chain
 

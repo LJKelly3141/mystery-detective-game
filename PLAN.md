@@ -17,10 +17,10 @@ We are planning the story, not writing it. The story itself is told in play. Eac
 ## Status
 
 - [x] 1. The crime (finished 2026-12-23)
-- [x] 2. The cast (sheets written 2026-12-23; their "By chapter" parts use event numbers until Step 5)
+- [x] 2. The cast (sheets written 2026-12-23; the table under "Chapters" in `master.md` maps event numbers to chapters)
 - [x] 3. The proof chain and clues (in `cases/the-kruger-business/master.md`)
 - [x] 4. The world (16 scenes and 17 objects in `cases/the-kruger-business/`)
-- [ ] 5. Chapters
+- [x] 5. Chapters (six, with four losing points)
 - [ ] 6. Opening, hints and endings
 - [ ] 7. Consistency check
 - [ ] 8. Playtest

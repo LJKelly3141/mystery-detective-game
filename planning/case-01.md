@@ -285,3 +285,16 @@ Scenes, objects, and the setting, voice and timeline sections of `master.md`. Wr
 - **Stone visits Dot in the hospital with flowers.**
 
 Not verified: the layout of the real post office, the look of the New Orleans censor station and docks, and that German was still spoken in public in Johnsburg in 1944.
+
+## Step 5: Chapters
+
+In `master.md`: "Chapters" and "Losing points and checkpoints." Written 2026-12-23 on Logan's go-ahead. He can overturn any of these.
+
+**Main choices:**
+- **Six chapters and an afterword.** Chapters 1 to 3 can't be lost. Dates move to fit the player.
+- **What moves the story on** is always something the player has learned or done, never a count of turns.
+- **Nudges:** if the player misses a lead the story depends on, Dot or Pruitt points toward it.
+- **Four losing points:** the confession (A), arresting Greta (B), going to Brandt (C) and the gangway (D). Each has a warning, given twice. Any sensible plan that does the same job as the winning choice also wins.
+- **Refusing to arrest Greta is a loss.** Logan had decided Tom is forced to arrest her; this is how the game enforces it.
+- **Pruitt names Johnsburg only as Chapter 4 begins,** so the player can't reach the farm before the letter is mailed.
+- **The case template** now has a section for losing points.

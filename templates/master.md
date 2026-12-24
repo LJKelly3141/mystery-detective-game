@@ -54,6 +54,18 @@
 - Events during this chapter: <what happens, and what triggers it>
 - Ends when: <the condition that moves the story to the next chapter>
 
+## Losing points and checkpoints
+
+<The failures the story can't survive, if any. A checkpoint falls at the start of every chapter and just before each losing point. Repeat this block for each.>
+
+### <Name of the moment>
+
+- The moment:
+- Warning: <what tells the player that this choice matters>
+- Wins:
+- Loses:
+- The loss: <what happens, in a line or two>
+
 ## Proof chain
 
 <The links the player must establish for a "Solved" verdict. Each link names the evidence that proves it.>
