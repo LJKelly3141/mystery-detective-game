@@ -52,6 +52,21 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 
 ## The investigation (the game's present)
 
+**Order of the main events (DECIDED 2026-12-23).** This list governs the order of the "Day ?" rows in the table below, which are not sorted. Exact days are still open.
+
+1. Tom notices the portfolio is missing, finds the loose page in the lookout gallery and suspects an inspector.
+2. Dot starts to realize she was used; the ring stages her accident before she can tell Tom.
+3. Pruitt confronts Tom about Greta, then covers for him.
+4. The telegram about Ernest arrives.
+5. Tom starts tracing Kranz's gasoline coupons.
+6. Stone recognizes Tom in the portrait, mails the letter anyway and tells the ring to get Greta ready to move.
+7. The confession turns up, and the Bureau considers the case closed.
+8. The coupon trail leads Tom to the farmhouse before Greta can be moved. He has to arrest her, and she gives him her two clues.
+9. Dot wakes and tells Tom she had confided in Stone. Stone runs.
+10. New Orleans: Tom flies down on Brandt's airplane to stop the letter and Stone.
+
+Proposed, not decided: events 1 to 5 can be explored in almost any order; events 6 to 10 come quickly, as the climax.
+
 | When | What happened | Tag |
 |------|---------------|-----|
 | Day 1 or 2 | Tom is assigned to the case. He starts writing his recusal; Greta's best friend confronts him and insists he stay and find her. DECIDED 2026-12-15: this is the game's opening scene. | D |
@@ -98,4 +113,4 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 9. **Where the letter is intercepted** in the best ending, and how 1940s communications reach it in time.
 10. **Lesser endings**, when the player catches only the letter or only Greta. Proposed 2026-12-23, not decided: if Tom reaches the farmhouse too late, Greta is already on her way to New Orleans.
 11. **The endgame after the farmhouse** (opened 2026-12-23): New Orleans is DECIDED, with the letter leaving from there by sea (route plausible, not proven; see `resources/history-chicago-1944.md`). Stone running there and facing Tom is DECIDED. Still open: how the confrontation plays out, what Pruitt does (proposed: he keeps Greta safe in custody, including from Stone), what happens to the portfolio, and how Brandt helps.
-12. **The order of the Day ? rows.** An order was discussed 2026-12-23 but not decided, and the farmhouse change affects it.
+12. **The order of the Day ? rows.** DECIDED 2026-12-23: see the numbered list at the top of "The investigation." Exact days are still open.
