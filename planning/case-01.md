@@ -298,3 +298,13 @@ In `master.md`: "Chapters" and "Losing points and checkpoints." Written 2026-12-
 - **Refusing to arrest Greta is a loss.** Logan had decided Tom is forced to arrest her; this is how the game enforces it.
 - **Pruitt names Johnsburg only as Chapter 4 begins,** so the player can't reach the farm before the letter is mailed.
 - **The case template** now has a section for losing points.
+
+## Step 6: Opening, hints and endings
+
+In `master.md`. Written 2026-12-23 on Logan's go-ahead. The opening text is a draft until he approves it. He can overturn the rest.
+
+**Main choices:**
+- **The opening** stops on Dot's question, so the player's first act is Tom's decision to stay on the case.
+- **Hints:** three for each chapter, from gentle to direct. `GAME_MASTER.md` now says to use only the current chapter's.
+- **Wrong accusations** never end the game. Each one costs an innocent person something, and Tom has to live with it.
+- **Accusing Stone too early** gets "Right suspect, weak case," and changes nothing in the timeline.

@@ -1,8 +1,7 @@
 # The Kruger Business
 
-<!-- Master sheet, in progress. Done: everything except the parts named here
-(Steps 1 to 5). Still to come: opening, hint ladder and wrong accusation
-(Step 6). Everything here is secret. -->
+<!-- Master sheet. All sections written (Steps 1 to 6). The opening awaits approval.
+Everything here is secret. -->
 
 ## Teaser
 
@@ -23,6 +22,41 @@ Tom tells the story in the first person, years afterward. He is brisk, wry and o
 Sample:
 
 > I met her in the fall of '43 on a mail fraud job. Greta was the clerk who could find a registered piece by its number faster than the ledger could, and by the second week I was finding reasons to need registered pieces found.
+
+## Opening
+
+<!-- DRAFT, awaiting Logan's approval. Read this text to the player as written, then stop at Dot's last line. -->
+
+> My name is Thomas Garrity. In the spring of 1944 I was a Special Agent of the Federal Bureau of Investigation, Chicago office, thirty-two years old, with a law degree I had stopped noticing and a hole in my left lung that had kept me out of the war.
+>
+> On Tuesday the twenty-eighth of March, at about ten in the morning, I was typing a memorandum. I type with two fingers. It was slow going.
+>
+> The facts were these. The afternoon before, an envelope from London had come apart on a sorting table at the Main Post Office, and what slid out of it belonged to the Army and was not supposed to be in Chicago. An inspector gathered it up. It was sealed, locked in the vault overnight, and handed to the Army at eight. At nine the Army compared it with a list and found it was short. By then somebody had noticed that the clerk who wrote it up hadn't come to work, and hadn't slept in her bed.
+>
+> Her name was Margaret Kruger. It was a German name, and it was the last one on the record. By half past nine she was a spy, and by a quarter to ten she was mine.
+>
+> *I respectfully request to be relieved of this assignment,* I typed, *on the grounds of a personal connection.*
+>
+> I looked at that for a while. The personal connection was that I was going to marry her. Two people in Chicago knew it besides me. One of them was missing, and the other one came through the door just then without knocking.
+>
+> Dot Kowalczyk still had her post office apron on. She read the page over my shoulder, which took her about a second.
+>
+> "You're going to sit there and type a letter?" she said. "Greta's gone, and you're typing a letter?"
+>
+> "I can't take it, Dot. If they find out..."
+>
+> "If you give this to somebody who doesn't love her, they'll find just what they've been told to find." She put her finger on the paper, hard enough to move the carriage. "She didn't do it. You know it and I know it, and that's the whole list. So what are you going to do, Tom?"
+
+**Then let the player act.** The case begins when Tom gives up the recusal. If the player tries to send it, Dot won't leave, and she asks him who he thinks will look for Greta if he doesn't. She has all day.
+
+**If the player asks what Tom knows at the start:**
+
+- Greta left work after her shift last night, as far as anyone can say.
+- She draws, and keeps her drawings in a portfolio in the bottom drawer of her desk. One of them is of him.
+- She would never do this.
+- He can't tell anyone how he knows any of it.
+
+**Places to begin, if asked:** the sorting floor, the registry section, the inspectors' office, Major Brandt, Greta's room, her parents.
 
 ## The crime
 
@@ -299,6 +333,59 @@ If the player accuses Stone before event 10, the answer is "Right suspect, weak 
 | Brandt is hiding something. | Samuel Brandt | He was not in Chicago on Day 0. What he hides is his orders and his son. |
 
 Whitcomb and the confession are the two strong ones.
+
+## Consequence of a wrong accusation
+
+A wrong accusation never ends the game. It costs somebody something, Tom has to live with it, and play goes on.
+
+- **Frank Whitcomb:** Fitch has him suspended by lunchtime. Pruitt finds the eye doctor by supper. Whitcomb is let back in, but now the whole office knows about his sight. He tells Tom what he heard in the gallery, and he tells it without looking at him.
+- **Clara Lindquist:** she is walked off the floor in front of her clerks. The hospital's book clears her the same day. She comes back, and calls him "Agent" from then on. She still answers every question exactly.
+- **Major Brandt:** he laughs, once. Then he telephones Fitch, and Tom spends an hour on the carpet. Brandt's door is harder to get through for the rest of the chapter.
+- **Dot:** before event 2, she slaps him, and then helps him anyway. After it, Pruitt looks at the hospital bed and says nothing at all.
+- **Greta:** Tom won't do it. Narrate that he tried to write the sentence and couldn't.
+- **One of the ring, as the leader:** Pruitt agrees that they are in it, and asks who told them about the drawings.
+
+**Accusing Stone too early:** "Right suspect, weak case." Stone is sorry that Tom feels that way, and offers to step aside. Fitch won't hear of it. Nothing in the timeline changes.
+
+## Hint ladder
+
+Three hints for each chapter, from gentle to direct. Give only the current chapter's, one at a time, and tell the player how many are left in the chapter. Dot, Pruitt or Tom's own thoughts can deliver them.
+
+**Chapter 1**
+
+1. You know something about Greta's desk that nobody else in the building knows.
+2. The bottom drawer is empty, and it was opened with a key. Who has keys?
+3. There is a walkway above the sorting floor that only inspectors use. Borrow a key and bring a light.
+
+**Chapter 2**
+
+1. Two people are lying to you, and they are lying about different things.
+2. One of them wasn't where the log says she was. The other one never reads anything you hand him.
+3. Look at the hospital's visitors' book for the night Greta vanished, and ask Whitcomb to read you a page aloud.
+
+**Chapter 3**
+
+1. Greta left the building that night. Somebody works the doors.
+2. The guard on the loading dock keeps a log, and he hates waste.
+3. Take the license number to Pruitt.
+
+**Chapter 4**
+
+1. A confession tells you what somebody wants you to believe. What does it say about the seal?
+2. When a frame is finished, the person in it isn't needed anymore.
+3. Go to Johnsburg now. Don't ask permission.
+
+**Chapter 5**
+
+1. Count the pages. How many were stolen, and how many are on the portfolio?
+2. The ring knew things Greta had told only Dot. Who did Dot talk to? There is a list on the inspectors' wall.
+3. When you know the name, you will need an airplane. One man can get you one, and he can tell when he's being lied to.
+
+**Chapter 6**
+
+1. You can't outrun him. You don't have to.
+2. He can explain that letter to you. Could he explain it to a customs man?
+3. Ask him for the letter out loud, in front of witnesses, and say no to whatever he offers.
 
 ## Index
 

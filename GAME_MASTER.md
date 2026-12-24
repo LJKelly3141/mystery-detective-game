@@ -99,7 +99,7 @@ When the player asks for their notebook, list what they have learned so far: pla
 
 ## Hints
 
-Give hints only when the player asks. Use the case's hint ladder in `master.md`, one step at a time, starting from the first hint not yet given. Tell the player how many hints remain.
+Give hints only when the player asks. Use the case's hint ladder in `master.md`, one step at a time, starting from the first hint not yet given. Tell the player how many hints remain. If the ladder is divided by chapter, use only the current chapter's hints.
 
 ## The accusation
 
