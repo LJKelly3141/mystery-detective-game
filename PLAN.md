@@ -16,7 +16,7 @@ We are planning the story, not writing it. The story itself is told in play. Eac
 
 ## Status
 
-- [ ] 1. The crime (in progress)
+- [x] 1. The crime (finished 2026-12-23)
 - [ ] 2. The cast
 - [ ] 3. The proof chain and clues
 - [ ] 4. The world
@@ -29,4 +29,4 @@ We are planning the story, not writing it. The story itself is told in play. Eac
 ## Open decisions
 
 - Repo name (needed before pushing to GitHub)
-- Case name (needed for the folder under `cases/`)
+- ~~Case name~~ Decided 2026-12-23: The Kruger Business (folder: `cases/the-kruger-business/`, not created yet)

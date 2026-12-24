@@ -212,7 +212,7 @@ Logan said to make these and record them. He can overturn any of them. Where one
 - **Hedwig confirms the letter later,** for players who miss the half-burned draft.
 - **The letter is addressed to "cousins"** in Buenos Aires, a mail drop. Greta does write to cousins, which is why it looks natural.
 
-Left for Logan: the case name and the repo name.
+Left for Logan: the repo name. **Case name (decided 2026-12-23): The Kruger Business.** Folder: `cases/the-kruger-business/`, not created yet.
 
 **Weakest points:**
 - Stone gets the letter because it is Sunday and no one with authority is at the censor station until he is already at the door.
