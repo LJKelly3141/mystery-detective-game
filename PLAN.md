@@ -28,5 +28,5 @@ We are planning the story, not writing it. The story itself is told in play. Eac
 
 ## Open decisions
 
-- Repo name (needed before pushing to GitHub)
-- ~~Case name~~ Decided 2026-12-23: The Kruger Business (folder: `cases/the-kruger-business/`, not created yet)
+- ~~Repo name~~ Decided 2026-12-23: `mystery-detective-game`
+- ~~Case name~~ Decided 2026-12-23: The Kruger Business (folder: `cases/the-kruger-business/`)
