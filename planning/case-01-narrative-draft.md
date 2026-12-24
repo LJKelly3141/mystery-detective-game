@@ -81,7 +81,7 @@ I didn't know what that was. She did. It is what the post office calls a thing t
 
 ## The letter
 
-One of our men had pulled a sheet of paper out of Hedwig Brauer's stove, burned along one side. It was somebody practicing Greta's handwriting: a chatty note about her new fellow, and half an address in Buenos Aires. The Bureau took it for a letter from a spy to her friends. The laboratory went over the portfolio that night and found four specks on it no bigger than periods, and each one was a page of typescript. By midnight there was nobody in the building but Pruitt and me who would have given a nickel for her chances. The law allowed them to hang her.
+One of our men had pulled a sheet of paper out of Hedwig Brauer's stove, burned along one side. It was somebody practicing Greta's handwriting: a chatty note about her new fellow, and half an address in Buenos Aires. The Bureau took it for a letter from a spy to her friends. The laboratory went over the portfolio that night and found four specks on it no bigger than periods, and each one was a page of typescript. By midnight there was nobody in the building but Pruitt and me who would have given a nickel for her chances. In wartime the law allowed them to put her to death.
 
 I sat there and looked at that half a letter. Four dots were enough to convict her. They were nowhere near enough to hold what had been stolen. The rest was on the drawing that wasn't there, and the drawing was in the mail, and it was a drawing of me.
 
