@@ -254,3 +254,18 @@ Sheets are in `cases/the-kruger-business/characters/`. Written 2026-12-23 on Log
 - **Minor characters added:** Greta's parents, her landlady, the dock guard, the pump owner, Tom's superior, the New Orleans censor, and the officials at the gangway.
 
 To check: farm deferments in the 1944 draft; whether any minor character's name matches a real person in that job.
+
+## Step 3: The proof chain and clues
+
+In `cases/the-kruger-business/master.md`. Written 2026-12-23; Logan asked for the routine decisions to be made for him and can overturn any of these.
+
+**Main choices:**
+- **Six links.** Five are needed for a "Solved" verdict, plus the motive. Every link has at least three clues.
+- **The key clue: the weights.** Greta weighed the open envelope and wrote it on the wrapper. The vault ledger shows the sealed envelope was lighter. So the pages were gone before the sealing, and only Stone had handled them. The Army holds one record and the Post Office the other.
+- **Stone's four-line report on Dot,** who talked to him for most of an hour.
+- **Greta's engagement ring,** left in a paint tin. Only Tom knows what it means.
+- **The naming moment:** before Dot names Stone, the player is asked whom Tom expects her to name, so the player can solve it instead of being told.
+
+Checked: farm workers could be deferred from the draft in 1944 (Congressional Record; McCook Army Air Field case; search extracts only).
+
+Not verified: that registered mail was weighed and the weight recorded. The 1940 rules found so far don't say so. In the story it is Greta's careful habit and Lindquist's house rule. Also not verified: that inspectors held a master key to clerks' desks.

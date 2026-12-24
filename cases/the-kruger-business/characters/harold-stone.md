@@ -54,7 +54,7 @@ That he took Miss Kruger's report, gathered the papers, had the envelope sealed 
 
 He does not confess. Only the trap at the docks beats him (event 10). He offers Tom a bargain there: silence about Greta in return for letting him sail. If Tom refuses and the customs man asks to see what he is carrying, he gives up the letter.
 
-**Clues that point to him before then:** the page in the gallery; Whitcomb's polite voice in the dark; the ring's knowledge of what only Dot was told; the phrase "bad order piece"; the 1918 change of name; the gap in his 1930s.
+**Clues that point to him before then:** his four-line report on Dot, who talked to him for most of an hour; the page in the gallery; Whitcomb's polite voice in the dark; the ring's knowledge of what only Dot was told; the phrase "bad order piece"; the 1918 change of name; the gap in his 1930s.
 
 ## By chapter
 

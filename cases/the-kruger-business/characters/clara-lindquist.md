@@ -35,6 +35,7 @@ On the evening of Day 0 she left at seven to sit with Nils and gave Greta the va
 - Stone sealed the envelope in front of everyone, and nobody counted the pages. She will say so if asked.
 - Greta had the key, alone, for three hours.
 - The seal was unbroken when Whitcomb signed the envelope out.
+- The vault ledger records what the sealed envelope weighed when it went in. She has never seen Greta's note on the wrapper, which gives a higher weight.
 
 ## What she hides, and why
 

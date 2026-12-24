@@ -16,6 +16,7 @@ Witnesses and officials with small parts. All of them tell the truth unless note
 - **Manner:** nosy, aggrieved and precise about the comings and goings of men.
 - **Knows:** a telephone man went up to Greta's room on Day 1. Young, fair, leather jacket. There is no telephone in that room.
 - **Clue:** the evidence in the room was planted, and Kranz planted it.
+- **Also knows:** Greta left her winter coat and her bankbook behind.
 
 ## Joe Novak, loading dock guard
 

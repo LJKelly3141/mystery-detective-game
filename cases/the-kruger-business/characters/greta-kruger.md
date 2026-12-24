@@ -36,6 +36,7 @@ Born in Chicago to American-born parents. Her grandparents came from Pomerania i
 ## What she knows
 
 - Exactly how she left the vault.
+- What the envelope and its papers weighed. She put them on the scale before the inspector came, and wrote it on the wrapper.
 - The farmhouse, the Brauers, Kranz and Hartwig, by sight and first name.
 - That someone else gives the orders. She never saw him or heard a name.
 - That the ring knew things she had told only Dot.
