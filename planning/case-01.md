@@ -301,7 +301,7 @@ In `master.md`: "Chapters" and "Losing points and checkpoints." Written 2026-12-
 
 ## Step 6: Opening, hints and endings
 
-In `master.md`. Written 2026-12-23 on Logan's go-ahead. The opening text is a draft until he approves it. He can overturn the rest.
+In `master.md`. Written 2026-12-23 on Logan's go-ahead. He approved the opening text the same day, after two rewrites. He can overturn the rest.
 
 **Main choices:**
 - **The opening** stops on Dot's question, so the player's first act is Tom's decision to stay on the case.

@@ -21,8 +21,8 @@ We are planning the story, not writing it. The story itself is told in play. Eac
 - [x] 3. The proof chain and clues (in `cases/the-kruger-business/master.md`)
 - [x] 4. The world (16 scenes and 17 objects in `cases/the-kruger-business/`)
 - [x] 5. Chapters (six, with four losing points)
-- [ ] 6. Opening, hints and endings (written; the opening text awaits approval)
-- [ ] 7. Consistency check
+- [x] 6. Opening, hints and endings (opening approved 2026-12-23)
+- [ ] 7. Consistency check (in progress)
 - [ ] 8. Playtest
 - [ ] 9. Polish
 

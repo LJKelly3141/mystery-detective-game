@@ -1,6 +1,6 @@
 # The Kruger Business
 
-<!-- Master sheet. All sections written (Steps 1 to 6). The opening awaits approval.
+<!-- Master sheet. All sections written (Steps 1 to 6).
 Everything here is secret. -->
 
 ## Teaser
@@ -25,7 +25,7 @@ Sample:
 
 ## Opening
 
-<!-- DRAFT, awaiting Logan's approval. Read this text to the player as written, then stop at Dot's last line. -->
+<!-- Read this text to the player as written, then stop at Dot's last line. -->
 
 > It was the last week of March, 1944, and Chicago was still cold. The radiator beside my desk knocked all day and never got warm. I had my coat on, and I was typing a letter asking the FBI to give my case to somebody else.
 >
