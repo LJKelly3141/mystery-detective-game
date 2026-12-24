@@ -1,0 +1,55 @@
+# GM log, playtest 3
+- t1: Rules say tell the player the four commands once; Opening says stop at Dot's last line. Ruled: command note goes first, outside the story.
+- E1: t2-5 on Day 1; player got three moves (desk, Stone, clerks) before the day-one cut scene (rule: one or two). t5 cut to Day 2. Left 'not forced' unstated because hint 1 asks about it. Clerks: said Greta finished evening in the registry cage (files say only that Clara gave her the key at 7; how a table clerk comes to mind the vault isn't explained).
+- t9: gave Dot/Greta six years' acquaintance as harmless color (file silent). Clara's report summarised from her stated lie.
+- t10: player got the report on Dot and Dot's "I told them about the drawings" in EPISODE 1 (links to E4). Files allow it (Day 2 on). Dot sheet says "shown their report"; Tom telling her what it lacks treated as the same.
+- t11: E1 "right, but not all of it" #1 (inspector with a key, narrowed to Stone/Riordan; no gallery page yet). Dot learns portfolio gone. Player warned her not to go alone (E4 foresees it).
+- t14 GM SLIP: had Stone say "I had no idea Miss Kruger could do that" on seeing the page. File (loose-page.md:27) only has him admire it. Player at once read it as a lie, since Dot told him. Ruled: neutralise in t15 (civility / not listening / lying), and Riordan's sheet has the same "I don't recall any" line, so it stays even-handed. FILES never say what Stone should say if asked whether Dot told him of the drawings beyond "I'd have to look at my notes"; sheet could warn GM he must not deny knowing at this point.
+- E1: turns 2-15. Solved t14 (player), 0 hints, 0 wrong, 1 partial. Evidence: loose page, unforced drawer + master, inspectors-only gallery. PLAYER FIRST NAMES STONE AS LIAR: player turn 14.
+- E1 summary: 242 words.
+- t18: invented minute-exact times for Clara's lie (sheet: gives times to the minute when lying). Envelope into vault 4:04, Tues unlock 7:54, Whitcomb signed 8:20: files give no times.
+- t20: player deduced the weights idea in E2 (plans to reweigh the Army's papers). Files foresee ledger+Brandt's 1-5 and the Washington wire (samuel-brandt.md:48). Moved Tom to Brandt in the same turn.
+- CONTRADICTION: clara-lindquist.md:20 "told no one at work" vs registry-section.md:12 night clerk knows she visits husband nightly.
+- t21: Dot as day clerk doesn't know Clara's evenings (file silent); sent player to the evening clerks since he asked about evenings.
+- t22: resolved the contradiction by 'We're not supposed to know'. Invented: evening clerks were at their meal at ten, so didn't see who locked up (file silent).
+- t23: Clara cracks. Player said he knew of husband and that she wasn't there after seven, without saying 'you were at the hospital' outright; ruled close enough (clara-lindquist.md:51-53), with the drawing.
+- E2: turns 16-24. Solved player t23, 0 hints, 0 wrong. Evidence: Clara's admission; seal (Clara+Brandt); weights 1-5/1-5. Player also states pages gone before the seal, Stone or Riordan (link 1), in E2.
+- E2 summary: 277 words.
+- t29: street canvass not covered by files; told as an empty cut scene. Player has all E3 facts but hasn't stated them as answer.
+- t30: E3 solved by player t29. Player deliberately told Pruitt he was "leaving Whitcomb's eyes out of it"; he'd named them at t26. Ruled the "why he couldn't name him" requirement met. E3: turns 25-30, 0 hints, 0 wrong. (master.md:160: a tactful player will hide the reason; rule should allow that.)
+- E3 summary: 279 words.
+- t33: Mrs Lindquist absent during Dot's interview: invented to keep 'nobody kept track' true of a woman who notes everything (gap in files).
+- t34: 'in all the papers' harmless? 'Father Dolan' invented color. Dot's message delivered; fall next turn.
+- t35: player did everything right (phoned, told her to stay put, trust no caller). Event 2 forced anyway per master.md:174-175; Tom arrives as she runs. Told as cut scene to hospital corridor.
+- t36: player puts Bureau guard on Dot's door, no inspectors. Conflicts with hospital.md:13 / visitors-book.md:14 (Stone and Riordan each visit) and event 9. Ruling: guard granted; inspectors may sign in and leave gifts at the front desk, not go up.
+- t36: Clara answered the call herself, didn't know the voice (file: "a man telephoned"). master.md:174 'polite voice' vs the-ring.md:43 'joking, cocky': kept polite.
+- t37: player asks Clara whether Stone/Riordan spoke to Dot that afternoon. File silent (master.md:173 'out of sight'). Ruled: both in and out like every day, Clara saw nothing particular.
+- t40: E4 solved player t39, 0 hints, 0 wrong. Turns 31-40. Evidence: Tom's eyes, false telegram, Dot's note, report. Event 3: truth told at first ask (player t38). Player NAMES STONE as culprit (t39); not counted. GM slip from t14 is his whole reason; Pruitt gave the even-handed reading.
+- E4 summary: 289 words.
+- t42: gave Ernest the rank Private and 'eleven minutes' as color (files silent).
+- t46: E5 "right, but not all of it" #1. Player has right car + why (10:00, driver match) at t45, but never visited Greta's room or Mrs. Pell in five episodes; the "didn't plan to go" half missing.
+- t48: E5 solved. Main answer given t45/t46; missing evidence supplied t47 (coat, bankbook, ring) and phone man t48. Closed without asking for a restatement. Turns 41-48, 0 hints, 0 wrong, 1 partial. Invented bankbook sum $412. "She makes her own bed" dodges when the planted things appeared (file silent).
+- E5 summary: 292 words.
+- t50: wrote out confession text (object sheet gives only gist); put three misused semicolons in it, and said it was at nine.
+- t51: E6 "right, but not all of it" #1: false because of the seal, but player says Greta wrote it under duress; second evidence item missing. Player spotted semicolons himself from my text; master.md:226 credits only Clara's remark, unclear if own observation counts. Ruled: not by itself.
+- t52: Brandt gives twelve; had him own a postal scale and confirm an ounce + two ounces (wrapper/ledger sheet numbers).
+- t53: style comparison of confession vs inspectors' reports: not foreseen. Ruled no match with either man; Greta's own books don't misuse semicolons (confession.md:14). Moved to Friday; CHECKPOINT A given.
+- t54: Point A WON on first try (player t53). Player asked Brandt for soldiers: not foreseen; would break point B ("four of the Bureau's men"). Ruled Brandt refuses because his orders would make the Army keep her (samuel-brandt.md:40).
+- t55: Schmitt gives directions without the stolen-serials lever (sheet says that's what cracks him; master.md:220 says he knows the farm). Ruled the player's approach fine.
+- t56: grocery truck plan; accepted, all four of the ring taken with little fuss (file doesn't describe the capture). CHECKPOINT B given.
+- t58: Point B: player keeps the secret but says "witness... protective custody on my signature", not arrest. master.md:341-342: refusing to arrest loses, but 327 allows equivalents. Ruled: not yet a loss; second warning given (rule 327), then his choice stands.
+- t58: draft found in the stove by one of the men (player searched only the cellar).
+- t59: Point B WON (arrest, player t58), after one extra warning.
+- t60: E6 solved (player t58 + t53): seal + weights + half-burned draft. Turns 49-60, 0 hints, 0 wrong, 1 partial, 0 losses. Clara never consulted about the semicolon.
+- E6 file note: "Nobody was lost" line used for losses; rules give no format for reporting losses in the result line.
+- E6 summary: 304 words.
+- t66: E7 question solved by player t65 (Stone; Riordan's account + pay book; Omaha in hand). First statement of the answer, no partials.
+- t68: naming moment, player offered no name. CHECKPOINT C given.
+- t69: Player phoned Brandt first, holding back Greta; Brandt asked what was missing (sheet:50), player told all. POINT C WON. E7: turns 61-69, 0 hints, 0 wrong, 0 partial, 0 losses.
+- FILE GAP: Pruitt's announced plan to show Hedwig the drawing: master puts her confession at event 10; fine.
+- E7 summary: 286 words.
+- t72: Evelyn asked to come to the docks as witness, and to have the ship held: not in files. Ruled she can't leave the mail; port office won't hold a foreign ship without a paper.
+- t73: player sets the customs man to search the bag. Not foreseen; letter is in the coat, so the bag comes up clean and the confrontation is still needed. CHECKPOINT D given.
+- t75: POINT D WON (bargain refused aloud, player t74). Player revealed engagement publicly himself; afterword line 282 covers it.
+- t76: accusation SOLVED first try. Links 1-6 all named. One false detail (cousins in Argentina; player never met the Krugers): not a required link, corrected in the afterword. E8: turns 70-76, 0 hints, 0 wrong, 0 losses. No E8 summary (nothing to resume; rules say one at each episode's end).
+- Overall: 76 GM turns, 75 player turns. DONE.
