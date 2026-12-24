@@ -23,7 +23,7 @@ We are planning the story, not writing it. The story itself is told in play. Eac
 - [x] 5. Chapters (six, with four losing points)
 - [x] 6. Opening, hints and endings (opening approved 2026-12-23)
 - [x] 7. Consistency check (finished 2026-12-23)
-- [ ] 8. Playtest
+- [ ] 8. Playtest (first simulated run done 2026-12-23; findings in `planning/playtest-01/findings.md`)
 - [ ] 9. Polish
 
 ## Open decisions
