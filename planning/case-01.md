@@ -146,7 +146,9 @@ Replaces the rescue at the New Orleans ship as the main line. Earlier passages a
 
 **Also decided 2026-12-23:** the final race ends in New Orleans. The letter leaves from there by sea, and Tom flies down on Brandt's airplane to find it before the ship sails. The route is plausible but not proven (see `resources/history-chicago-1944.md`).
 
-To check: the wartime penalty for espionage.
+**Also decided 2026-12-23:** Stone runs to New Orleans once Dot wakes and his cover is gone, and Tom faces him there. Proposed, not decided: he uses his inspector's badge to try to get the letter out of the mail; he plans to leave on the same ship, and chose it for that reason, which would explain why the letter goes by sea; Tom's lung means he has to outthink Stone, not outrun him.
+
+To check: the wartime penalty for espionage; what access a postal inspector had to mail held by the censors.
 
 **Open questions:**
 - To check: 1940s Army induction medical standards for an old lung wound.
