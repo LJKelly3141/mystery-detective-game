@@ -126,6 +126,27 @@ What history suggests could plausibly have been in them (inference, not record):
 - **His twin brother, Ernest Garrity,** is serving overseas. **At some point during the game, word comes that Ernest has been killed.** It drives home the detective's guilt over flying a desk instead of fighting. A twin passed the physical that he could not. **Ernest is his only living relative**, so the detective is Ernest's next of kin and receives the notice himself. After it, he is alone in the world except for the fiancée he is searching for.
 - **His arc:** internal redemption. By finding her and stopping the German plot, he contributes to the war effort in some small way. A tortured noir detective.
 
+### The farmhouse and the arrest (decided 2026-12-23)
+
+Replaces the rescue at the New Orleans ship as the main line. Earlier passages about the ship are kept for reference and may feed a lesser ending.
+
+**Decided:**
+- **Tom finds Greta at the farmhouse**, and then the race is on to find the microdots.
+- **The Bureau still believes she is guilty.** Tom is forced to arrest her, both to stay on the case and to keep her safe.
+- **She never saw Stone at the farmhouse** and does not know he is in the ring.
+- **Her main clue:** the ring knew things about her that she had told only Dot. So who did Dot talk to? Dot, still unconscious, holds the answer.
+- **Her second clue:** the ring called her "the bad order piece," the post office's term for damaged mail. The boss works in the mail.
+- **How Stone hides the theft:** he slips pages out as he gathers the papers, then has the envelope sealed in front of the witnesses. It is locked in the registry vault overnight, so the theft seems to have happened there. The fair clue: nobody counted the pages before the sealing.
+
+**Proposed, not decided:**
+- Two more suspects who could have reached the envelope: the registry supervisor, who has the vault key, and the senior inspector who signs it out and can also enter the lookout gallery.
+- In front of others, Greta has to call Tom "Agent Garrity"; a slip to "Thomas" would expose them.
+- Stone, as an inspector on the case, can ask to question Greta in custody. Pruitt keeps people away from her while Tom goes after the letter.
+- Stone could expose Tom by anonymous tip, at the risk of someone asking how he knew.
+- The letter leaves by sea from New Orleans, which keeps Brandt's airplane and the race to the docks.
+
+To check: the wartime penalty for espionage; how mail from Chicago to Buenos Aires traveled in 1944.
+
 **Open questions:**
 - To check: 1940s Army induction medical standards for an old lung wound.
 - To check: how next of kin learned of a death in 1944 (believed to be a War Department telegram), and where Ernest serves and dies (spring 1944: Italy, the Pacific, or the air war over Europe).

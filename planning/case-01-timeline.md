@@ -40,7 +40,10 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 |------|---------------|-----|
 | Day 0 | A badly wrapped registered envelope, mailed by mistake by a sergeant at U.S. Army headquarters in London to his sister in Chicago, splits open on Greta's sorting table. About a dozen workers see secret papers. | D (history plus our "registered") |
 | Day 0 | Following the rules for damaged registered mail, Greta writes up its condition on the wrapper and in the records, over her signature. | D |
-| Day 0 | The postal inspector responds first and takes her report. He sees what the papers are and removes some pages before anyone else has counted them. | D / P (how) |
+| Day 0 | The postal inspector responds first and takes her report. He sees what the papers are and removes some pages before anyone else has counted them. How (DECIDED 2026-12-23): he slips them out as he gathers the papers at the table. | D |
+| Day 0 | Stone has the envelope rewrapped and sealed in front of the witnesses (DECIDED 2026-12-23). It is already short, but nobody has counted, so he appears to be in the clear. | D |
+| Night of Day 0 | The sealed envelope is locked in the registry vault overnight, so the theft later seems to have happened there (DECIDED 2026-12-23). Greta works the registry cage until her shift ends, so she could have reached it. | D |
+| Day 1 | A senior inspector signs the envelope out of the vault and hands it to the Army. | P |
 | Day 0 | Washington and London are alerted; the FBI and Army intelligence are brought in. | D (history) |
 | Day 0 or 1 | The spy takes Greta's portfolio from her desk. One page comes loose in the inspectors' lookout gallery, where clerks are not allowed (place DECIDED 2026-12-23). | D |
 | Night of Day 0 | The ring abducts Greta, after her shift, before the FBI can question her (timing DECIDED 2026-12-13), and takes her to the farmhouse. | D / P (timing) |
@@ -64,9 +67,15 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | Day ? | The ring forges a confession in Greta's name and plants it for Tom to find. It seems to close the case: a major red herring. | D |
 | Day ? | The best friend wakes and tells Tom what she let slip. | D |
 | Day ? (turning point, near the climax) | Stone realizes the FBI agent on the case is Greta's "Tom." Until now he has not connected the two. What tips him off: the portrait of Tom that carries the microdots; he recognizes the face as the agent he has been working beside (DECIDED 2026-12-15). From here events move fast.  Why not sooner: he took the portfolio but never paged through it; Hartwig and the Brauers chose the drawing, and Stone first looks at it when he checks the finished letter before it is mailed (DECIDED 2026-12-15). Consequence: the letter goes out near the climax, so the mailing row above belongs at this point. He sends it anyway (DECIDED 2026-12-15): the dots are on it, there is no time to redo the work, and a drawing in a letter to family abroad is still the safest route out. It is a gamble, and it is how the partner catches it. | D / ? (exact order of the other Day ? rows) |
-| Day ? | Greta is drugged and moved south by train to New Orleans, with the portfolio, to be put on a ship to Latin America as if she fled. | D |
+| Day ? | SUPERSEDED 2026-12-23 for the main line (Tom now finds her at the farmhouse): Greta is drugged and moved south by train to New Orleans, with the portfolio, to be put on a ship to Latin America as if she fled. This remains the ring's plan. | D |
+| Day ? | Tom finds Greta at the farmhouse (DECIDED 2026-12-23). She never saw Stone there and does not know he is in the ring. | D |
+| Day ? | The Bureau still believes she is guilty. Tom is forced to arrest her, both to stay on the case and to keep her safe (DECIDED 2026-12-23). | D |
+| Day ? | Greta gives Tom two clues (DECIDED 2026-12-23): the ring knew things about her that she had told only Dot, and they called her "the bad order piece," the post office's term for damaged mail. | D |
+| Day ? | The race is on to find the microdots (DECIDED 2026-12-23). | D |
 
 ## The ending (best outcome)
+
+**Being reworked (2026-12-23).** The rows below were written when Greta was to be rescued at the ship. She is now found at the farmhouse, so the rows about reaching her in New Orleans no longer hold for the main line. What replaces them is open; see gap 11.
 
 | When | What happened | Tag |
 |------|---------------|-----|
@@ -87,4 +96,6 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 7. **The father:** when and how he died.
 8. **The ring's members** and their mistakes; **the Army officer**, **the partner** and **the best friend** need names.
 9. **Where the letter is intercepted** in the best ending, and how 1940s communications reach it in time.
-10. **Lesser endings**, when the player catches only the letter or only Greta.
+10. **Lesser endings**, when the player catches only the letter or only Greta. Proposed 2026-12-23, not decided: if Tom reaches the farmhouse too late, Greta is already on her way to New Orleans.
+11. **The endgame after the farmhouse** (opened 2026-12-23): whether New Orleans still matters (proposed: the letter leaves from there by sea; mail route to check), what Pruitt does (proposed: he keeps Greta safe in custody, including from Stone), what happens to the portfolio, and how Brandt helps.
+12. **The order of the Day ? rows.** An order was discussed 2026-12-23 but not decided, and the farmhouse change affects it.
