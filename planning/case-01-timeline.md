@@ -56,6 +56,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | Days 1 to 3 | (DECIDED 2026-12-13) The spy, as the investigating inspector, interviews Greta's coworkers and draws out her best friend, who innocently tells him about Greta's life, her drawing and her "Tom." | D |
 | Days 2 to ? | At the farmhouse darkroom the ring shrinks the stolen pages to microdots. Most go on Greta's drawing of Tom; a few go on the portfolio. They forge a chatty letter home in Greta's voice about her new boyfriend, enclosing the portrait. | D |
 | Day ? | Tom notices the portfolio is missing and starts searching for it. He finds the loose page in the inspectors' lookout gallery (place DECIDED 2026-12-23). | D |
+| Day ? | Kranz's black-market gasoline coupons, bought to cover the farmhouse trips, leave a trail that leads Tom to the farmhouse (DECIDED 2026-12-23). | D |
 | Day ? | The best friend begins to realize she was used. The ring stages an accident; she survives, badly hurt, and cannot talk for a while. | D |
 | Day ? | Tom's partner works out that Tom and Greta were involved. They have it out; the partner covers for him. | D |
 | Day ? | The telegram: Ernest is dead. | D |
