@@ -75,7 +75,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 
 ## The ending (best outcome)
 
-**Being reworked (2026-12-23).** The rows below were written when Greta was to be rescued at the ship. She is now found at the farmhouse, so the rows about reaching her in New Orleans no longer hold for the main line. What replaces them is open; see gap 11.
+**Being reworked (2026-12-23).** The rows below were written when Greta was to be rescued at the ship. She is now found at the farmhouse, so the rows about reaching her in New Orleans no longer hold for the main line. DECIDED 2026-12-23: the final race still ends in New Orleans, but for the letter: Tom flies down on Brandt's airplane to find it before the ship sails. The rest is open; see gap 11.
 
 | When | What happened | Tag |
 |------|---------------|-----|
@@ -97,5 +97,5 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 8. **The ring's members** and their mistakes; **the Army officer**, **the partner** and **the best friend** need names.
 9. **Where the letter is intercepted** in the best ending, and how 1940s communications reach it in time.
 10. **Lesser endings**, when the player catches only the letter or only Greta. Proposed 2026-12-23, not decided: if Tom reaches the farmhouse too late, Greta is already on her way to New Orleans.
-11. **The endgame after the farmhouse** (opened 2026-12-23): whether New Orleans still matters (proposed: the letter leaves from there by sea; mail route to check), what Pruitt does (proposed: he keeps Greta safe in custody, including from Stone), what happens to the portfolio, and how Brandt helps.
+11. **The endgame after the farmhouse** (opened 2026-12-23): New Orleans is DECIDED, with the letter leaving from there by sea (route plausible, not proven; see `resources/history-chicago-1944.md`). Still open: how and when Stone is caught, what Pruitt does (proposed: he keeps Greta safe in custody, including from Stone), what happens to the portfolio, and how Brandt helps.
 12. **The order of the Day ? rows.** An order was discussed 2026-12-23 but not decided, and the farmhouse change affects it.

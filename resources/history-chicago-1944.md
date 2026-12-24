@@ -38,6 +38,14 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - **Trinidad** also had a censorship station; details not found.
 - **Not found:** shipping schedules between U.S. ports and Buenos Aires in 1944, or whether parcels to South America passed through Bermuda or Trinidad.
 
+### A letter by sea from New Orleans to Buenos Aires (checked 2026-12-23)
+
+- **Argentine ships used New Orleans.** A 1961 history of Argentina's state merchant fleet says New Orleans was, for a time, the only North American port Argentine ships used, because of the German naval blockade. The rule was later lifted; no dates given. (Histarmar, in Spanish; page read)
+- **The run was active in 1944.** The Argentine state ship *Rio Iguazu* left Buenos Aires about 22 August 1944 and reached New Orleans about 22 September. (F. Badrena e Hijo v. The Rio Iguazu, E.D. La. 1960; page read) That is a northbound trip of about a month, after our story.
+- **American ships could still call in spring 1944.** The State Department asked for no more U.S.-controlled ships to load in Argentina only after 1 October 1944. (FRUS 1944, vol. VII, docs. 378 and 380; pages read)
+- **New Orleans had a censor station**, listed among the Office of Censorship's stations. (Encyclopedia.pub; North Carolina Postal Historian no. 155; both seen only as search extracts)
+- **Not found:** any record that Chicago mail for Argentina was sent by way of New Orleans, that these ships carried U.S. mail, or a sailing in April 1944. New York had the prewar mail-contract liners to Buenos Aires. Airmail also existed and would have been the faster choice, so the story needs a reason the letter goes by sea.
+
 ## Who would investigate
 
 - **The 1940 Delimitation Agreement** (revised February 1942) split spy-hunting among the FBI, Army intelligence (MID) and Naval intelligence (ONI). The FBI covered civilians; MID and ONI covered their own services' personnel. (DoD COMINT history; CIA *Studies in Intelligence*; NCISA policy index)
@@ -120,6 +128,12 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - [Old Chicago Main Post Office landmark designation report (City of Chicago)](https://www.chicago.gov/content/dam/city/depts/zlup/Historic_Preservation/Publications/Old_Chicago_Main_Post_Office_Bldg.pdf)
 - [Remaking the Old Chicago Post Office (Bisnow, sponsored by Bear Construction)](https://www.bisnow.com/chicago/news/construction-development/blood-sweat-and-plumbing-remaking-the-old-chicago-post-office-100960)
 - [City Post Office: 1923, page on lookout galleries (Shorpy)](https://www.shorpy.com/node/7971)
+- [Flota Mercante del Estado history, 1941-1961 (Histarmar, in Spanish)](https://www.histarmar.com.ar/archivo/BuquesMercantes/ARMADORES/Armadores-FME-Historia.htm)
+- [F. Badrena e Hijo v. The Rio Iguazu, 182 F. Supp. 885 (vLex)](https://case-law.vlex.com/vid/f-badrena-hijo-inc-890882007)
+- [FRUS 1944, vol. VII, doc. 378](https://history.state.gov/historicaldocuments/frus1944v07/d378)
+- [FRUS 1944, vol. VII, doc. 380](https://history.state.gov/historicaldocuments/frus1944v07/d380)
+- [Postal censorship (Encyclopedia.pub)](https://encyclopedia.pub/entry/37637)
+- [North Carolina Postal Historian no. 155](https://www.ncpostalhistory.com/wp-content/uploads/2022/07/NCPHS_Journal-155-2021-Summer.pdf)
 - [Women postmasters (USPS history)](https://webarchive.library.unt.edu/web/20090508194414/https://www.usps.com/postalhistory/_pdf/PostmastersWomen.pdf)
 - [She delivers (USPS News)](https://news.usps.com/2017/11/14/she-delivers)
 - [Postal Laws & Regulations 1940, sec. 4910 (US Postal Bulletins)](http://www.uspostalbulletins.com/pdf/PLandR_/1940/4910.pdf)

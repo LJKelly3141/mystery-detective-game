@@ -143,9 +143,10 @@ Replaces the rescue at the New Orleans ship as the main line. Earlier passages a
 - In front of others, Greta has to call Tom "Agent Garrity"; a slip to "Thomas" would expose them.
 - Stone, as an inspector on the case, can ask to question Greta in custody. Pruitt keeps people away from her while Tom goes after the letter.
 - Stone could expose Tom by anonymous tip, at the risk of someone asking how he knew.
-- The letter leaves by sea from New Orleans, which keeps Brandt's airplane and the race to the docks.
 
-To check: the wartime penalty for espionage; how mail from Chicago to Buenos Aires traveled in 1944.
+**Also decided 2026-12-23:** the final race ends in New Orleans. The letter leaves from there by sea, and Tom flies down on Brandt's airplane to find it before the ship sails. The route is plausible but not proven (see `resources/history-chicago-1944.md`).
+
+To check: the wartime penalty for espionage.
 
 **Open questions:**
 - To check: 1940s Army induction medical standards for an old lung wound.
