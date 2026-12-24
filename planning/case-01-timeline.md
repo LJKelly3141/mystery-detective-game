@@ -101,6 +101,7 @@ Proposed, not decided: events 1 to 5 can be explored in almost any order; events
 | Final day | At the censor station, the censor recognizes Tom from the portrait and says a postal inspector has already signed for the letter (DECIDED 2026-12-23). | D |
 | Final day | Tom catches Stone at the docks with the letter on him, before he can board (DECIDED 2026-12-23). | D |
 | Final day | SUPERSEDED 2026-12-23 for the main line: Tom reaches Greta and the portfolio before the ship sails. | D |
+| After the arrest | Greta is cleared by Stone's signature in the censors' register, supported by Hedwig Brauer's confession that Greta was a prisoner and the letters were forged (DECIDED 2026-12-23). | D |
 | After | The case is buried in secret files. The record says the Chicago scare was carelessness, not espionage. | D (history as cover-up) |
 | 6 June 1944 | D-Day. | History |
 

@@ -154,6 +154,8 @@ Replaces the rescue at the New Orleans ship as the main line. Earlier passages a
 
 **Also decided 2026-12-23: a half-burned draft tells Tom about the letter.** The forger practiced Greta's handwriting, and one sheet in the farmhouse stove did not burn completely: a chatty note about her new fellow, with part of a Buenos Aires address. To the Bureau it looks like her own letter to her contacts, so it helps Tom and makes her look guiltier. No practice sheets for the forged confession survive, because they would clear her too early. Proposed, not decided: Hedwig Brauer can confirm the letter later, as a second source.
 
+**Also decided 2026-12-23: Stone's signature clears Greta, with Hedwig's confession.** The letter alone would convict her, and Stone could claim he was recovering evidence. But he signed the censors' register for it, told no one, and went to board a ship for South America with it. Greta was framed because hers was the last signature on the record; now his is. Hedwig Brauer's confession covers the rest: Greta was a prisoner and the letters were forged. The register is in plain view at the censor station, so the player can work it out.
+
 To check: the wartime penalty for espionage; what access a postal inspector had to mail held by the censors.
 
 **Open questions:**
