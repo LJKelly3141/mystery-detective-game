@@ -22,7 +22,7 @@ cases/<case-name>/
 
 Set the game up on a computer, at claude.ai or in the desktop app. After that you can play on a phone.
 
-**Set up, once (about ten minutes)**
+**Set up, once**
 
 1. Open Projects and choose **New project**. Give it a name that gives nothing away, such as "The Kruger Business." If there is a **Project coordinator** switch, turn it off.
 2. On the project's page, choose **Set project instructions**, paste this, and save:
