@@ -183,6 +183,8 @@ Replaces the rescue at the New Orleans ship as the main line. Earlier passages a
 
 **Key decisions here:** taking the deal, or rushing at Stone, loses the letter and sends the player back to the checkpoint. Tom wins by thinking, because his lung won't let him win a chase. Nobody dies.
 
+**Afterward (decided 2026-12-23): Tom's secret comes out and is buried with the case.** Stone tells the Bureau about Tom and Greta. But the record has to say the Chicago scare was only carelessness, so the Bureau can't punish Tom without explaining why. He keeps his job and everyone keeps quiet. The lie that protects the invasion protects Tom and Greta too.
+
 (Considered: catching Stone on the missing censor's mark; Brandt's men listening out of sight; a chase.)
 
 ### Choices made on Logan's go-ahead (2026-12-23)
@@ -202,7 +204,7 @@ Logan said to make these and record them. He can overturn any of them. Where one
 - **Hedwig confirms the letter later,** for players who miss the half-burned draft.
 - **The letter is addressed to "cousins"** in Buenos Aires, a mail drop. Greta does write to cousins, which is why it looks natural.
 
-Left for Logan: whether Tom's secret comes out after the docks, the case name, the repo name and the rewrite of the narrative's ending.
+Left for Logan: the case name, the repo name and the rewrite of the narrative's ending.
 
 **Weakest points:**
 - Stone gets the letter because it is Sunday and no one with authority is at the censor station until he is already at the door.

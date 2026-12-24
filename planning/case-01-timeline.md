@@ -126,6 +126,7 @@ The train times are from the 1944 timetable. The station's Sunday hours, the fli
 | Final day | Tom catches Stone at the docks with the letter on him, before he can board (DECIDED 2026-12-23). How: the trap in plain sight, then Stone's bargain, which Tom turns down (DECIDED 2026-12-23; see `case-01.md`, "The docks"). | D |
 | Final day | SUPERSEDED 2026-12-23 for the main line: Tom reaches Greta and the portfolio before the ship sails. | D |
 | After the arrest | Greta is cleared by Stone's signature in the censors' register, supported by Hedwig Brauer's confession that Greta was a prisoner and the letters were forged (DECIDED 2026-12-23). | D |
+| After the arrest | Stone tells the Bureau about Tom and Greta. The Bureau can't punish Tom without explaining a case it has to hide, so his secret is buried with the case and he keeps his job (DECIDED 2026-12-23). | D |
 | After | The case is buried in secret files. The record says the Chicago scare was carelessness, not espionage. | D (history as cover-up) |
 | 6 June 1944 | D-Day. | History |
 
