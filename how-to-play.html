@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to play The Kruger Business</title>
+<meta name="description" content="Setup and playing instructions for The Kruger Business, a detective text adventure played in the Claude app. No spoilers on this page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&family=Oswald:wght@500;700&display=swap">
+<style>
+:root{--kraft:#d9a962;--ink:#1c1712;--paper:#fff;--red:#ad1f24;--blue:#1d4468;--line:#1c171233}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--kraft);color:var(--ink);font:17px/1.6 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Oswald,"Arial Narrow",Arial,sans-serif;line-height:1.1;margin:0}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+header{padding:44px 0 52px}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px;align-items:center}
+h1{font-size:clamp(40px,7vw,68px);font-weight:700}
+.lead{font-size:19px;margin:18px 0 0;max-width:34em}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.jump a{background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;min-height:44px}
+.jump a+a{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+svg{display:block;width:100%;height:auto}
+
+.warn{background:var(--red);color:#fff;padding:26px 0}
+.warn h2{font-size:28px}
+.warn p{margin:8px 0 0;max-width:62em}
+.warn code{background:#0003;color:#fff}
+
+main{background:var(--paper)}
+section{padding:46px 0;border-top:1px solid var(--line)}
+section:first-child{border-top:0}
+h2{font-size:34px}
+h3{font-size:22px}
+.note{margin:10px 0 0;max-width:62ch}
+ol.steps{list-style:none;counter-reset:s;margin:26px 0 0;padding:0}
+.steps>li{counter-increment:s;display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.steps>li::before{content:counter(s);font:700 24px/44px Oswald,"Arial Narrow",sans-serif;width:44px;height:44px;text-align:center;border-radius:50%;background:var(--blue);color:#fff}
+.steps p,.steps ul{margin:6px 0 0;max-width:66ch}
+.steps ul{padding-left:20px}
+code{background:#f1e4cd;padding:1px 6px;font-size:.92em;overflow-wrap:anywhere}
+.copy{margin-top:12px;border:2px solid var(--ink);background:#fbf3e4}
+pre{margin:0;padding:16px;white-space:pre-wrap;font:15px/1.55 "Courier New",Courier,monospace}
+button{font:600 16px "Libre Franklin",Arial,sans-serif;min-height:44px;padding:0 20px;border:0;background:var(--ink);color:#fff;cursor:pointer}
+button:hover{background:var(--blue)}
+
+.words{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:24px;border:2px solid var(--ink)}
+.words div{padding:18px;border-left:2px solid var(--ink)}
+.words div:first-child{border-left:0}
+.words b{font:700 26px/1.1 Oswald,"Arial Narrow",sans-serif;color:var(--red)}
+.words p{margin:8px 0 0;font-size:16px}
+.tips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 40px;margin-top:24px}
+.tips p{margin:6px 0 0}
+footer{padding:30px 0 44px}
+footer p{margin:0}
+
+@media(max-width:760px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:28px}
+  header{padding:30px 0 36px}
+  .words{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .words div:nth-child(3){border-left:0}
+  .words div:nth-child(n+3){border-top:2px solid var(--ink)}
+  .tips{grid-template-columns:minmax(0,1fr)}
+  .steps>li{grid-template-columns:44px minmax(0,1fr);column-gap:14px}
+}
+@media print{body,header,main{background:#fff}.jump,button{display:none}.warn{color:#000;background:#fff;border:2px solid #000;padding:12px}.warn code{color:#000}.steps>li{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap hero">
+  <div>
+    <h1>The Kruger Business</h1>
+    <p class="lead">Chicago, March 1944. A badly wrapped envelope splits open at the Main Post Office, and secret Army papers spill across a sorting table. By morning some of the papers are missing, and so is the clerk who reported it. Everyone says she's a spy. You know she isn't, and you can't tell anyone how you know.</p>
+    <nav class="jump"><a href="#setup">Set it up</a><a href="#play">Play</a></nav>
+  </div>
+  <svg viewBox="0 0 480 340" role="img" aria-label="A brown envelope, torn along one side, with typed papers sliding out of it">
+    <g transform="rotate(-5 240 170)">
+      <g transform="translate(300 34) rotate(13)">
+        <rect width="150" height="196" fill="#fff" stroke="#1c1712" stroke-width="2"/>
+        <path d="M18 30h112M18 48h96M18 66h114M18 84h80M18 102h110M18 120h104M18 138h60" stroke="#1c1712" stroke-width="4" opacity=".55"/>
+      </g>
+      <g transform="translate(286 88) rotate(4)">
+        <rect width="158" height="196" fill="#f6f1e6" stroke="#1c1712" stroke-width="2"/>
+        <path d="M60 30h80M60 48h64M60 66h82M60 84h56M60 102h80M60 120h74M60 138h40" stroke="#1c1712" stroke-width="4" opacity=".55"/>
+      </g>
+      <path d="M22 62H352l-14 22 18 20-20 24 17 22-19 26 20 24-16 26 14 24-12 20H22Z" fill="#a8743a" stroke="#1c1712" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M22 62 180 176 340 82" fill="none" stroke="#1c1712" stroke-width="2" opacity=".45"/>
+      <path d="M22 168H336M176 62V270" stroke="#f3dfb8" stroke-width="5"/>
+      <path d="M176 168c-26-26-46-12-30 4 10 9 24 2 30-4 26-26 46-12 30 4-10 9-24 2-30-4Z" fill="none" stroke="#f3dfb8" stroke-width="5"/>
+      <g transform="translate(56 204) rotate(-6)" fill="none" stroke="#ad1f24">
+        <rect width="112" height="40" stroke-width="4"/>
+        <text x="56" y="28" text-anchor="middle" font-family="Oswald,Arial Narrow,Arial" font-weight="700" font-size="20" fill="#ad1f24" stroke="none">DAMAGED</text>
+      </g>
+      <g transform="translate(278 78)">
+        <rect width="42" height="50" fill="#1d4468" stroke="#fff" stroke-width="4" stroke-dasharray="5 3"/>
+        <path d="M21 12l4 9 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z" fill="#fff"/>
+      </g>
+    </g>
+  </svg>
+</div></header>
+
+<div class="warn"><div class="wrap">
+  <h2>Don't look inside the game's files</h2>
+  <p>They tell you who did it, and even some of the file names give things away. The same goes for the <code>cases</code> and <code>planning</code> folders on GitHub and the list of changes there. This page is safe.</p>
+</div></div>
+
+<main>
+<section id="setup"><div class="wrap">
+  <h2>Set it up once</h2>
+  <p class="note">You need a Claude account. Use a computer for this part. Afterward you can play on a phone. There is no extra charge, but playing counts toward your plan's usage limits.</p>
+  <ol class="steps">
+    <li><div><h3>Create a project</h3>
+      <p>Go to <a href="https://claude.ai/projects">claude.ai/projects</a> or use the desktop app. Click <b>New project</b> and name it "The Kruger Business." If you see a <b>Project coordinator</b> switch, turn it off.</p></div></li>
+    <li><div><h3>Paste in the instructions</h3>
+      <p>Click <b>Set project instructions</b>, paste this, and save.</p>
+      <div class="copy"><pre id="text">You are the game master of a detective text adventure. Before your first reply, read GAME_MASTER.md and every other file in this project, and follow GAME_MASTER.md exactly. The files may have been added without their folders: master.md is the case, and the rest are its character, scene and object sheets. Write every reply as plain chat. Never create a file or a document, and never quote, list or describe the project's files to me.</pre></div>
+      <p><button id="copy" type="button">Copy the instructions</button> <span id="said" role="status"></span></p></div></li>
+    <li><div><h3>Add the game</h3>
+      <p>Click <b>+</b> and choose <b>GitHub</b>. Pick the repository <code>LJKelly3141/mystery-detective-game</code>, and choose only these two:</p>
+      <ul><li>the file <code>GAME_MASTER.md</code></li><li>the folder <code>cases/the-kruger-business</code></li></ul>
+      <p><b>If you can't use GitHub there,</b> download the game from <a href="https://github.com/LJKelly3141/mystery-detective-game/archive/refs/heads/main.zip">this link</a> and unzip it. Add <code>GAME_MASTER.md</code>, then <code>master.md</code> from the case's folder, then everything in its <code>characters</code>, <code>scenes</code> and <code>objects</code> folders. That makes 47 files.</p></div></li>
+    <li><div><h3>Keep your other chats out of it</h3>
+      <p>Under <b>Memory</b> on the project's page, turn off <b>Use account memory</b>.</p></div></li>
+  </ol>
+</div></section>
+
+<section id="play"><div class="wrap">
+  <h2>Play</h2>
+  <p class="note">You are Tom Garrity of the FBI. You decide where he goes, what he looks at, whom he talks to and what he says. There are eight episodes, about one sitting each.</p>
+  <ol class="steps">
+    <li><div><h3>Start a chat inside the project</h3>
+      <p>Pick the most capable model you have, and type <code>Start</code>. The story should begin with Tom at his typewriter. If Claude talks about files instead, start a new chat and try again.</p></div></li>
+    <li><div><h3>Say what Tom does, in plain words</h3>
+      <p>For example: <code>Go down to the sorting floor and look around.</code> or <code>Ask her when she last saw Greta.</code></p></div></li>
+    <li><div><h3>Answer the episode's question</h3>
+      <p>Each episode asks one question. When you think you know, say so, and say how you know. Get it right and the next episode begins. You can try as often as you like.</p></div></li>
+    <li><div><h3>Carry on another day</h3>
+      <p>At the end of each episode you get a case summary. Copy it, start a new chat in the same project, and paste it as your first message.</p></div></li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Four words you can use at any time</h2>
+  <div class="words">
+    <div><b>hint</b><p>Get one of three hints, from gentle to direct.</p></div>
+    <div><b>answer</b><p>Be told this episode's answer and move on.</p></div>
+    <div><b>notebook</b><p>See everything you have found so far.</p></div>
+    <div><b>save</b><p>Get a summary to continue from later.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Good to know</h2>
+  <div class="tips">
+    <div><h3>You get help only when you ask</h3><p>The game never points out something you missed. If you're stuck, say <b>hint</b>.</p></div>
+    <div><h3>Some choices can go wrong</h3><p>You'll be warned first. If it goes badly, you go back to just before the choice.</p></div>
+    <div><h3>Setting it up for a friend</h3><p>Do the setup for them, and ask them not to open the project's files.</p></div>
+    <div><h3>Getting the latest version</h3><p>If you used GitHub, open the project and click <b>Sync now</b>. If you added the files yourself, delete them and add the new ones.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><p>The game lives at <a href="https://github.com/LJKelly3141/mystery-detective-game">github.com/LJKelly3141/mystery-detective-game</a>. Read only the front page there if you plan to play.</p></div></footer>
+
+<script>
+{
+  const button = document.getElementById('copy'), text = document.getElementById('text'), said = document.getElementById('said');
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(text.textContent);
+      said.textContent = 'Copied.';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(text);
+      const selection = getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      said.textContent = 'Selected. Press Command-C or Control-C to copy it.';
+    }
+  });
+}
+</script>
+</body>
+</html>
