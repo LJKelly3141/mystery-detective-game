@@ -27,7 +27,8 @@ Ideas to develop (not decided):
 In Case 01:
 - **Reaching the farmhouse too late:** Tom fails to save Greta. Back to a checkpoint.
 - **Stone getting away with the letter:** back to a checkpoint.
-- Other points of failure are still to be listed.
+- **Running out of time depends on key decisions, not a story clock (decided 2026-12-23).** They count only from event 6 onward, when Stone recognizes the portrait. Before that, the player explores without being rushed. Example: Tom has the coupon trail but stops to argue the confession with his superiors, and reaches the farmhouse too late.
+- The list of key decisions, and any other points of failure, is still to be written.
 
 This replaces the idea of lesser endings, and it means D-Day succeeds in every finished story.
 

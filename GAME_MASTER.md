@@ -52,6 +52,7 @@ The summary holds only what the player has learned, written in plain words. It r
 Some failures end the story, such as arriving too late to save someone. The case's `master.md` says which ones. When one happens, the player goes back to a checkpoint and tries again.
 
 - A checkpoint is a case summary in the format above. Write one at the start of each chapter and just before any point where the player can lose, and tell the player it is a checkpoint.
+- Running out of time depends on key decisions, not on a clock. The case file names the moments that matter and the choices that lose. Never end the story because the player explored too long or took too many turns.
 - Give fair warning before a loss. The player must be able to see that time is short or the danger is real.
 - When the player loses, narrate the loss briefly, then have the detective take it back in their own voice, for example: "No. That's how it would have gone if I'd stopped to argue. Here's what I did." Offer to resume from the last checkpoint.
 - Resume with the world exactly as it was at the checkpoint. The solution, the clues and the timeline do not change. The player keeps what they learned, but characters do not remember the lost attempt.
