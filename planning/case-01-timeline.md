@@ -44,7 +44,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | Day 0 | The postal inspector responds first and takes her report. He sees what the papers are and removes some pages before anyone else has counted them. How (DECIDED 2026-12-23): he slips them out as he gathers the papers at the table. | D |
 | Day 0 | Stone has the envelope rewrapped and sealed in front of the witnesses (DECIDED 2026-12-23). It is already short, but nobody has counted, so he appears to be in the clear. | D |
 | Night of Day 0 | The sealed envelope is locked in the registry vault overnight, so the theft later seems to have happened there (DECIDED 2026-12-23). Greta works the registry cage until her shift ends, so she could have reached it. | D |
-| Day 1 | A senior inspector signs the envelope out of the vault and hands it to the Army. | P |
+| Day 1 | The senior inspector signs the envelope out of the vault and hands it to the Army. He or she and the registry supervisor, who has the vault key, are the two false suspects (DECIDED 2026-12-23). | D |
 | Day 0 | Washington and London are alerted; the FBI and Army intelligence are brought in. | D (history) |
 | Day 0 or 1 | The spy takes Greta's portfolio from her desk. One page comes loose in the inspectors' lookout gallery, where clerks are not allowed (place DECIDED 2026-12-23). | D |
 | Night of Day 0 | The ring abducts Greta, after her shift, before the FBI can question her (timing DECIDED 2026-12-13), and takes her to the farmhouse. | D / P (timing) |

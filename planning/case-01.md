@@ -151,8 +151,9 @@ Replaces the rescue at the New Orleans ship as the main line. Earlier passages a
 - **Her second clue:** the ring called her "the bad order piece," the post office's term for damaged mail. The boss works in the mail.
 - **How Stone hides the theft:** he slips pages out as he gathers the papers, then has the envelope sealed in front of the witnesses. It is locked in the registry vault overnight, so the theft seems to have happened there. The fair clue: nobody counted the pages before the sealing.
 
+- **Two false suspects who could have reached the envelope:** the **registry supervisor**, who has the vault key but can't enter the lookout gallery, so the player can rule them out early; and the **senior inspector**, who signs the envelope out on Day 1 and can enter the gallery, so they are the strongest wrong answer until Greta's clue and Dot's answer point to Stone. Names, and the innocent secret that makes each act guilty, are for Step 2.
+
 **Proposed, not decided:**
-- Two more suspects who could have reached the envelope: the registry supervisor, who has the vault key, and the senior inspector who signs it out and can also enter the lookout gallery.
 - In front of others, Greta has to call Tom "Agent Garrity"; a slip to "Thomas" would expose them.
 - Stone, as an inspector on the case, can ask to question Greta in custody. Pruitt keeps people away from her while Tom goes after the letter.
 - Stone could expose Tom by anonymous tip, at the risk of someone asking how he knew.
