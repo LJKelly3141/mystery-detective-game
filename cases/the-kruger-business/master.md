@@ -29,7 +29,7 @@ Sample:
 
 > It was the last week of March, 1944, and Chicago was still cold. The radiator beside my desk knocked all day and never got warm. I had my coat on, and I was typing a letter asking the FBI to give my case to somebody else.
 >
-> Everybody else in the office wanted it. The day before, an envelope from London had split open at the main post office, and secret Army papers slid out across a sorting table in front of a dozen clerks. The envelope was sealed up again and locked away for the night. By morning some of the papers were gone, and so was the girl who had been working that table. Her name was Greta Kruger. In 1944, with a name like that, most people didn't need to hear any more.
+> Everybody else in the office wanted it. The day before, an envelope from London had split open at the main post office, and secret Army papers slid out across a sorting table in front of a dozen clerks. The envelope was sealed up again and locked away for the night. By morning some of the papers were gone, and so was the girl who had been working that table. Her name was Greta Kruger. With a name like that, in 1944, it took people about five minutes to decide she had stolen them for the Germans.
 >
 > I had asked her to marry me in February. She said yes, and then she made me promise not to tell anyone, because a German wife could finish a man at the Bureau. So nobody there knew. Dot Kowalczyk knew, because she was Greta's best friend and you couldn't keep anything from her. She came through my door without knocking, still in her post office apron, and read the letter over my shoulder.
 >
