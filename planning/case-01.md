@@ -155,7 +155,6 @@ Replaces the rescue at the New Orleans ship as the main line. Earlier passages a
 
 **Proposed, not decided:**
 - In front of others, Greta has to call Tom "Agent Garrity"; a slip to "Thomas" would expose them.
-- Stone, as an inspector on the case, can ask to question Greta in custody. Pruitt keeps people away from her while Tom goes after the letter.
 - Stone could expose Tom by anonymous tip, at the risk of someone asking how he knew.
 
 **Also decided 2026-12-23:** the final race ends in New Orleans. The letter leaves from there by sea, and Tom flies down on Brandt's airplane to find it before the ship sails. The route is plausible but not proven (see `resources/history-chicago-1944.md`).
@@ -169,6 +168,8 @@ Replaces the rescue at the New Orleans ship as the main line. Earlier passages a
 **Also decided 2026-12-23: a half-burned draft tells Tom about the letter.** The forger practiced Greta's handwriting, and one sheet in the farmhouse stove did not burn completely: a chatty note about her new fellow, with part of a Buenos Aires address. To the Bureau it looks like her own letter to her contacts, so it helps Tom and makes her look guiltier. No practice sheets for the forged confession survive, because they would clear her too early. Proposed, not decided: Hedwig Brauer can confirm the letter later, as a second source.
 
 **Also decided 2026-12-23: Stone's signature clears Greta, with Hedwig's confession.** The letter alone would convict her, and Stone could claim he was recovering evidence. But he signed the censors' register for it, told no one, and went to board a ship for South America with it. Greta was framed because hers was the last signature on the record; now his is. Hedwig Brauer's confession covers the rest: Greta was a prisoner and the letters were forged. The register is in plain view at the censor station, so the player can work it out.
+
+**Also decided 2026-12-23: Pruitt stays in Chicago, guards Greta and gets Hedwig's confession.** Stone, as an inspector on the case, can ask to question Greta in custody; Pruitt keeps him away with paperwork and procedure. When Tom flies south, Pruitt stays behind and gets the confession, so the two halves of the proof arrive together: Stone's signature from New Orleans and Hedwig's confession from Chicago. Possible scene: before Dot wakes, Stone asks politely to see the prisoner, and Pruitt turns him down on a technicality without knowing who he's talking to.
 
 To check: the wartime penalty for espionage; what access a postal inspector had to mail held by the censors.
 
