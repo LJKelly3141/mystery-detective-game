@@ -45,9 +45,9 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | Day 0 | The postal inspector responds first and takes her report. He sees what the papers are and removes some pages before anyone else has counted them. How (DECIDED 2026-12-23): he slips them out as he gathers the papers at the table. | D |
 | Day 0 | Stone has the envelope rewrapped and sealed in front of the witnesses (DECIDED 2026-12-23). It is already short, but nobody has counted, so he appears to be in the clear. | D |
 | Night of Day 0 | The sealed envelope is locked in the registry vault overnight, so the theft later seems to have happened there (DECIDED 2026-12-23). Greta works the registry cage until her shift ends, so she could have reached it. | D |
-| Day 1 | The senior inspector signs the envelope out of the vault and hands it to the Army. He or she and the registry supervisor, who has the vault key, are the two false suspects (DECIDED 2026-12-23). | D |
+| Day 1 | The senior inspector signs the envelope out of the vault and hands it to the Army. He and the registry supervisor, who has the vault key, are the two false suspects (DECIDED 2026-12-23). | D |
 | Day 0 | Washington and London are alerted; the FBI and Army intelligence are brought in. | D (history) |
-| Day 0 or 1 | The spy takes Greta's portfolio from her desk. One page comes loose in the inspectors' lookout gallery, where clerks are not allowed (place DECIDED 2026-12-23). | D |
+| Night of Day 1 | After Dot tells him about the drawings, the spy takes Greta's portfolio from her desk (day chosen 2026-12-23 [C]). One page comes loose in the inspectors' lookout gallery, where clerks are not allowed (place DECIDED 2026-12-23). | D |
 | Night of Day 0 | The ring abducts Greta, after her shift, before the FBI can question her (timing DECIDED 2026-12-13), and takes her to the farmhouse. | D / P (timing) |
 | Day 1 | The ring plants evidence in her room to make it look as if she fled with the pages (DECIDED 2026-12-13). Each planted item is a little too neat, so a sharp detective can tell it was staged. | D |
 | Day 1 | Greta is missing; pages are missing; her signature is the last on record. She becomes the prime suspect. | D |
@@ -97,7 +97,7 @@ The train times are from the 1944 timetable. The station's Sunday hours, the fli
 | Days 2 to ? | At the farmhouse darkroom the ring shrinks the stolen pages to microdots. Most go on Greta's drawing of Tom; a few go on the portfolio. They forge a chatty letter home in Greta's voice about her new boyfriend, enclosing the portrait. | D |
 | Day ? | Tom notices the portfolio is missing and starts searching for it. He finds the loose page in the inspectors' lookout gallery (place DECIDED 2026-12-23). | D |
 | Day ? | Kranz's black-market gasoline coupons, bought to cover the farmhouse trips, leave a trail that leads Tom to the farmhouse (DECIDED 2026-12-23). | D |
-| Day ? | The best friend begins to realize she was used. The ring stages an accident; she survives, badly hurt, and cannot talk for a while. | D |
+| Day 5 | The best friend begins to realize she was used. The ring stages an accident (Kranz pushes her down the stairs of an elevated station [C]); she survives, badly hurt, and cannot talk for a while. | D |
 | Day ? | Tom's partner works out that Tom and Greta were involved. They have it out; the partner covers for him. | D |
 | Day ? | The telegram: Ernest is dead. | D |
 | Day ? | The letter with Tom's portrait is mailed toward Buenos Aires, addressed to a mail drop posing as Greta's cousins. | D / C (cousins) |

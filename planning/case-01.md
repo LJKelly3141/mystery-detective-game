@@ -236,3 +236,21 @@ Checked 2026-12-23: the wartime penalty for espionage (death, or up to 30 years)
 **Considered and set aside:** postwar (1946 to 1949) atomic secrets. Murkier, but a modern player already knows how that story ended.
 
 **Parked for a later case:** a 1940s setting with technology slipped in through time travel. Too ambitious for a first case.
+
+## Step 2: The cast
+
+Sheets are in `cases/the-kruger-business/characters/`. Written 2026-12-23 on Logan's instruction to make every decision that doesn't need him. He can overturn any of these.
+
+**Main choices:**
+- **Clara Lindquist's secret:** the vault log is false. She left at seven to sit with her sick husband and gave Greta the key. Cleared by the hospital visitors' book.
+- **Frank Whitcomb's secret:** he is losing his sight and hiding it until his pension. He signed for an envelope he couldn't read. On the night of Day 1 a man with a polite voice passed him in the gallery with something flat under his arm. Cleared because he couldn't have picked out the right pages.
+- **The five suspects for the player:** Stone, Whitcomb, Lindquist, Dot and Brandt.
+- **The portfolio** is taken on the night of Day 1, because Stone learns of it from Dot that day.
+- **How Greta was taken:** Kranz told her that her father had been taken ill.
+- **Dot's accident:** Kranz pushes her down the stairs of an elevated station. She never told Stone that "Tom" is an FBI agent.
+- **Brandt's son** is a private training in England, which is why he understands what the papers are for.
+- **A new clue that the letter is forged:** Greta's real cousins live in Milwaukee, and the family has no one in Argentina.
+- **Kranz's draft record** lists him as a farm hand for August Brauer, a second way to Johnsburg.
+- **Minor characters added:** Greta's parents, her landlady, the dock guard, the pump owner, Tom's superior, the New Orleans censor, and the officials at the gangway.
+
+To check: farm deferments in the 1944 draft; whether any minor character's name matches a real person in that job.

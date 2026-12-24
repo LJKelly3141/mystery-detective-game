@@ -17,7 +17,7 @@ We are planning the story, not writing it. The story itself is told in play. Eac
 ## Status
 
 - [x] 1. The crime (finished 2026-12-23)
-- [ ] 2. The cast (in progress)
+- [x] 2. The cast (sheets written 2026-12-23; their "By chapter" parts use event numbers until Step 5)
 - [ ] 3. The proof chain and clues
 - [ ] 4. The world
 - [ ] 5. Chapters
