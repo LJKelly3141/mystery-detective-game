@@ -29,7 +29,8 @@ Set the game up on a computer, at claude.ai or in the desktop app. After that yo
 **Set up, once**
 
 1. Open Projects and choose **New project**. Give it a name that gives nothing away, such as "The Kruger Business." If there is a **Project coordinator** switch, turn it off.
-2. On the project's page, choose **Set project instructions**, paste this, and save:
+2. Add the files with the **+** button. Add `GAME_MASTER.md`, then the case's `master.md`, and then everything in its `characters`, `scenes` and `objects` folders. For The Kruger Business that is 47 files. Leave out everything else in this repository, above all `planning/`.
+3. On the project's page, choose **Set project instructions**, paste this, and save:
 
    ```
    You are the game master of a detective text adventure. Before your first
@@ -40,7 +41,6 @@ Set the game up on a computer, at claude.ai or in the desktop app. After that yo
    and never quote, list or describe the project's files to me.
    ```
 
-3. Add the files with the **+** button. Add `GAME_MASTER.md`, then the case's `master.md`, and then everything in its `characters`, `scenes` and `objects` folders. For The Kruger Business that is 47 files. Leave out everything else in this repository, above all `planning/`.
 4. Under **Memory** on the project's page, turn off **Use account memory**, so that nothing from your other chats gets into the game.
 
 **Play**
