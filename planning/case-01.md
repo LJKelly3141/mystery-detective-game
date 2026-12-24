@@ -369,6 +369,6 @@ Decided by Logan 2026-12-23, replacing the six chapters.
 
 Details chosen for him, and overturnable: the eight questions, what evidence each one needs, three hints apiece, unlimited tries, a tally of hints and wrong answers, a note in Dot's pocketbook that makes Episode 4 solvable, and Clara's remark that leads to Whitcomb.
 
-A fast mode was also discussed: the player would choose it at the start of an episode, and cut scenes would hand over the routine clues. Not built.
+A fast mode was also discussed. Logan decided on 2026-12-23 that it is not needed now.
 
 An independent read checked that every episode can be solved (2026-12-23). It found no missing evidence, but three answers asked for facts the player couldn't know and several lines could give Stone away early. Those were fixed, and the fixes have not been reread or played.
