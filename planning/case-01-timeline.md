@@ -86,6 +86,7 @@ Proposed, not decided: events 1 to 5 can be explored in almost any order; events
 | Day ? | Tom finds Greta at the farmhouse (DECIDED 2026-12-23). She never saw Stone there and does not know he is in the ring. | D |
 | Day ? | The Bureau still believes she is guilty. Tom is forced to arrest her, both to stay on the case and to keep her safe (DECIDED 2026-12-23). | D |
 | Day ? | Greta gives Tom two clues (DECIDED 2026-12-23): the ring knew things about her that she had told only Dot, and they called her "the bad order piece," the post office's term for damaged mail. | D |
+| Day ? | In the farmhouse stove Tom finds a half-burned practice draft of the forged letter: a chatty note about her new fellow, with part of a Buenos Aires address. It tells him the portrait was mailed. To the Bureau it looks like Greta's own letter to her contacts (DECIDED 2026-12-23). | D |
 | Day ? | The race is on to find the microdots (DECIDED 2026-12-23). | D |
 
 ## The ending (best outcome)
@@ -113,7 +114,7 @@ Proposed, not decided: events 1 to 5 can be explored in almost any order; events
 6. **Ernest's service and death:** branch, theater and date.
 7. **The father:** when and how he died.
 8. **The ring's members** and their mistakes; **the Army officer**, **the partner** and **the best friend** need names.
-9. **Where the letter is intercepted** in the best ending, and how 1940s communications reach it in time. DECIDED 2026-12-23: on Stone, at the New Orleans docks, after the scene at the censor station. Why a phone call does not stop him first (DECIDED 2026-12-23): Pruitt's call about the letter is what puts it in Stone's hands. Still open: how Tom learns the portrait was mailed, and where to.
+9. **Where the letter is intercepted** in the best ending, and how 1940s communications reach it in time. DECIDED 2026-12-23: on Stone, at the New Orleans docks, after the scene at the censor station. Why a phone call does not stop him first (DECIDED 2026-12-23): Pruitt's call about the letter is what puts it in Stone's hands. How Tom learns of the letter (DECIDED 2026-12-23): a half-burned draft at the farmhouse.
 10. **Lesser endings**, when the player catches only the letter or only Greta. Proposed 2026-12-23, not decided: if Tom reaches the farmhouse too late, Greta is already on her way to New Orleans.
 11. **The endgame after the farmhouse** (opened 2026-12-23): New Orleans is DECIDED, with the letter leaving from there by sea (route plausible, not proven; see `resources/history-chicago-1944.md`). Stone running there and facing Tom is DECIDED. Still open: how the confrontation plays out, what Pruitt does (proposed: he keeps Greta safe in custody, including from Stone), what happens to the portfolio, and how Brandt helps.
 12. **The order of the Day ? rows.** DECIDED 2026-12-23: see the numbered list at the top of "The investigation." Exact days are still open.

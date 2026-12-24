@@ -150,7 +150,9 @@ Replaces the rescue at the New Orleans ship as the main line. Earlier passages a
 
 **Also decided 2026-12-23: Tom catches the letter on Stone at the docks.** Just before, at the censor station, the censor recognizes Tom from the portrait ("It's you") and tells him a postal inspector signed for the letter an hour ago. The portrait that let Stone recognize Tom now tells Tom that Stone has the letter. If the rules barred an inspector from taking it, Stone gets it by trickery.
 
-**Also decided 2026-12-23: Pruitt's call puts the letter in Stone's hands.** As soon as Greta says the portrait is missing, and before Dot wakes and names Stone, Pruitt phones the New Orleans censors and asks them to pull the letter and hold it for the investigators. Stone, an inspector on the case with a genuine badge, asks for it and gets it. By the time Pruitt calls back, Stone has signed for it. This replaces the earlier ending in which Pruitt's call catches the letter. Still open: how Tom learns the portrait was mailed, and where to.
+**Also decided 2026-12-23: Pruitt's call puts the letter in Stone's hands.** As soon as Greta says the portrait is missing, and before Dot wakes and names Stone, Pruitt phones the New Orleans censors and asks them to pull the letter and hold it for the investigators. Stone, an inspector on the case with a genuine badge, asks for it and gets it. By the time Pruitt calls back, Stone has signed for it. This replaces the earlier ending in which Pruitt's call catches the letter. 
+
+**Also decided 2026-12-23: a half-burned draft tells Tom about the letter.** The forger practiced Greta's handwriting, and one sheet in the farmhouse stove did not burn completely: a chatty note about her new fellow, with part of a Buenos Aires address. To the Bureau it looks like her own letter to her contacts, so it helps Tom and makes her look guiltier. No practice sheets for the forged confession survive, because they would clear her too early. Proposed, not decided: Hedwig Brauer can confirm the letter later, as a second source.
 
 To check: the wartime penalty for espionage; what access a postal inspector had to mail held by the censors.
 
