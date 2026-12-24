@@ -187,6 +187,14 @@ Replaces the rescue at the New Orleans ship as the main line. Earlier passages a
 
 (Considered: catching Stone on the missing censor's mark; Brandt's men listening out of sight; a chase.)
 
+### Details approved with the new narrative ending (decided 2026-12-23)
+
+- **How Tom gets onto Kranz:** on the night Greta vanished, a guard on the post office loading dock wrote down a license number because the car sat idling for twenty minutes, wasting gasoline. Pruitt matches it to the stolen coupons bought at the Johnsburg pump. A clue the player has to find.
+- **At the farmhouse:** Kranz, Hartwig and the Brauers are all caught, and none of them will talk. August Brauer claims Greta came there of her own accord.
+- **Greta drew on the backs of feed bills** while she was held.
+- **Why Hedwig confesses:** Pruitt shows her Greta's drawing of her hands.
+- **At the docks:** Stone gives up the letter when the customs man asks to see what he is carrying.
+
 ### Choices made on Logan's go-ahead (2026-12-23)
 
 Logan said to make these and record them. He can overturn any of them. Where one settles a "Proposed" or "Still open" note elsewhere in this file, this list governs.
@@ -204,7 +212,7 @@ Logan said to make these and record them. He can overturn any of them. Where one
 - **Hedwig confirms the letter later,** for players who miss the half-burned draft.
 - **The letter is addressed to "cousins"** in Buenos Aires, a mail drop. Greta does write to cousins, which is why it looks natural.
 
-Left for Logan: the case name, the repo name and the rewrite of the narrative's ending.
+Left for Logan: the case name and the repo name.
 
 **Weakest points:**
 - Stone gets the letter because it is Sunday and no one with authority is at the censor station until he is already at the door.

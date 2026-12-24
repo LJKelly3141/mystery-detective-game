@@ -80,7 +80,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | 5 | Sat 1 Apr | Event 2: Dot's accident. |
 | 9 | Wed 5 Apr | Event 3: Pruitt confronts Tom. |
 | 12 | Sat 8 Apr | Event 4: the telegram, the day before Easter. Ernest was killed on 25 March. |
-| 14 | Mon 10 Apr | Event 5: Tom starts on the coupons. |
+| 14 | Mon 10 Apr | Event 5: Tom starts on the coupons, from the license number a loading dock guard wrote down on Day 0. |
 | 16 | Wed 12 Apr | Event 6: Stone recognizes the portrait and mails the letter. |
 | 17 | Thu 13 Apr | Event 7: the confession. |
 | 18 | Fri 14 Apr | Event 8: the farmhouse and the arrest. The lab finds the microdots on the portfolio. Pruitt phones New Orleans about the letter. |
