@@ -171,6 +171,20 @@ Replaces the rescue at the New Orleans ship as the main line. Earlier passages a
 
 **Also decided 2026-12-23: Pruitt stays in Chicago, guards Greta and gets Hedwig's confession.** Stone, as an inspector on the case, can ask to question Greta in custody; Pruitt keeps him away with paperwork and procedure. When Tom flies south, Pruitt stays behind and gets the confession, so the two halves of the proof arrive together: Stone's signature from New Orleans and Hedwig's confession from Chicago. Possible scene: before Dot wakes, Stone asks politely to see the prisoner, and Pruitt turns him down on a technicality without knowing who he's talking to.
 
+### The docks (decided 2026-12-23)
+
+**The trap in plain sight, with Stone's bargain.**
+
+1. Tom reaches the gangway first and waits.
+2. In front of the ship's officer and a customs man, he greets Stone as a colleague: "Good work, Inspector. You recovered the letter. Sign it over to me and we'll take it home."
+3. If Stone hands it over, Tom has the microdots. If he refuses, he has to explain why he is boarding a ship for South America with evidence in his pocket.
+4. Cornered, Stone leans in and quietly offers a deal: let him sail, and he'll say nothing about Tom and Greta.
+5. Tom has been lying to protect that secret since the opening scene. He risks it to save Greta, and turns Stone down.
+
+**Key decisions here:** taking the deal, or rushing at Stone, loses the letter and sends the player back to the checkpoint. Tom wins by thinking, because his lung won't let him win a chase. Nobody dies.
+
+(Considered: catching Stone on the missing censor's mark; Brandt's men listening out of sight; a chase.)
+
 ### Choices made on Logan's go-ahead (2026-12-23)
 
 Logan said to make these and record them. He can overturn any of them. Where one settles a "Proposed" or "Still open" note elsewhere in this file, this list governs.
@@ -188,7 +202,7 @@ Logan said to make these and record them. He can overturn any of them. Where one
 - **Hedwig confirms the letter later,** for players who miss the half-burned draft.
 - **The letter is addressed to "cousins"** in Buenos Aires, a mail drop. Greta does write to cousins, which is why it looks natural.
 
-Left for Logan: the confrontation at the docks, the case name, the repo name and the rewrite of the narrative's ending.
+Left for Logan: whether Tom's secret comes out after the docks, the case name, the repo name and the rewrite of the narrative's ending.
 
 **Weakest points:**
 - Stone gets the letter because it is Sunday and no one with authority is at the censor station until he is already at the door.
