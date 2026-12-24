@@ -64,6 +64,12 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - Staff numbers in sources conflict (4,000 to 28,000) and none is clearly for 1944.
 - Women in the wartime Post Office: women held more than 17,500 of 42,680 postmaster jobs by 1943; women returned to city letter carrying during the war, and a Chicago woman collecting mail in December 1944 was described as the first woman carrier there since World War I. (USPS history) Not yet found: figures for women clerks in Chicago in 1944.
 
+### Lookout galleries
+
+- **Chicago had them.** The building's restoration contractor describes about 9 miles of "spy tunnels": cramped, enclosed walkways hung from the ceiling around the former work floors, where "shift bosses could peek down on their employees." (Bisnow, sponsored content from Bear Construction; read 2026-12-23)
+- **Who used them:** the Chicago source says shift bosses. A general account of post office lookout galleries says only postal inspectors could enter, with special keys, apart from monitored maintenance access. (Shorpy, informal source; seen only as a search extract)
+- Not verified: that access in Chicago was limited to inspectors, the layout, and that the walkways were in place by 1944. In our story, access is limited to inspectors.
+
 ## Damaged and registered mail rules (Postal Laws and Regulations, 1940 edition)
 
 - A postal employee who receives a registered item in bad condition must examine it and **note the facts on the envelope or wrapper and in the records, over his signature**. (PL&R 1940)
@@ -112,6 +118,8 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - [Old Chicago Main Post Office (Chicago Architecture Center)](https://www.architecture.org/online-resources/buildings/old-chicago-main-post-office)
 - [Old Chicago Main Post Office (Wikipedia)](https://en.wikipedia.org/wiki/Old_Chicago_Main_Post_Office)
 - [Old Chicago Main Post Office landmark designation report (City of Chicago)](https://www.chicago.gov/content/dam/city/depts/zlup/Historic_Preservation/Publications/Old_Chicago_Main_Post_Office_Bldg.pdf)
+- [Remaking the Old Chicago Post Office (Bisnow, sponsored by Bear Construction)](https://www.bisnow.com/chicago/news/construction-development/blood-sweat-and-plumbing-remaking-the-old-chicago-post-office-100960)
+- [City Post Office: 1923, page on lookout galleries (Shorpy)](https://www.shorpy.com/node/7971)
 - [Women postmasters (USPS history)](https://webarchive.library.unt.edu/web/20090508194414/https://www.usps.com/postalhistory/_pdf/PostmastersWomen.pdf)
 - [She delivers (USPS News)](https://news.usps.com/2017/11/14/she-delivers)
 - [Postal Laws & Regulations 1940, sec. 4910 (US Postal Bulletins)](http://www.uspostalbulletins.com/pdf/PLandR_/1940/4910.pdf)

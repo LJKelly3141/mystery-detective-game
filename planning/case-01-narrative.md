@@ -21,7 +21,7 @@ Contains Claude's PROPOSED fill-ins, not yet approved by Logan:
   - [DECIDED 2026-12-15] Tom and his partner have known each other ten years
 Left deliberately vague because still open: names of the partner, the friend, the Army
 officer, the spy and the ring; Ernest's branch and theater; the father's death; where the
-loose page turns up; where the letter is intercepted.
+letter is intercepted. (Loose page DECIDED 2026-12-23: the inspectors' lookout gallery.)
 -->
 
 # The Kruger Business

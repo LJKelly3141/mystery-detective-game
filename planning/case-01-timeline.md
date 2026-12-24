@@ -42,7 +42,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | Day 0 | Following the rules for damaged registered mail, Greta writes up its condition on the wrapper and in the records, over her signature. | D |
 | Day 0 | The postal inspector responds first and takes her report. He sees what the papers are and removes some pages before anyone else has counted them. | D / P (how) |
 | Day 0 | Washington and London are alerted; the FBI and Army intelligence are brought in. | D (history) |
-| Day 0 or 1 | The spy takes Greta's portfolio from her desk. One page comes loose and ends up somewhere telling (place open). | D / ? |
+| Day 0 or 1 | The spy takes Greta's portfolio from her desk. One page comes loose in the inspectors' lookout gallery, where clerks are not allowed (place DECIDED 2026-12-23). | D |
 | Night of Day 0 | The ring abducts Greta, after her shift, before the FBI can question her (timing DECIDED 2026-12-13), and takes her to the farmhouse. | D / P (timing) |
 | Day 1 | The ring plants evidence in her room to make it look as if she fled with the pages (DECIDED 2026-12-13). Each planted item is a little too neat, so a sharp detective can tell it was staged. | D |
 | Day 1 | Greta is missing; pages are missing; her signature is the last on record. She becomes the prime suspect. | D |
@@ -55,7 +55,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | Day 1 onward | The Army intelligence officer arrives and guards the Army's secret, clashing with Tom. | D |
 | Days 1 to 3 | (DECIDED 2026-12-13) The spy, as the investigating inspector, interviews Greta's coworkers and draws out her best friend, who innocently tells him about Greta's life, her drawing and her "Tom." | D |
 | Days 2 to ? | At the farmhouse darkroom the ring shrinks the stolen pages to microdots. Most go on Greta's drawing of Tom; a few go on the portfolio. They forge a chatty letter home in Greta's voice about her new boyfriend, enclosing the portrait. | D |
-| Day ? | Tom notices the portfolio is missing and starts searching for it. He finds the loose page. | D |
+| Day ? | Tom notices the portfolio is missing and starts searching for it. He finds the loose page in the inspectors' lookout gallery (place DECIDED 2026-12-23). | D |
 | Day ? | The best friend begins to realize she was used. The ring stages an accident; she survives, badly hurt, and cannot talk for a while. | D |
 | Day ? | Tom's partner works out that Tom and Greta were involved. They have it out; the partner covers for him. | D |
 | Day ? | The telegram: Ernest is dead. | D |
