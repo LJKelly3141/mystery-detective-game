@@ -115,8 +115,21 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 - 4-F men faced real social stigma, studied in a 2013 thesis covering public, business and political responses and effects on dating and family life. (Smith, Texas Woman's University) Many tried to get reclassified. (NPS)
 - A man without a visible handicap was often assumed to be a coward. (RPGnet wiki; anecdotal) A cane makes the cause visible, but does not remove the guilt.
 
+## Anzio and death notices (checked 2026-12-23)
+
+All of this was seen only as search extracts, not on the pages themselves.
+
+- **Anzio:** the Allies landed on 22 January 1944 and were held on the beachhead until the breakout of 23 to 25 May. The U.S. 3rd Infantry Division fought there. After the German attack of 28 February to 3 March, the front was static until May. (U.S. Army, *Anzio Beachhead*, on HyperWar; Wikipedia)
+- **Death notices:** the War Department informed families by telegram and followed with a letter. Some families were first told "missing" and learned of the death weeks or months later. (Bataan Project soldier biographies)
+- **How long it took:** a British answer in Parliament in July 1944 gave about 14 days for casualties in Italy. No American figure found.
+- **For the story:** a death in mid to late March would fit a telegram in early to mid April. That is an inference from the British figure.
+
 ## Sources
 
+- [Anzio Beachhead, American Forces in Action (HyperWar)](https://www.ibiblio.org/hyperwar/USA/USA-A-Anzio)
+- [Anzio landing (Wikipedia)](https://en.wikipedia.com/wiki/Anzio_landing)
+- [Casualties, next of kin (Hansard, 25 July 1944)](https://api.parliament.uk/historic-hansard/written-answers/1944/jul/25/casualties-information-next-of-kin)
+- [Schmidt, Sgt. Frederick (Bataan Project)](https://bataanproject.com/schmidt-sgt-frederick/)
 - [J. Edgar Hoover (FBI history)](https://www.fbi.gov/history/directors/j-edgar-hoover)
 - [World War, Cold War, 1939-1953 (FBI history)](https://www.fbi.gov/history/brief-history/world-war-cold-war)
 - [Walter Walsh (Wikipedia)](https://en.wikipedia.org/wiki/Walter_Walsh)

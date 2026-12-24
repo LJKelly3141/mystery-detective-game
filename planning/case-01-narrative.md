@@ -22,6 +22,7 @@ Contains Claude's PROPOSED fill-ins, not yet approved by Logan:
 Left deliberately vague because still open: names of the partner, the friend, the Army
 officer, the spy and the ring; Ernest's branch and theater; the father's death; where the
 letter is intercepted (DECIDED 2026-12-23: on Stone, at the New Orleans docks). (Loose page DECIDED 2026-12-23: the inspectors' lookout gallery.)
+(Ernest DECIDED 2026-12-23: infantry, killed at Anzio.)
 OUT OF DATE since 2026-12-23: the ending below still has Greta rescued at the New Orleans ship.
 Tom now finds her at the farmhouse and has to arrest her. See planning/case-01.md. The text
 has not been revised.

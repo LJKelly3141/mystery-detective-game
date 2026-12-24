@@ -21,7 +21,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | 1930s | The future spy, who had lived in America for years, returns to Germany, is trained by German military intelligence in Hamburg, and is sent back before the war with an American accent, good papers and orders to get a government job and wait. Back in the U.S. by 1939 (DECIDED 2026-12-15). | D |
 | c. 1940 to 1943 | The spy joins the Post Office, first as a clerk (DECIDED 2026-12-15), and is appointed a postal inspector in 1943 amid the wartime turnover. The ring (four to six) gathers around a farmhouse north of Chicago. DECIDED 2026-12-15: a capable, well-trained sleeper cell, kept quiet and waiting; this is the biggest thing they have ever had. Their mistakes come from having to improvise on a job they did not plan, not from incompetence. | D |
 | Dec 1941 | The U.S. enters the war. | History |
-| 1942 | Tom is rated 4-F at his induction exam because of the lung. Ernest goes into the service and overseas (branch and theater open). | D (4-F date DECIDED 2026-12-15) / ? |
+| 1942 | Tom is rated 4-F at his induction exam because of the lung. Ernest goes into the Army and overseas, in the infantry (DECIDED 2026-12-23). | D (4-F date DECIDED 2026-12-15) |
 | 1942? | Greta starts at the Chicago Main Post Office as a sorting and registry clerk; her best friend works there too. | D / ? (date) |
 
 ## Autumn 1943 to Day 0
@@ -32,7 +32,7 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | Autumn 1943 | Tom also meets Greta's best friend, and works alongside postal inspectors on the fraud case. He does not meet the spy then (DECIDED 2026-12-15). | D |
 | Winter 1943 to 1944 | The relationship deepens. Greta asks to keep it secret to protect his career. She draws a portrait of Tom and keeps it in her portfolio at her desk. | D |
 | Early 1944 | They become secretly engaged. Tom may tell Ernest in a letter. | D / idea |
-| Spring 1944 | Ernest is killed overseas. Proposed: killed shortly before or during the game, so the telegram reaches Tom mid-game. Where and how is open. | D / ? |
+| March 1944 | Ernest is killed at Anzio, serving in the infantry (place and branch DECIDED 2026-12-23). The telegram reaches Tom mid-game. Proposed: killed in mid to late March. Exact date and unit are open. | D / P (date) |
 
 ## The crime
 
@@ -112,7 +112,7 @@ Proposed, not decided: events 1 to 5 can be explored in almost any order; events
 3. **Why the ring abducts Greta so fast.** DECIDED 2026-12-15: she was the one who handled and logged the envelope, so she is the obvious suspect and also the one witness who might notice pages missing.
 4. **When the friend talks to the spy:** before Day 0 or after. DECIDED 2026-12-13: after, during his witness interviews. If before, the spy may already know her boyfriend is FBI.
 5. **Does the ring know Tom is FBI?** If they learn it mid-game, that is a dangerous turn. DECIDED 2026-12-15: they know he is FBI as soon as he starts investigating the incident (Stone, as the inspector on the case, sees him on it). Stone does not connect the agent to Greta's "Tom" until the turning point near the climax.
-6. **Ernest's service and death:** branch, theater and date.
+6. **Ernest's service and death:** branch, theater and date. DECIDED 2026-12-23: infantry, killed at Anzio. Exact date and unit are open.
 7. **The father:** when and how he died.
 8. **The ring's members** and their mistakes; **the Army officer**, **the partner** and **the best friend** need names.
 9. **Where the letter is intercepted** in the best ending, and how 1940s communications reach it in time. DECIDED 2026-12-23: on Stone, at the New Orleans docks, after the scene at the censor station. Why a phone call does not stop him first (DECIDED 2026-12-23): Pruitt's call about the letter is what puts it in Stone's hands. How Tom learns of the letter (DECIDED 2026-12-23): a half-burned draft at the farmhouse.
