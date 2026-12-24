@@ -14,11 +14,11 @@ The same sentence is written four times, each a little more like Greta's hand th
 
 ## Unlocked by
 
-Looking in the stove at once. If the player misses it, Hedwig Brauer supplies the same facts later, by way of Pruitt.
+Looking in the stove. If the player doesn't, one of the Bureau's men pulls the sheet out and hands it to Pruitt before they leave.
 
 ## Link to the crime
 
-A real clue, link 4. It tells Tom that the portrait was mailed, and where. The Bureau reads it as Greta's own letter.
+A real clue, link 4. It tells Tom that the portrait was mailed, and where. Pruitt knows that ship mail for Argentina goes through the censors at New Orleans. The Bureau reads it as Greta's own letter.
 
 ## Who knows about it
 

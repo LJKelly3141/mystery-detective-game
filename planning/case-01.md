@@ -308,3 +308,23 @@ In `master.md`. Written 2026-12-23 on Logan's go-ahead. He approved the opening 
 - **Hints:** three for each chapter, from gentle to direct. `GAME_MASTER.md` now says to use only the current chapter's.
 - **Wrong accusations** never end the game. Each one costs an innocent person something, and Tom has to live with it.
 - **Accusing Stone too early** gets "Right suspect, weak case," and changes nothing in the timeline.
+
+## Step 7: Consistency check
+
+Done 2026-12-23. An outside read of every sheet found 29 problems. Logan approved fixing all of them. A second read found three fixes incomplete and eight new gaps, which were then closed. That last round was not read a third time. He can overturn any of these choices.
+
+**Main choices:**
+- **The first day:** Greta's desk stays locked until morning, on Whitcomb's orders. The gallery page, the interview list and Stone's report wait for Day 2.
+- **The wrapper** is in Washington until the confession arrives. Brandt gives the number of pages (twelve) earlier.
+- **Stone's false job history** is confirmed only after Greta's arrest.
+- **Chapter 4 now begins with the confession.** Johnsburg, the car's owner and Kranz's draft record all arrive after it.
+- **Kranz's car** is registered at Hartwig's studio, so the studio can be found.
+- **If the player suspects Stone early,** Pruitt tries to watch him and warn the censors, and Stone still gets away.
+- **Telephoning New Orleans** fails, because nobody there will act against a federal inspector without Fitch.
+- **The half-burned draft** can't be missed.
+- **Why Dot was pushed:** she asked Stone whether he had told anyone about the drawings.
+- **Arresting Stone at the gangway** leads into the scene Logan chose.
+- **A weak case at the end:** Stone is held over the letter, and the player can go back to Chicago and try again.
+- **The torn wrapper** was sealed inside the new envelope, so the weights prove what they should.
+
+The approved narrative was not changed. It still says Pruitt has known Tom ten years; the case says "nearly ten."

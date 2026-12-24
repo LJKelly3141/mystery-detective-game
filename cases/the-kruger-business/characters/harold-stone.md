@@ -35,12 +35,12 @@ His account of the 1930s is that he sold farm machinery in Nebraska. He is vague
 
 - **Day 0:** called to the damaged envelope. He slips pages out as he gathers the papers, then has the envelope sealed in front of the witnesses. That night Kranz takes Greta on his orders.
 - **Day 1:** interviews Dot and learns about the drawings and the portfolio. At about half past nine that night he takes the portfolio from Greta's desk and leaves through the lookout gallery. One page drops out. He passes Whitcomb and speaks to him.
-- **Day 5:** has Kranz stage Dot's accident.
+- **Day 5:** Dot asks him whether he told anyone else about the drawings. He says no, kindly, and has Kranz stage her accident that evening.
 - **Day 16:** checks the finished letter, sees the portrait for the first time, and recognizes Tom. He mails it anyway and tells the ring to move Greta.
 
 ## What he knows
 
-Everything about the plot. He does not know that Whitcomb couldn't see his face, that he dropped a page (until it is found), or that Dot has begun to suspect.
+Everything about the plot. He does not know that Whitcomb couldn't see his face, or that he dropped a page (until it is found). He leaves Whitcomb alone because Whitcomb would first have to admit he was sitting up there in the dark, and because he is more useful as a suspect.
 
 ## What he hides, and why
 
@@ -60,6 +60,5 @@ He does not confess. Only the trap at the docks beats him (event 10). He offers 
 
 - **Events 1 to 5:** at the post office every day. Friendly, available, helpful.
 - **Event 6 onward:** a little warmer to Tom than before. Asks after his family.
-- **Event 8:** asks to question Greta, and is refused by Pruitt.
-- **Event 9:** hears that Dot is awake and takes the 3:15 p.m. train.
+- **Event 9:** asks to question Greta, and is refused by Pruitt. Hears that Dot is awake and takes the 3:15 p.m. train.
 - **Event 10:** signs for the letter at the New Orleans censor station, then goes to the ship.

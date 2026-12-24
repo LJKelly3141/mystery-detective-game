@@ -11,7 +11,7 @@ A thin folder. Clerk, then inspector from 1943. Good reports.
 ## On close examination
 
 - For most of the 1930s it gives one employer, a farm machinery company in Nebraska.
-- A telephone call finds that the company never heard of him.
+- The company was sold in 1941 and its payroll books are in storage in Omaha. Pruitt writes. The answer comes after Greta's arrest: they never employed him.
 - His birth record is under the name Stein. The family changed it in 1918, as many did.
 
 ## Unlocked by

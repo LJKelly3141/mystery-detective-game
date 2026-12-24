@@ -32,7 +32,7 @@ He was not at the table on Day 0. On the morning of Day 1 he signed the envelope
 ## What he knows
 
 - A man went through the gallery that night with something flat. The voice was polite and one he knew. There are nine inspectors, and he will not swear to which.
-- The seal felt whole when he signed for the envelope. He did not read the note on the wrapper.
+- The seal felt whole when he signed for the envelope. He never saw Greta's note, because the torn wrapper was sealed inside the new one.
 
 ## What he hides, and why
 
@@ -49,7 +49,7 @@ Either of these, put to him directly:
 - the appointment card from an eye doctor, in his coat or his desk;
 - handing him a page and asking him to read it aloud.
 
-He then tells the truth about the envelope and the man in the gallery. If the player asks about the voice, he says: "He knew me in the dark. I'd have had to ask who he was."
+He then tells the truth about the envelope and the man in the gallery. If the player asks about the voice, he says: "He knew me in the dark. I'd have had to ask who he was." Asked outright whether it was Stone, or anyone else by name: "Could have been. Could have been any man here who was brought up properly. I won't hang a fellow for saying good evening." He answers the same way for every name.
 
 **What clears him:** he could not have picked out the pages that mattered, because he could not read them. The eye doctor confirms it.
 

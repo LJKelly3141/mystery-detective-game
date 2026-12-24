@@ -11,7 +11,7 @@ Two bound books in the same neat hand. One says when the vault was locked and by
 ## On close examination
 
 - **The log:** "Locked 10:00 p.m., C. Lindquist," for Day 0. The ink matches the next morning's entries and not the evening's.
-- **The ledger:** the sealed envelope went in at **1 pound 5 ounces**, new wrapping included.
+- **The ledger:** the sealed envelope went in at **1 pound 5 ounces**. That is everything Greta weighed, torn wrapper and all, plus the new envelope around it.
 
 ## Unlocked by
 

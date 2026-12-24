@@ -2,7 +2,7 @@
 
 ## Where it is
 
-Major Brandt's locked cabinet.
+In Washington, being examined, until event 7. Then Major Brandt's locked cabinet, and the FBI office after Greta's arrest.
 
 ## At a glance
 
@@ -10,11 +10,11 @@ A torn brown envelope with a London postmark, badly tied, addressed to a woman o
 
 ## On close examination
 
-The note says the envelope was received split along one side with its contents loose, and gives the weight of the whole: **1 pound 6 ounces.**
+The note says the envelope was received split along one side with its contents loose, and gives the weight of the whole, torn wrapper included: **1 pound 6 ounces.** The torn wrapper was then sealed inside the new envelope with the papers, so nobody at the post office saw the note again.
 
 ## Unlocked by
 
-Brandt giving way. See his sheet.
+Event 7. See Brandt's sheet.
 
 ## Link to the crime
 

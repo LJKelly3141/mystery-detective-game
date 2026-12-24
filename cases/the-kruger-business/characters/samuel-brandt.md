@@ -31,7 +31,7 @@ Not in Chicago until Day 1. Receives the envelope from Whitcomb that morning, an
 ## What he knows
 
 - How many pages are missing. He will not say what they were.
-- He holds the original wrapper, with Greta's note and the weight she wrote. It means nothing to him until Tom compares it with the vault ledger.
+- The original wrapper is his (it is in Washington until event 7), with Greta's note and the weight she wrote. It means nothing to him until Tom compares it with the vault ledger.
 - Enough to guess what they were for. His son is one of the men it is for.
 
 ## What he hides, and why
@@ -44,7 +44,8 @@ That the contents are the Army's business. That the seal was whole when he took 
 
 ## What makes him crack
 
-- Shown that the envelope was sealed before anyone counted the pages, he admits that the theft could have happened at the table, gives Tom the number of missing pages, and lets him see the wrapper.
+- Shown that the envelope was sealed before anyone counted the pages, he admits that the theft could have happened at the table and gives Tom the number of missing pages: twelve. If asked about the wrapper, he says it is in Washington being examined.
+- The wrapper comes back the day the confession arrives (event 7). From then on he will show it to Tom if asked. After Greta's arrest he sends both the number and the wrapper to Pruitt without being asked, whether or not Tom ever won him over.
 - Told the whole truth at event 9, Greta included, he looks at Tom for a while and picks up the telephone. If the player holds something back, he asks what it is before he will help.
 
 ## By chapter

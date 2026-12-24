@@ -15,7 +15,7 @@ A typed list of who questioned whom, and a folder of short reports.
 
 ## Unlocked by
 
-Nothing. Stone will hand the folder over himself if asked.
+Nothing, from Day 2 on. On Day 1 the reports aren't typed yet. Stone will hand the folder over himself if asked.
 
 ## Link to the crime
 

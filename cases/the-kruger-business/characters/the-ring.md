@@ -22,7 +22,7 @@ Harold Stone, who leads them, has his own sheet. The four are capable and well t
 - **Knows:** how Greta was taken and held; that Hartwig wrote the letter and the confession in Greta's hand; that a letter went out with a drawing in it; that an inspector gives the orders. She has never heard his name.
 - **Hides:** all of it, out of fear of August and of the law.
 - **Says:** nothing at all.
-- **Cracks:** when Pruitt, away from August, shows her Greta's drawing of her hands peeling potatoes (event 10). She confesses to everything she knows and initials each page.
+- **Cracks:** when Pruitt, away from August, shows her Greta's drawing of her hands peeling potatoes (event 10). She confesses to everything she knows and initials each page. **Not before event 10.** If Tom or Pruitt shows her the drawing sooner, she holds it for a long time, asks if she may keep it, and says nothing. It works on her overnight.
 
 ## Emil Hartwig
 
@@ -41,7 +41,7 @@ Harold Stone, who leads them, has his own sheet. The four are capable and well t
 - **Role:** ring member. Courier and driver.
 - **Appearance:** twenty-five, good-looking, fair, a leather jacket. Restless.
 - **Manner and voice:** Chicago accent, joking, cocky. Sweats when he lies.
-- **Background:** born in Chicago to German immigrants. His draft board has him down as a farm hand for August Brauer of Johnsburg.
+- **Background:** born in Chicago to German immigrants. His car is registered in care of Hartwig's studio. His draft board has him down as a farm hand for August Brauer of Johnsburg.
 - **During the crime:**
   - Day 0: idles his car for twenty minutes at the post office loading dock, tells Greta that her father is ill, and drives her to the farm.
   - Day 1: plants the evidence in her room, posing as a telephone man.
@@ -55,6 +55,7 @@ Harold Stone, who leads them, has his own sheet. The four are capable and well t
 ## By chapter
 
 - **Events 1 to 4:** out of sight. Kranz can be glimpsed near the post office or the hospital.
-- **Events 5 to 7:** Kranz can be traced. Hartwig's studio is shut, with a sign saying he is ill.
+- **Event 5:** Kranz's coupons are found, but not his name.
+- **Event 7:** Kranz can be named and traced. Hartwig's studio is shut, with a sign saying he is ill.
 - **Event 8:** all four at the farmhouse, getting Greta ready to move.
 - **After event 8:** in custody, held apart from each other.

@@ -7,7 +7,7 @@ A white house at the end of a long lane, with a barn, a dog and no telephone lin
 ## Found by searching
 
 - **The back bedroom:** Greta. The window is nailed shut. The portfolio is on the bed.
-- **The kitchen stove:** the half-burned draft, if the player looks at once. Hedwig is standing in front of it.
+- **The kitchen stove:** the half-burned draft. Hedwig is standing in front of it. If the player doesn't look, one of the Bureau's men does.
 - **The cellar:** a darkroom, a camera on a stand and a tray still wet. Hartwig is burning what he can.
 - **The kitchen table:** a pile of feed bills with drawings on the backs. One is of a woman's hands peeling potatoes.
 - **The car:** a woman's suitcase, packed by someone else.

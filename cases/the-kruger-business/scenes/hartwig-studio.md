@@ -2,7 +2,7 @@
 
 ## On arrival
 
-A shop front on the North Side with brides in the window. A card on the door says CLOSED DUE TO ILLNESS in beautiful handwriting. It can't be found until Kranz or the Brauers have been named.
+A shop front on the North Side with brides in the window. A card on the door says CLOSED DUE TO ILLNESS in beautiful handwriting. It can't be found until Chapter 4, when Kranz's car turns out to be registered here. Looking in on the way to Johnsburg doesn't make the player late.
 
 ## Found by searching
 

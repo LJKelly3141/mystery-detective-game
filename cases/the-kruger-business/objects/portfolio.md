@@ -16,7 +16,7 @@ A worn cardboard folder tied with tape, full of pencil and ink drawings. Faces, 
 
 ## Unlocked by
 
-Event 8. The count needs the number of missing pages from Brandt.
+Event 8. Brandt has given the number of missing pages by then, or sends it to Pruitt after the arrest.
 
 ## Link to the crime
 

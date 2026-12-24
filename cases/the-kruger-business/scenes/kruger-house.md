@@ -7,7 +7,7 @@ A brick two-flat on the North Side with a clean front step. The blinds are down 
 ## Found by searching
 
 - **Asking Henry about Day 0:** he was home, and well.
-- **Asking about relatives abroad:** none that they write to. The cousins are in Milwaukee.
+- **Asking about relatives abroad:** none. The only cousins are in Milwaukee.
 - **Showing them the half-burned draft (from event 8):** "She has no one in Argentina. This is not my daughter."
 - **The front room:** a drawing of the two of them asleep in their chairs.
 

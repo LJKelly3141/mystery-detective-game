@@ -22,7 +22,7 @@ We are planning the story, not writing it. The story itself is told in play. Eac
 - [x] 4. The world (16 scenes and 17 objects in `cases/the-kruger-business/`)
 - [x] 5. Chapters (six, with four losing points)
 - [x] 6. Opening, hints and endings (opening approved 2026-12-23)
-- [ ] 7. Consistency check (in progress)
+- [x] 7. Consistency check (finished 2026-12-23)
 - [ ] 8. Playtest
 - [ ] 9. Polish
 

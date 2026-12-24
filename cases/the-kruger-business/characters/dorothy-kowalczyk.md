@@ -41,11 +41,11 @@ At first, nothing on purpose. If the player asks who she has talked to about Gre
 
 ## What she says
 
-Before event 2, the truth as she understands it. If the player asks which inspector interviewed her, she says they came through in turns, and changes the subject to Greta.
+Before event 2, the truth as she understands it. If the player asks which inspector interviewed her, she says they came through in turns, and changes the subject to Greta. Shown Stone's four-line report, she reads it twice. "That's all he put?" she says, and she won't say more until she has thought about it.
 
 ## What makes her crack
 
-Learning that the portfolio is missing. She goes white and says she has to think. On Day 5 she leaves a message at Tom's office: "It's about the drawings. Call me." That evening, before he can, Kranz pushes her down the stairs of an elevated station. Witnesses call it a fall. One saw a young man hurry away.
+Learning that the portfolio is missing. She goes white and says she has to think. On Day 5 she asks Stone whether he told anyone else. Then she leaves a message at Tom's office: "It's about the drawings. Call me." That evening, before he can, Kranz pushes her down the stairs of an elevated station. Witnesses call it a fall. One saw a young man hurry away.
 
 ## By chapter
 

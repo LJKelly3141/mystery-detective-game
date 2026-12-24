@@ -24,5 +24,6 @@ The farmhouse, Chicago.
 
 ## By chapter
 
-- **Before event 5:** there is no reason to come here.
+- **Before Chapter 4:** there is no reason to come here.
+- **Chapter 4:** on the way to the farm. Stopping here doesn't make the player late.
 

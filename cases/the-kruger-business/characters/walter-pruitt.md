@@ -17,7 +17,7 @@ Steady and dry. Speaks in complete sentences. Does not swear. Shows anger by bec
 
 ## Background
 
-From downstate Illinois. Methodist. Has an accounting degree. Came up through the Bureau with Tom and has known him ten years.
+From downstate Illinois. Methodist. Has an accounting degree. Came up through the Bureau with Tom and has known him nearly ten years.
 
 ## Relationships
 
@@ -49,6 +49,7 @@ He confronts Tom at event 3. If the player tells him the truth, he covers for To
 
 - **Events 1 to 4:** available for records, accounts and background checks.
 - **Event 5:** matches the dock guard's license number to stolen gasoline coupons.
+- **Event 7:** learns which pump took the coupons, and who owns the car.
 - **Event 8:** at the farmhouse. Phones the New Orleans censors about the letter.
 - **Event 9:** keeps Stone away from Greta with paperwork.
 - **Event 10:** stays in Chicago. Shows Hedwig Brauer the drawing of her hands and takes her confession.

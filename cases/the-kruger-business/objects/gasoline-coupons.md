@@ -2,7 +2,7 @@
 
 ## Where it is
 
-Roy Schmitt's cash drawer at Johnsburg. Pruitt has the list of stolen serial numbers.
+Roy Schmitt's cash drawer at Johnsburg. A first batch has already been turned in to the ration board, which is where Pruitt finds the license number. He also has the list of stolen serial numbers.
 
 ## At a glance
 
