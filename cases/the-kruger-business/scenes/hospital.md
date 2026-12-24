@@ -1,0 +1,30 @@
+# The Hospital
+
+## On arrival
+
+Green walls, soap, soft shoes. A nun at the front desk with a visitors' book, which everyone signs. Nobody gets past her without signing it.
+
+## Found by searching
+
+- **The visitors' book, turned back to Day 0:** Clara Lindquist, in at half past seven, out after eleven.
+- **Nils Lindquist's ward:** he is proud of his wife and says she never misses a night.
+- **Dot's room (from event 2):** bruises that don't fit a simple fall, two hand-shaped marks high on her back, according to the nurse.
+- **Asking the nun who else has visited Dot:** a nice inspector, twice. He brought flowers.
+
+## Objects here
+
+- The visitors' book
+
+## Who may be here
+
+- Nils Lindquist, all through. Clara, evenings.
+- Dot, from event 2, unconscious until event 9.
+
+## Exits
+
+FBI office, the elevated station.
+
+## By chapter
+
+- **Event 9:** Dot opens her eyes around noon and can speak in the early hours of the next morning. The naming moment happens here.
+

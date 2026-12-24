@@ -1,0 +1,30 @@
+# The Registry Section
+
+## On arrival
+
+A steel cage inside the larger room, quiet as a bank. A long counter, a scale, a wall of ledgers, and at the back the vault with its door standing half shut. Clara Lindquist's desk faces the only way in.
+
+## Found by searching
+
+- **The vault log:** "Locked 10:00 p.m., C. Lindquist," for Day 0.
+- **The vault ledger:** the sealed envelope's entry, with its weight. Lindquist will show it if asked for the entry. It means nothing until the player has seen the wrapper.
+- **The damaged mail record:** Greta's note on the envelope's condition, over her signature. It does not give the weight, which is only on the wrapper.
+- **Asking a night clerk about Day 0:** Mrs. Lindquist wasn't seen after seven.
+
+## Objects here
+
+- Vault log and ledger
+
+## Who may be here
+
+- Clara Lindquist, days.
+- Dot, until event 2.
+
+## Exits
+
+Sorting floor, inspectors' office.
+
+## By chapter
+
+- **After event 2:** Dot's stool is empty, and Lindquist will not let anyone move it.
+

@@ -1,0 +1,35 @@
+# The FBI Office
+
+## On arrival
+
+The fourth floor, typewriters and cold coffee. Two desks pushed face to face: Tom's, which is a mess, and Pruitt's, which could be photographed. Fitch's door is closed, and his voice comes through it.
+
+## Found by searching
+
+- **Asking Pruitt for records** gets, a day later: Stone's personnel file by way of the Post Office, Kranz's draft record once Kranz is named, the 1918 change of name if the player asks about Stone's family.
+- **Tom's own drawer:** the torn half of his recusal, and Ernest's last letter.
+
+## Objects here
+
+- Stone's personnel file (when asked for)
+- The confession (from event 7)
+- The telegram (event 4)
+- The portfolio (from event 8, in the laboratory)
+
+## Who may be here
+
+- Pruitt, most days. Fitch, always.
+- Dot, in the opening scene.
+- Greta, in custody, from event 8.
+
+## Exits
+
+Every venue in Chicago.
+
+## By chapter
+
+- **Opening scene:** Tom is typing his recusal when Dot comes in.
+- **Event 3:** Pruitt has it out with him here, after hours.
+- **Event 7:** everyone is cheerful but Tom and Pruitt.
+- **Event 9:** Stone comes to ask for the prisoner. Pruitt needs a form.
+

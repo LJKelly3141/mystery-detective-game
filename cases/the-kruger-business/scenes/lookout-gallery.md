@@ -1,0 +1,29 @@
+# The Lookout Gallery
+
+## On arrival
+
+A door that looks like a cupboard, a steep stair, and then a wooden tunnel barely wider than a man's shoulders, dark except where light comes up through the slots. The whole sorting floor lies underneath, every hand in plain view. It is warm, and it smells of dust and cigars.
+
+## Found by searching
+
+- **Searching the floor with a light:** the loose page from Greta's portfolio, against the wall near the second stair.
+- **The second stair:** leads down to the street side of the building. A man could leave this way without crossing the work floor.
+- **A folding chair and a cigar end, halfway along:** Whitcomb's.
+
+## Objects here
+
+- The loose page
+
+## Who may be here
+
+- Whitcomb, after nine at night, sitting in the dark.
+
+## Exits
+
+Sorting floor, the street.
+
+## By chapter
+
+- **Getting in:** the player needs an inspector's key. Whitcomb refuses. Stone lends his without being asked twice, because he does not know the page is there.
+- **After event 1:** the lock has been changed, on Whitcomb's orders.
+

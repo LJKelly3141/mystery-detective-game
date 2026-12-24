@@ -1,9 +1,28 @@
 # The Kruger Business
 
-<!-- Master sheet, in progress. Done: the crime, the solution, the proof chain, the clues and the
-red herrings (Step 3). Still to come: teaser, setting, narrator's voice and scene index (Step 4),
-chapters (Step 5), opening, hint ladder and wrong accusation (Step 6). Event numbers refer to the
-order of events in planning/case-01-timeline.md. Everything here is secret. -->
+<!-- Master sheet, in progress. Done: everything through the clues, the red herrings and the index
+(Steps 1 to 4). Still to come: chapters (Step 5), opening, hint ladder and wrong accusation
+(Step 6). Everything here is secret. -->
+
+## Teaser
+
+Chicago, March 1944. A badly wrapped envelope splits open at the Main Post Office, and secret Army papers spill across a sorting table. By morning some of the papers are missing, and so is the clerk who reported it. Everyone says she's a spy. You know she isn't, and you can't tell anyone how you know.
+
+## Setting and tone
+
+- **Place and era:** Chicago, from 27 March to 16 April 1944, with a last chapter in New Orleans. Wartime: ration books, service flags, crowded trains, and suspicion of German names.
+- **Tone:** 1940s noir with a dry sense of humor. The danger is real, and nobody dies on the page. Ernest's death happens far away.
+- **The detective:** Thomas Garrity, FBI. He is secretly engaged to the missing woman.
+- **What the papers were:** the most anyone will ever say is that they were "sensitive to the war effort." Never explain further. The player will guess.
+- **German-Americans** in this story are ordinary, loyal people, apart from the ring. The Johnsburg neighbors and the Krugers show it.
+
+## Narrator's voice
+
+Tom tells the story in the first person, years afterward. He is brisk, wry and observant. He notices what people do with their hands. He makes a joke when something hurts, and goes plain and short when it hurts badly. He never explains a joke, and he never says what he would learn later.
+
+Sample:
+
+> I met her in the fall of '43 on a mail fraud job. Greta was the clerk who could find a registered piece by its number faster than the ledger could, and by the second week I was finding reasons to need registered pieces found.
 
 ## The crime
 
@@ -19,6 +38,31 @@ order of events in planning/case-01-timeline.md. Everything here is secret. -->
 - **Means:** he slipped pages out as he gathered the papers, then had the short envelope sealed in front of witnesses. The pages were shrunk to microdots and hidden on Greta's drawing of Tom, which was mailed toward Buenos Aires in a forged letter.
 - **Opportunity:** he was the inspector called to the table, and the only one who handled the loose papers.
 - **Cover-up:** Greta was taken so that she would seem to have fled. Evidence was planted in her room, a confession was forged in her hand, and a few microdots were put on her portfolio.
+
+## True timeline
+
+| Day | Date | What really happened |
+|-----|------|----------------------|
+| Before | 1930s to 1943 | Stone, born Stein, trains in Hamburg, returns by 1939, and becomes a postal clerk and then an inspector. The ring waits at the Brauers' farm. |
+| Before | Feb 1944 | Tom and Greta become secretly engaged. |
+| Before | 25 Mar | Ernest Garrity is killed at Anzio. |
+| 0 | Mon 27 Mar | Afternoon: the envelope splits. Greta weighs it, writes her note and calls an inspector. Stone slips out twelve pages and has the envelope sealed. It goes into the vault. |
+| 0 | | 7:00 p.m.: Lindquist leaves for the hospital and gives Greta the key. 10:00 p.m.: Greta locks up. Kranz, waiting at the dock, tells her that her father is ill, and takes her to the farm. |
+| 1 | Tue 28 Mar | Whitcomb signs the envelope out and Brandt receives it. London's list shows pages missing. Kranz plants evidence in Greta's room. **Opening scene.** |
+| 1 | | Stone questions Dot and learns about the portfolio. About 9:30 p.m. he takes it, leaves by the gallery, drops a page and passes Whitcomb. |
+| 3 | Thu 30 Mar | **Event 1.** Tom misses the portfolio and can find the loose page. |
+| 5 | Sat 1 Apr | **Event 2.** Dot leaves Tom a message. That evening Kranz pushes her down the station stairs. |
+| 9 | Wed 5 Apr | **Event 3.** Pruitt confronts Tom. |
+| 12 | Sat 8 Apr | **Event 4.** The telegram about Ernest. |
+| 14 | Mon 10 Apr | **Event 5.** Pruitt matches the license number to the stolen coupons. |
+| 16 | Wed 12 Apr | **Event 6.** Stone checks the letter, sees the portrait and knows who Tom is. He mails it and orders Greta moved. |
+| 17 | Thu 13 Apr | **Event 7.** The confession arrives. The Bureau considers the case closed. |
+| 18 | Fri 14 Apr | **Event 8.** The farmhouse. Tom arrests Greta. The laboratory finds four microdots on the portfolio. Pruitt asks New Orleans to hold the letter. |
+| 19 | Sat 15 Apr | **Event 9.** Stone asks to see Greta and is refused. Dot opens her eyes around noon. Stone takes the 3:15 p.m. train. |
+| 20 | Sun 16 Apr | Early hours: Dot names Stone. First light: Tom flies south. 10:00 a.m.: Stone signs for the letter. **Event 10.** About 11:00: Tom reaches the censor station, then the docks. |
+| After | | Hedwig Brauer confesses to Pruitt. Greta is cleared. Stone exposes Tom's secret, and the Bureau buries it with the case. |
+
+Events 1 to 5 can be explored in almost any order. The days are the default when nothing the player does changes them.
 
 ## Proof chain
 
@@ -41,7 +85,7 @@ Each link has at least three. "From" says when the clue can first be found.
 |------|-------|------|
 | Every witness says nobody counted the pages before the sealing. | The sorting table clerks, Lindquist, Stone himself | Start |
 | The seal was whole the next morning. | Lindquist, Whitcomb, Brandt | Start |
-| **The weights don't match.** Greta weighed the envelope and its spilled papers and wrote the weight in her note on the wrapper. The vault ledger shows what the sealed envelope weighed when it went in, and it is lighter, new wrapping and all. | The wrapper is with Brandt. The ledger is in the registry section. | When Brandt gives way |
+| **The weights don't match.** Greta's note on the wrapper: 1 pound 6 ounces. The vault ledger, after the sealing: 1 pound 5 ounces, new wrapping and all. It should have been heavier. | The wrapper is with Brandt. The ledger is in the registry section. | When Brandt gives way |
 | Lindquist's true story: Greta alone had the key, and locked up as she was told. | Lindquist, once she cracks | Start |
 
 Nobody has noticed the weights because the Army holds one record and the Post Office holds the other.
@@ -130,3 +174,9 @@ If the player accuses Stone before event 10, the answer is "Right suspect, weak 
 | Brandt is hiding something. | Samuel Brandt | He was not in Chicago on Day 0. What he hides is his orders and his son. |
 
 Whitcomb and the confession are the two strong ones.
+
+## Index
+
+- **Characters:** tom-garrity, greta-kruger, harold-stone, dorothy-kowalczyk, walter-pruitt, samuel-brandt, clara-lindquist, frank-whitcomb, the-ring (August and Hedwig Brauer, Emil Hartwig, Leonard Kranz), minor-characters
+- **Scenes:** fbi-office, sorting-floor, registry-section, lookout-gallery, inspectors-office, loading-dock, army-office, gretas-room, kruger-house, hospital, elevated-station, hartwig-studio, johnsburg-pump, farmhouse, new-orleans-censor-station, new-orleans-docks
+- **Objects:** wrapper, vault-log-and-ledger, loose-page, portfolio, portrait-and-letter, half-burned-draft, confession, engagement-ring, planted-evidence, gasoline-coupons, interview-list-and-report, appointment-card, visitors-book, stone-personnel-file, feed-bill-drawings, censors-register, telegram

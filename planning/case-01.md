@@ -269,3 +269,19 @@ In `cases/the-kruger-business/master.md`. Written 2026-12-23; Logan asked for th
 Checked: farm workers could be deferred from the draft in 1944 (Congressional Record; McCook Army Air Field case; search extracts only).
 
 Not verified: that registered mail was weighed and the weight recorded. The 1940 rules found so far don't say so. In the story it is Greta's careful habit and Lindquist's house rule. Also not verified: that inspectors held a master key to clerks' desks.
+
+## Step 4: The world
+
+Scenes, objects, and the setting, voice and timeline sections of `master.md`. Written 2026-12-23 on Logan's instruction to make the routine decisions. He can overturn any of these.
+
+**Main choices:**
+- **Sixteen places and seventeen objects.**
+- **Twelve pages were stolen:** four are on the portfolio and eight on the portrait. The count tells Tom that something is still missing.
+- **The weights:** 1 pound 6 ounces open, 1 pound 5 ounces sealed. Twelve sheets are taken as about two ounces, and a new wrapper as about one.
+- **The loose page** is a drawing of Clara Lindquist.
+- **Stone lends Tom his gallery key,** because he doesn't know he dropped a page there.
+- **Dot is in the same hospital as Lindquist's husband,** so visiting her puts the visitors' book in the player's hands.
+- **The planted evidence:** new bills, a marked New Orleans timetable and a German dictionary for learners.
+- **Stone visits Dot in the hospital with flowers.**
+
+Not verified: the layout of the real post office, the look of the New Orleans censor station and docks, and that German was still spoken in public in Johnsburg in 1944.
