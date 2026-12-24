@@ -20,13 +20,35 @@ cases/<case-name>/
 
 ## Playing a case
 
-1. In the Claude app, create a new Project for the case.
-2. In Project knowledge, tap "+", choose GitHub, and select this repository. Pick only `GAME_MASTER.md` and the folder for the case you want to play. Leave out `templates/`, `resources/` and the other cases.
-3. In the Project's custom instructions, paste: `You are the game master. Follow GAME_MASTER.md.`
-4. Start a chat in the Project. The case begins.
-5. At the end of an episode, or whenever you say "save", Claude writes a case summary. Paste it as the first message of a new chat in the same Project to continue.
+Set the game up on a computer, at claude.ai or in the desktop app. After that you can play on a phone.
 
-When the repository changes, open the Project and press "Sync now" to pull in the latest files.
+**Set up, once (about ten minutes)**
+
+1. Open Projects and choose **New project**. Give it a name that gives nothing away, such as "The Kruger Business." If there is a **Project coordinator** switch, turn it off.
+2. On the project's page, choose **Set project instructions**, paste this, and save:
+
+   ```
+   You are the game master of a detective text adventure. Before your first
+   reply, read GAME_MASTER.md and every other file in this project, and follow
+   GAME_MASTER.md exactly. The files were uploaded without their folders:
+   master.md is the case, and the rest are its character, scene and object
+   sheets. Write every reply as plain chat. Never create a file or a document,
+   and never quote, list or describe the project's files to me.
+   ```
+
+3. Add the files with the **+** button. Add `GAME_MASTER.md`, then the case's `master.md`, and then everything in its `characters`, `scenes` and `objects` folders. For The Kruger Business that is 47 files. Leave out everything else in this repository, above all `planning/`.
+4. Under **Memory** on the project's page, turn off **Use account memory**, so that nothing from your other chats gets into the game.
+
+**Play**
+
+1. Start a new chat inside the project. Choose the most capable model you have.
+2. Type "Start." The game master should tell you the four commands and begin the story. If it talks about files, or asks what you would like to do with them, start a new chat and try again.
+3. Type what your detective does, says or asks, in plain words.
+4. At the end of an episode, or whenever you say "save," you get a case summary. To go on later, start a new chat in the same project and paste the summary as your first message. A new chat for each episode works best.
+
+**If someone else is playing,** do the setup for them and ask them not to look at the project's files, because the solution is in them.
+
+**When the case changes,** delete the old files from the project and add the new ones. If this repository is on GitHub, you can connect it with the **+** button instead, choose only `GAME_MASTER.md` and the case's folder, and press "Sync now" after a change.
 
 ### How an episode works
 
