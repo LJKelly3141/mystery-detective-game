@@ -56,11 +56,11 @@ Set the game up on a computer, at claude.ai or in the desktop app. After that yo
 
 ### How an episode works
 
-Each episode asks one question. Answer it, with the evidence you found, and the next episode begins. At any time you can say:
+In each episode somebody asks you one question, usually Fitch, your boss at the FBI. Answer it, with the evidence you found, and the next episode begins. At any time you can say:
 
 - **hint** for one of three hints, from gentle to direct
 - **answer** to be told the answer and move on
-- **notebook** to see what you have found
+- **notebook** to see the question you are working on and what you have found
 - **save** to get a summary you can continue from
 
 ## Spoilers

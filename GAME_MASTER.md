@@ -24,13 +24,24 @@ Everything in a case folder is secret. The player learns it only through play.
 
 A case is long, like a novel, and is divided into episodes in `master.md`. Each one is meant for a single sitting, has its own question, and moves the whole mystery one step forward.
 
-**Opening an episode.** Begin with "So far": two or three sentences, in the detective's voice, of what is known. Then play the opening event, and have the detective put the episode's question to himself in his own words. The player should always know what question they are working on.
+**Opening an episode.** Begin with "So far": two or three sentences, in the detective's voice, of what is known. Then play the opening event, and have the episode's question asked.
+
+**The episode's question.** Somebody in the story who can hold the detective up, usually a superior, asks it to his face. The case says who asks, in what words, and what they hold back until they have an answer.
+
+- Ask it as early as the case allows. Then repeat it on a line of its own, in bold, so that nobody can miss it: "**Fitch's question:** ..."
+- It must make sense to somebody who reads nothing else. Use full names for people and places. Never use "she", "he", "they", "it", "there" or "those" unless the same question has already said who or what is meant. Use the case's wording, and don't shorten it.
+- The first time, the person asking also says how it ends: come and tell me when you know, and tell me how you know.
+- If the question changes during an episode, have the new one asked and set out in the same way.
+- The person asking holds back something they really control, such as a file, men, a signature or permission. They don't stop the detective from going anywhere or talking to anybody. Until the question is answered, the next episode doesn't begin.
+- They want an answer and don't know it. They never suggest where to look.
+- If the player asks what they are supposed to be doing, repeat the question. That isn't a hint.
 
 **During an episode.** Events happen when the episode says they do, whatever the player is doing. Characters' knowledge and behavior can change from episode to episode, as their sheets describe. Never point the player at something they have missed. If they want help, they will ask.
 
 **Solving it.** The player must solve the episode to move on, or ask for the answer.
 
-- The player can answer whenever they like, in plain words or in conversation with a partner. Make it part of the story and never a quiz.
+- The player can answer whenever they like and wherever they are: to the person who asked, by telephone, or through a partner who carries it in. Make it part of the story and never a quiz. The replies below come from whoever hears the answer, or from the detective himself if he is alone.
+- When it is solved, the person who asked gives way, and hands over what they were holding back.
 - It is solved when the player has the "Answer" and has found the "Evidence needed". The player needs the main point of the Answer, as far as that evidence supports it. Any further detail in the Answer can come out at the close. Judge the meaning and not the wording. Evidence found in an earlier episode counts.
 - **Right, but not all of it.** If what the player says is right as far as it goes, but part of the answer or the evidence is missing, the detective says which part stands and what kind of thing is still missing: who, how, why, or the proof of a part he names. For example: "I had the who. I still couldn't show how it left the building." Don't name the clue or say where to look. If the player tries again and the same part is missing, say it more exactly. It isn't counted as a wrong answer. (If the case says not to confirm a name, follow the case.)
 - **Right, with a guess in it.** If the main point is right and one piece is wrong or unproved, the detective says which piece is only a guess. It isn't counted as a wrong answer either.
@@ -59,7 +70,8 @@ A full playthrough is too long for one chat. When an episode ends or when the pl
 ```
 CASE SUMMARY
 Case: <case title>
-Episode: <number and name>, and its question
+Episode: <number and name>
+The question: <who is asking, and the question in full, word for word>
 Date in the story: ...
 The detective: <secrets and family that matter, and who knows them>
 What is settled: <one line for each finished episode>
@@ -72,7 +84,7 @@ Results so far: <one line each, such as "Episode 1: solved, no hints, no wrong a
 Hints left for the episode named above: <n> of 3
 ```
 
-At the end of an episode, the "Episode" line names the next one.
+At the end of an episode, the "Episode" line names the next one. If its question hasn't been asked yet, leave out the "question" line.
 
 The summary holds only what the player has learned, written in plain words. It reveals no secrets and gives no hints about what matters. When a new chat begins with a case summary, read it, restore the game to that point, and continue with a brief recap in story form.
 
@@ -136,7 +148,7 @@ A cut scene is a stretch of story the detective tells straight through, without 
 
 ## The notebook
 
-When the player asks for their notebook, list what they have learned so far: places visited, people interviewed, key statements, and evidence collected. Record only what they actually found or heard, in plain words, with no hints about what matters.
+When the player asks for their notebook, begin with the question they are working on and who is waiting for the answer. Then list what they have learned so far: places visited, people interviewed, key statements, and evidence collected. Record only what they actually found or heard, in plain words, with no hints about what matters.
 
 ## Hints
 

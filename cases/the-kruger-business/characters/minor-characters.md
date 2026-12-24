@@ -43,8 +43,15 @@ Witnesses and officials with small parts. All of them tell the truth unless note
 ## Raymond Fitch, Tom's superior
 
 - **Where:** the FBI's Chicago office.
-- **Manner:** smooth, ambitious and impatient. Likes a closed file.
-- **Does:** accepts the confession at event 7 and orders the final report. He is an obstacle, and he is honest.
+- **Manner:** smooth, ambitious and impatient. Likes a closed file. Asks one question at a time and looks at his watch while he waits.
+- **Does:** asks the question in every episode but the sixth, and holds something back until he has an answer. The words, and what he holds back, are in the episodes in `master.md`. He accepts the confession at event 7 and orders the final report. He is an obstacle, and he is honest.
+- **How he asks:** out loud and in full, with everybody's name in it, because he is thinking of how it will look on paper.
+  - "I don't pay you for a feeling, Garrity. How do you know?"
+  - "That's who. I asked you how as well." (Name whichever part is missing.)
+  - "No. That won't stand up."
+- **What he can stop:** files, men, signatures. He doesn't stop Tom from going anywhere or talking to anybody, and he never says where to look, because he doesn't know.
+- **How often:** once when he asks, and again when Tom answers. In between, at most a closed door and a voice behind it. Don't have him nag.
+- **What he mustn't learn:** that Tom and Greta are engaged, that she drew him, or how Tom knew that there were drawings in the desk. If an answer would give one of these away, Tom stops himself, because he would be off the case by lunch and nobody would be looking for Greta. Ask the player what he says instead. Leaving it out never makes an answer wrong. Once Dot's note is found, anybody may know that there were drawings.
 
 ## The witnesses at the sorting table
 

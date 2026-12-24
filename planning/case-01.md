@@ -404,3 +404,17 @@ Made 2026-12-24, approved by Logan as a group. He can overturn any detail.
 - **Custody at the farm** by any name wins, as long as Tom keeps the secret.
 - **Saved games** are up to 450 words, never drop evidence, and list places not yet visited.
 - **Checkpoints** aren't announced. After a loss the player goes straight back.
+
+## Fitch asks the questions
+
+Decided by Logan on 2026-12-24, because Episode 1's objective wasn't communicated: Tom's boss asks each episode's question and holds things up until he has an answer. The questions must not use pronouns that aren't defined.
+
+Details chosen for him, and overturnable:
+
+- Fitch says the question aloud, and it is repeated on its own line in bold. It also heads the notebook and the saved game.
+- He holds back things he controls, and never stops Tom from going anywhere: the vault, Whitcomb, the interview reports, Pruitt's time, a signature for Springfield, and at the end Greta.
+- Pruitt asks in Episode 6, because Fitch thinks the case is closed. In Episode 7 Fitch gets his answer and still won't move, so Tom goes around him to Brandt.
+- Episode 1 has two questions: what is in the desk, and then who emptied it and how.
+- Until Dot falls, Episode 4's question is Tom's own.
+
+**Expert mode, for later:** the same case with no episodes, no stated questions and no roadblocks, chosen at the start. Logan wants it after this. Events that now wait for an episode to be solved will need other triggers.

@@ -25,6 +25,7 @@ We are planning the story, not writing it. The story itself is told in play. Eac
 - [x] 7. Consistency check (finished 2026-12-23)
 - [ ] 8. Playtest (four simulated games done; findings in `planning/playtest-01/`, `planning/playtest-02/` and `planning/playtest-03/`)
 - [ ] 9. Polish
+- [ ] Later: expert mode, the same case with no episodes, questions or roadblocks (see `planning/case-01.md`)
 
 ## Open decisions
 

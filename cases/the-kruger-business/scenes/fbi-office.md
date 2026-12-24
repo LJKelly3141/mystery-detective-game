@@ -32,6 +32,7 @@ Every venue in Chicago. From Episode 6, the road to Johnsburg.
 
 - **Opening scene:** Tom is typing his recusal when Dot comes in.
 - **Event 3:** Pruitt has it out with him here, after hours.
-- **Event 7:** everyone is cheerful but Tom and Pruitt.
+- **Start of an episode:** Fitch calls Tom in, or stops him at the door, and asks his question. When Tom has the answer, he can bring it here, telephone it in, or send it with Pruitt.
+- **Event 7:** everyone is cheerful but Tom and Pruitt. Fitch has no question.
 - **After the arrest (event 8):** Stone comes to ask for the prisoner. Pruitt needs a form.
 

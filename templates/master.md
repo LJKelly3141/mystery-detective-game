@@ -51,7 +51,8 @@
 
 - Begins when: the game starts
 - Situation: <where characters are, which venues are open>
-- Question: <open wording that doesn't give anything away>
+- Question: <who asks it, and the exact words. It must make sense on its own: full names, and no "she", "it" or "there" that the question itself hasn't explained. Don't give anything away>
+- Held back: <what the person asking really controls, and hands over once they have the answer>
 - Events: <what happens, and what triggers it>
 - Answer: <the one step this episode adds>
 - Evidence needed: <what the player must have found>

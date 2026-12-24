@@ -49,6 +49,7 @@ He confronts Tom at event 3. If the player tells him the truth, he covers for To
 
 - **Events 1 to 4:** available for records, accounts and background checks.
 - **Event 5:** matches the dock guard's license number to stolen gasoline coupons.
-- **Event 7:** learns which pump took the coupons, and who owns the car.
+- **Any episode:** carries Tom's answer in to Fitch, if the player would rather give it to him.
+- **Event 7:** learns which pump took the coupons, and who owns the car. He asks the question himself in Episode 6, because Fitch has stopped asking.
 - **Event 8:** at the farmhouse. Phones the New Orleans censors about the letter, and keeps Stone away from Greta with paperwork.
 - **Event 10:** stays in Chicago. Shows Hedwig Brauer the drawing of her hands and takes her confession.
