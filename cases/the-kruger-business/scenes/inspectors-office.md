@@ -6,8 +6,8 @@ Eleven desks, two of them empty for the duration of the war. A wall map of Illin
 
 ## Found by searching
 
-- **The interview list on the wall:** who questioned whom. Stone and Riordan had the registry cage.
-- **The interview reports, in an unlocked cabinet (Day 2 on; the list too):** the report on Dot, typed by Riordan and initialed by both men, doesn't mention any drawings.
+- **The interview list on the wall (Episode 4 on; before that, a clean square where it hung, and Fitch has it):** who questioned whom. Stone and Riordan had the registry cage.
+- **The interview reports, in an unlocked cabinet (Episode 4 on):** the report on Dot, typed by Riordan and initialed by both men, doesn't mention any drawings.
 - **Riordan's desk:** an envelope of new five-dollar bills, and a matchbook from the Lakeland Hotel.
 - **Whitcomb's desk or coat:** the eye doctor's card.
 - **Asking Whitcomb to read anything aloud:** he hands it back. Pressed, he breaks.

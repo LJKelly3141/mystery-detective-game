@@ -11,7 +11,7 @@ A ledger that every visitor signs, with times.
 ## On close examination
 
 - **Day 0:** Clara Lindquist, in at half past seven, out after eleven.
-- **From Day 5:** Harold Stone and Daniel Riordan, once each, to see Miss Kowalczyk.
+- **From Day 5:** Harold Stone and Daniel Riordan, once each, to see Miss Kowalczyk. (If she is guarded, "left at desk" is written beside both.)
 
 ## Unlocked by
 

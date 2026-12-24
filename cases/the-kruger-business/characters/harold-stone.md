@@ -59,7 +59,7 @@ That he took Miss Kruger's report, gathered the papers, handed them to Riordan t
 
 ## What makes him crack
 
-He does not confess. Only the trap at the docks beats him (event 10). He offers Tom a bargain there: silence about Greta in return for letting him sail. If Tom refuses and the customs man asks to see what he is carrying, he gives up the letter.
+He does not confess. Only the trap at the docks beats him (event 10). He offers Tom a bargain there: silence about Greta in return for letting him sail. If Tom says that Pruitt and Brandt know already, or refuses, he tries once more, with how it will look for her when people hear who arrested her. If Tom refuses and the customs man asks to see what he is carrying, he gives up the letter.
 
 **Clues that point to him before then:** the report on Dot, which leaves out the drawings, and which he initialed; Riordan's half hour on the telephone; the page in the gallery; Whitcomb's polite voice in the dark; the ring's knowledge of what only Dot was told; the phrase "bad order piece"; the 1918 change of name; the gap in his 1930s.
 

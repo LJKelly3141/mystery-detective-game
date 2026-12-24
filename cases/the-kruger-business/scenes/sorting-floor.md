@@ -6,9 +6,10 @@ A room the size of a ballpark, all noise: belts, carts, two hundred people throw
 
 ## Found by searching
 
-- **Asking the clerks at her table:** they saw the papers, they stopped talking, two inspectors came, one gathered them, and the tall one sealed the envelope in front of everyone.
+- **Asking the clerks at her table:** they saw the papers, they stopped talking, two inspectors came, one gathered them, and the tall one put them into a new envelope, torn wrapper and all, and sealed it in front of everyone.
 - **Asking whether anyone counted the pages:** no. Every one of them says so.
-- **Asking who spoke to Dot (Day 2 on):** two inspectors had her in the corner for most of an hour, both very polite. People were coming and going, and nobody kept track.
+- **Asking who questioned Dot, before Episode 4:** inspectors. They went through everybody in pairs, all day, and nobody kept track of who got whom.
+- **Asking the same from Episode 4 on:** two inspectors had her in the corner for most of an hour, both very polite. People were coming and going, and nobody kept track.
 - **Asking about the walkway:** inspectors only. They have their own keys. You never know if anyone is up there.
 - **Greta's desk, Day 1:** locked, on Whitcomb's orders, until he can be there in the morning.
 - **Greta's desk, bottom drawer, Day 2 on:** empty, with a clean rectangle in the dust where the portfolio lay. It is already unlocked when Whitcomb comes to open it, and the lock isn't forced. Somebody has been there with a key. Of the people here, only Tom and Dot would know what is missing.

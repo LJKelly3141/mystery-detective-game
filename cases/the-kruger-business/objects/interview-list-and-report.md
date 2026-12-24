@@ -2,7 +2,7 @@
 
 ## Where it is
 
-The inspectors' office: the list on the wall, the reports in the cabinet. Pruitt has copies at the FBI office from Day 2 on.
+On Fitch's desk until Episode 4. From then on, the inspectors' office: the list on the wall, the reports in the cabinet. Pruitt has copies at the FBI office from the same day.
 
 ## At a glance
 
@@ -16,7 +16,7 @@ A typed list of who questioned whom, and a folder of short reports.
 
 ## Unlocked by
 
-Nothing, from Day 2 on. On Day 1 the reports aren't typed yet. Stone will hand the folder over himself if asked.
+Nothing, from Episode 4 on. Before then, Fitch has the whole lot and isn't lending it: "When I've read them, Garrity." Stone will hand the folder over himself if asked.
 
 ## Link to the crime
 
@@ -24,6 +24,6 @@ A real clue, link 3. It narrows the leak to two men and doesn't say which.
 
 ## Who knows about it
 
-- **The clerks:** saw both inspectors with Dot, for most of an hour. People were coming and going, and nobody kept track.
+- **The clerks (Episode 4 on):** saw both inspectors with Dot, for most of an hour. People were coming and going, and nobody kept track.
 - **Stone:** "Riordan typed it, and I initialed it. I'd have to look at my notes." His notes say nothing about drawings either.
 - **Riordan:** doesn't recall any drawings.

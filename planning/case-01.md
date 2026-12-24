@@ -386,3 +386,21 @@ Made 2026-12-24, approved by Logan as a group. He can overturn any detail.
 - **"Right, but not all of it"** is now a reply of its own, and isn't counted as wrong.
 - **The accusation:** only evidence the player names counts.
 - **The closing explanation** lists what the player missed separately.
+
+## Fixes after the third playtest
+
+Made 2026-12-24, approved by Logan as a group. He can overturn any detail.
+
+- **The final accusation** is a conversation. The player puts the case in his own words, and Pruitt asks one question about each link left open. What was proved in earlier episodes counts without being repeated.
+- **Part answers** are told what kind of thing is missing: who, how, why, or the proof. Evidence that isn't on the list counts if it proves the same point.
+- **Hints** always give something, even when all three are used up.
+- **Two suspects later:** who questioned Dot, the interview list and the reports are held back until Episode 4. Stone's and Riordan's reactions to the loose page are scripted and even. A paper seller points at Riordan early.
+- **Episode 1** stops before the night, so that the player can have the desk watched. It tells him the drawer was still locked at nine.
+- **Episode 3:** the player may keep Whitcomb's eyesight from Pruitt.
+- **Episode 4:** needs the false call or the young man. Anything done to protect Dot saves her life.
+- **Episode 6:** the confession is written out, and the player can see for himself that the semicolons are wrong.
+- **Episode 7:** Riordan speaks about the half hour only if asked. Omaha's letter has to be opened, and Pruitt reads it aloud if it never is.
+- **Episode 8:** Stone makes a second offer, about how the arrest will look for Greta.
+- **Custody at the farm** by any name wins, as long as Tom keeps the secret.
+- **Saved games** are up to 450 words, never drop evidence, and list places not yet visited.
+- **Checkpoints** aren't announced. After a loss the player goes straight back.

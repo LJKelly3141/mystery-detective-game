@@ -2,7 +2,7 @@
 
 SPOILERS. Two simulated games of The Kruger Business, started 2026-12-24, after the fixes from playtest 2. One player is strong and careful. The other is weak: short messages, skims, guesses early. Both reached the end. The computer restarted during the weak player's game, so its last seven turns were played in a new folder and the earlier turns were recovered from the logs. Every game master turn that was checked (100 of the first 103) matched what the player saw, and the other three were taken from the player's own copy.
 
-Nothing below has been fixed.
+All of it has since been dealt with. See "Changed since" at the end.
 
 ## The strong player
 
@@ -86,3 +86,9 @@ The player favored Riordan until turn 92, then was sure of Stone. No main point 
 - The second is how early the case narrows to Stone and Riordan. Both players were there by turn 10 in the strong game and by turn 22 at the latest in the weak one.
 
 Still not tested: "answer" before the last episode, losing at points A, C and D, the Claude app, and a real person.
+
+## Changed since
+
+The problems were dealt with on 2026-12-24, with Logan's approval. An independent read then found every episode solvable and 12 small gaps, which were closed. Those last changes have not been reread, and none of it has been played.
+
+Three things were kept as they are: Dot still falls whatever the player does (but protecting her now saves her life), Stone's Hamburg training still can't be found in play (it is now told as something Tom learned later), and Hedwig Brauer's confession still comes by telephone.

@@ -10,7 +10,7 @@ Green walls, soap, soft shoes. A nun at the front desk with a visitors' book, wh
 - **Nils Lindquist's ward:** he is proud of his wife and says she never misses a night.
 - **Dot's room (from event 2):** bruises that don't fit a simple fall, two hand-shaped marks high on her back, according to the nurse.
 - **Dot's pocketbook (from event 2):** a note to Tom. "I told the two of them about her drawings. It isn't in what they wrote. I have to be sure which."
-- **Asking the nun who else has visited Dot:** two very polite inspectors, on different days. One brought flowers and one brought candy, and she has forgotten which was which.
+- **Asking the nun who else has visited Dot:** two very polite inspectors, on different days. One brought flowers and one brought candy, and she has forgotten which was which. If the player has put a guard on Dot's door or had visitors stopped, they still came, once each, and left their gifts at the desk. The book says so.
 
 ## Objects here
 

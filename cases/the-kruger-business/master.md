@@ -119,31 +119,33 @@ The character, scene and object sheets refer to events by number. This is where 
 
 - **Begins when:** the game starts.
 - **Situation:** Day 1. Tom has just been given the case and is typing his recusal.
-- **Question:** at first, "What happened to Greta, and can I get her drawings out of that desk?" Once the drawer is found empty, "Who could have taken them, and which way did they go?" Don't tell the player that the drawings are gone before Tom sees it.
+- **Question:** at first, "What happened to Greta, and can I get her drawings out of that desk?" Once the drawer is found empty, "What kind of person could have taken them, and which way did they go?" Don't tell the player that the drawings are gone before Tom sees it.
 - **Events:**
   - The opening scene: Dot stops him. On her way out she says, "And get her drawings out of that desk before they do. You're in there."
   - Early on, once, in passing: a letter from Ernest is on Tom's desk, two weeks old and not answered yet. It is a joke about the food at Anzio. Pruitt asks how the twin is.
-  - Stone introduces himself, and offers his reports and his time. Riordan is with him, and is just leaving.
-  - **The first day is short.** Let the player make one or two moves of their own after the opening. Then tell the rest of the day as a cut scene and stop at Greta's desk the next morning. It covers: the desk is locked, and Whitcomb has ordered that nobody opens it until he is there himself; Tom can't insist without saying why he cares; the interviews are still going on; Fitch keeps the whole squad until midnight, going over the clerks' files, so nobody can watch the desk.
-  - **From the next morning (Day 2 on):** the desk, the gallery, the interview list and the reports are all available.
+  - Stone introduces himself, and offers his help and his time. Riordan is with him, and is just leaving.
+  - **The first day is short.** Let the player make one or two moves of their own after the opening. By then Tom has learned that the desk is locked, that Whitcomb has ordered that nobody opens it until he is there himself, and that Tom can't insist without saying why he cares. Fitch wants the whole squad until midnight, going over the clerks' files.
+  - **Stop once before the night,** and ask what Tom wants to do about the desk. Whatever the player arranges is done, and it is worth something. Dot will sit near it until nine, when the night foreman sends her home. A clerk or a guard will look over now and then, and sees it shut every time. If Tom slips away from Fitch himself, he can stay until nine, and Fitch has him telephoned for. Each of these tells the player that the drawer was still locked at nine. Then tell the night as a cut scene and stop at the desk the next morning.
+  - **From the next morning (Day 2 on):** the desk and the gallery are available. Stone lends his key for the day, and wants it back by evening.
+  - **Not before Episode 4:** who questioned Dot, the interview list and the reports. Fitch has them all on his desk and isn't lending them. Asked before then, the clerks, Stone and Riordan say that the inspectors went through everybody in pairs, all day long. Nobody lies about it.
   - Event 1, first thing on Day 2: Whitcomb puts his key in the lock and finds it already open. The drawer is empty. Play resumes here, with the second question.
 - **Answer:** an inspector took them, out through the lookout gallery. (Not which one. Whatever name is offered, Tom says he can't prove which, and the name isn't counted either way.)
 - **Evidence needed, both parts:** the loose page in the gallery; and either that only inspectors have gallery keys, or that the drawer was opened with a key and inspectors hold a master.
 - **Hints:**
-  - On Day 1, a request for a hint or the answer brings on the next morning instead, and isn't counted.
+  - On Day 1, a request for a hint or the answer brings on the stop before the night and then the next morning instead, and isn't counted.
   1. Look hard at the lock as well as the drawer. Was it forced?
   2. The drawer was opened with a key. Ask who has a key that fits every desk, and where else those people can go.
-  3. Borrow Stone's key to the walkway above the sorting floor, bring a light, and search the floor near the second stair.
+  3. Borrow a key to the walkway above the sorting floor, bring a light, and search the floor near the second stair. You don't need a name. You need the kind of person, the way out, and how you know.
 - **Closes on:** Tom at the slots, looking down at Greta's table, where somebody else is sitting. One of nine men did this, and he has been having coffee with them.
 
 ### Episode 2: The Vault
 
 - **Begins when:** Episode 1 is solved.
-- **Situation:** everyone says that Greta emptied the envelope in the vault that night. Brandt says so, and Fitch says so louder.
+- **Situation:** everyone says that Greta emptied the envelope in the vault that night. Brandt says so, and Fitch says so louder. The log says that Mrs. Lindquist locked up and kept the key, and Fitch says that a girl who could steal the papers could steal a key.
 - **Question:** What really happened at the vault on the night Greta vanished?
 - **Events:** none that force the player. Brandt wants to know why Tom is looking at drawers when there was a vault.
 - **Answer:** Clara Lindquist wasn't there. Greta locked up alone, as she was told, and nobody opened the envelope: its seal was whole in the morning.
-- **Evidence needed, both parts:** that Clara was away (the visitors' book, or her own admission), and that the seal was whole (Clara, Whitcomb or Brandt).
+- **Evidence needed, both parts:** that Clara was away (the visitors' book, or her own admission), and that nothing left the envelope in the vault (the seal was whole, by Clara, Whitcomb or Brandt; or it weighed the same in the ledger and on the Army's scale).
 - **Hints:**
   1. The log says who locked the vault. Does everybody who was there that night say the same?
   2. Ask the night clerk in the registry section about Mrs. Lindquist, and ask Major Brandt about the seal.
@@ -157,7 +159,7 @@ The character, scene and object sheets refer to events by number. This is where 
 - **Question:** What happened in the lookout gallery late on Tuesday night?
 - **Events:** the lock on the gallery is changed, on Whitcomb's orders, once the loose page has been found. Stone hates to think it of him.
 - **Answer:** two men were there. Whitcomb sat there in the dark, because he is losing his sight. Another man passed him with something flat under his arm and wished him good evening. Whitcomb couldn't see who it was.
-- **Evidence needed:** Whitcomb's own account, which he gives once he cracks. The player must say why he couldn't name the man. The second man's name isn't part of the answer. If the player offers one, Tom says that Whitcomb can't swear to it and neither can he, and it isn't counted as wrong.
+- **Evidence needed:** Whitcomb's own account, which he gives once he cracks. The player must have said why he couldn't name the man, to anyone at all, Whitcomb included. If the player wants to keep Whitcomb's eyes out of it with Pruitt, that is fine: "He has a reason, and it isn't going in a report," is enough, and Pruitt doesn't ask twice. The second man's name isn't part of the answer. If the player offers one, Tom says that Whitcomb can't swear to it and neither can he, and it isn't counted as wrong.
 - **Hints:**
   1. Watch what Whitcomb does with a piece of paper when you give him one.
   2. He touches the door frames, and he gets Stone to read to him. What is he afraid that you'll notice?
@@ -167,16 +169,16 @@ The character, scene and object sheets refer to events by number. This is where 
 ### Episode 4: The False Call
 
 - **Begins when:** Episode 3 is solved.
-- **Situation:** Dot has gone quiet. If Tom hasn't told her that the portfolio is gone, she has been to the desk herself.
+- **Situation:** Dot has gone quiet. If Tom hasn't told her that the portfolio is gone, she has been to the desk herself. Fitch has finished with the interview list and the reports, and they are back in the inspectors' office, with copies on Pruitt's desk. Dot has read hers. From now on she says who questioned her, if asked. See her sheet.
 - **Question:** Who hurt Dot, and why? (Ask it only after she falls. Until then the question is what is the matter with her.)
 - **Events:**
-  - Event 2: out of sight, she asks Stone whether he told anyone else about the drawings. Don't narrate that. Then she leaves a message at Tom's office: "It's about the drawings. Call me." That evening she goes down the station stairs. The player can't prevent this, and the narration doesn't blame him for it.
-  - **How it happens:** late that afternoon the telephone in the registry cage rings for Dot. A polite voice says there is a telegram for her at her mother's house, from the War Department. It is Kranz. She has four brothers in the service, and she runs for the elevated without her coat. No warning the player gave her could hold against that. At the top of the station stairs, in the rush-hour crush, somebody shoves her.
+  - Event 2: out of sight, she asks Stone whether he told anyone else about the drawings. Don't narrate that. Then she leaves a message at Tom's office: "It's about the drawings. Call me." That evening she goes down the station stairs. The player can't prevent this, and the narration doesn't blame him for it. **But anything he did to protect her counts.** If he warned her, had her watched, or went with her, somebody reached her at once, and the doctor says that ten more minutes on that landing would have killed her. Say so.
+  - **How it happens:** late that afternoon the telephone in the registry cage rings for Dot. A young man, minding his manners as if he were reading off a card, says there is a telegram for her at her mother's house, from the War Department. It is Kranz. The clerk who picked up the telephone says it was nobody from the building. She has four brothers in the service, and she runs for the elevated without her coat. No warning the player gave her could hold against that. At the top of the station stairs, in the rush-hour crush, somebody shoves her.
   - **Wherever Tom is, it still happens.** If he isn't with her, he finds her message and then the hospital calls. If he is with her, she can't think about anything but her brothers, and he is two steps behind her when she goes. He sees a leather jacket in the crowd, and with one lung he can't catch it. If she is staying with the Krugers or being watched, the call finds her at work all the same. There was no telegram. All four brothers are well.
   - The note in her pocketbook at the hospital, addressed to Tom: "I told the two of them about her drawings. It isn't in what they wrote. I have to be sure which."
   - Event 3: Pruitt confronts Tom, straight from the hospital, the same night. It can come earlier if Tom shows him the ring. If the player lies to him, he asks again the next day, until he gets the truth.
-- **Answer:** she was pushed, by a fair young man in a leather jacket, after a false telephone call. It was because of what she told the inspectors about Greta's drawings. Two men questioned her, Stone and Riordan, and their report leaves the drawings out. One of them is behind it. Don't say or suggest which.
-- **Evidence needed, both parts:** that it was no accident (the nurse, the ticket agent, the false telegram, or Tom's own eyes), and that it goes back to the two inspectors (Dot's note or her own words, with the interview list or the report). A player who names only one of the two is told that Tom can't prove which.
+- **Answer:** she was pushed, by a fair young man in a leather jacket, after a false telephone call. It was because of what she told the inspectors about Greta's drawings. Two men questioned her, Stone and Riordan, and their report leaves the drawings out. One of them is behind it. Don't say or suggest which. If the player says that the inspector pushed her himself, the why is right and the hands are a guess: say so.
+- **Evidence needed, both parts:** that it was arranged (the false telephone call, or the young man in the leather jacket, from the ticket agent or Tom's own eyes; the nurse alone shows a push, but not who), and that it goes back to the two inspectors (Dot's note or her own words, with the interview list or the report). A player who names only one of the two is told that Tom can't prove which.
 - **Ends when:** the question is answered and Pruitt has the truth. The two can happen in one conversation.
 - **Hints:**
   - Before she falls, a request for a hint or the answer brings event 2 on instead, and isn't counted.
@@ -191,6 +193,7 @@ The character, scene and object sheets refer to events by number. This is where 
 - **Situation:** Dot can't speak. The city is getting ready for Easter. Pruitt can now help with anything, on the record or off it.
 - **Question:** How did Greta leave the building that night?
 - **Events:**
+  - The episode opens on the Saturday before Easter. If there are days to fill, tell them in one paragraph: Dot's bedside, Fitch's meetings, a city buying hats.
   - Event 4: the telegram, soon after the episode begins. Let the player set the pace afterward.
   - Joe Novak comes back from leave. He had been seeing his boy off to sea since Day 2.
   - Joe's log has three cars for that Monday night, and he saw a girl get into each one. The player has to work out which was Greta's. See the loading dock. Pruitt can trace one number quickly. Three would take him a month, so he asks which one, and why.
@@ -198,7 +201,7 @@ The character, scene and object sheets refer to events by number. This is where 
   - Event 5: given the right license number, Pruitt matches it to a batch of stolen gasoline coupons.
 - **If the player asks who owns the car:** Pruitt has written to the state office in Springfield. The city, the ration board and the district office all say to ask Springfield. The answer comes in Episode 6. Don't give Kranz's name or Johnsburg before then. The player must not reach the farm before the letter is mailed.
 - **Answer:** she didn't run. A young man waited for her at the loading dock, told her something that made her hurry, and drove her away. His license number can be traced.
-- **Evidence needed, both parts:** the right car, and why it is the right one (she locked the vault at ten; or the driver matches the telephone man, or the man at the station), and one thing that shows she didn't plan to go (the telephone man, the ring, her bankbook or her coat; from Episode 6, her father's good health as well).
+- **Evidence needed, both parts:** the right car, and why it is the right one (she locked the vault at ten; or the driver matches the telephone man, or the man at the station), and one thing that shows she didn't plan to go (the telephone man, the ring, her bankbook, her coat, the portfolio she left in the desk, or anything else as sensible; from Episode 6, her father's good health as well). If this part is missing, Tom says that he knows how she left and can't yet show that she didn't mean to.
 - **Hints:**
   1. She left somehow. Somebody works the doors at night.
   2. Joe Novak is back on the loading dock. He keeps a log, and he hates waste.
@@ -221,9 +224,9 @@ The character, scene and object sheets refer to events by number. This is where 
   - **Losing point A** (below).
   - Event 8: the farmhouse.
   - **Losing point B** (below).
-  - In the car Greta tells Tom two things: the ring knew what she had told only Dot, and they called her "the bad order piece."
+  - In the car Greta tells Tom two things: the ring knew what she had told only Dot, and they called her "the bad order piece." If Tom mentions the half-burned draft or Argentina, she says, "My cousins are in Milwaukee, Thomas. They've never been farther than Kenosha."
 - **Answer:** no. It says she broke the seal in the vault, and the seal was whole. Somebody else wrote it, and practiced her hand to do it.
-- **Evidence needed:** the seal, or the two weights; and one more of these: Clara's remark about the semicolon, the half-burned draft, Greta's own account. The player can give the answer at any time, to Pruitt.
+- **Evidence needed, both parts:** the seal, or the two weights; and one thing that shows the words aren't hers: the semicolons (the player's own comparison with something she wrote, or Clara's remark), the half-burned draft, or Greta's own account. The player can give the answer at any time, to Pruitt. If the player says that she wrote it with somebody standing over her, the first part is right and the hand is a guess: say so.
 - **Ends when:** Greta is under arrest, safe, and on the way to Chicago, and the question is answered.
 - **Hints:**
   1. What does the confession say she did to the envelope? You know what the envelope looked like the next morning.
@@ -236,24 +239,24 @@ The character, scene and object sheets refer to events by number. This is where 
 - **Begins when:** Episode 6 is solved.
 - **Situation:** the evidence against Greta has never looked better. Four microdots on the portfolio, twelve missing pages, and half a letter.
 - **Question:** Stone or Riordan?
-- **Keep it moving.** Friday is a cut scene: the drive back, the laboratory, Brandt's parcel (the number of missing pages, and the wrapper, if Tom doesn't have them), the call to New Orleans, a polite request from Stone to see the prisoner, and Pruitt's refusal over a form. Stop if the player wants to count pages or act on a suspicion. Play resumes on Saturday morning with three things worth doing: Omaha's answer, Riordan's nights and Dot's bedside. Any other errand (rooms, fingerprints, passports, stations) gets one or two sentences and its answer from "Likely questions."
+- **Keep it moving.** Friday is a cut scene with only four things in it: the drive back, the laboratory's four specks, Riordan lighting somebody's cigarette, and a polite request from Stone to see the prisoner, which Pruitt refuses over a form. Stop if the player wants to act on a suspicion. Play resumes on Saturday morning at Tom's desk. Brandt's parcel is on it (the number of missing pages, and the wrapper, if Tom doesn't have them), Pruitt, who telephoned New Orleans on Friday, is telephoning again, and a letter from Omaha lies in his tray with the rest of the mail. Mention all of these once, evenly. Louise Kruger is downstairs with a small bag for Greta, if Tom has never met her or if he asks. Don't add up the pages for the player. Any other errand (rooms, fingerprints, passports, stations) gets one or two sentences and its answer from "Likely questions."
 - **Events:**
   - Pruitt telephones New Orleans, where the ship mail for Argentina is examined, and asks the censors to hold the letter.
   - **If the player asks for a watch on either man,** or for the letter to be kept from them, Pruitt agrees to try. "On what evidence? I'll do it, but I would like to have some." If the player has the weights, Pruitt believes it at once, but Fitch won't move against an inspector while he has a signed confession. Either way, Pruitt puts a man on the front door of the post office, and Stone leaves by the gallery's street stair. He tells the censors to give the letter to nobody but the Bureau, and the man on duty writes it on a slip that the Sunday clerk doesn't find. Stone still gets away. Tell none of this until Dot has named him. Until then, the man on the door has seen neither of them come out.
-  - On Saturday, Omaha answers about Stone's job history. (If the player never asked about the inspectors, Pruitt wrote on his own, about all of them.) From four o'clock Riordan can be found at the piano in the Lakeland Hotel.
-  - **The match.** The first time in this episode that Tom talks to Riordan, or on Friday in the cut scene if he doesn't, Riordan lights somebody's cigarette, and the matchbook says LAKELAND HOTEL, MUSIC NIGHTLY. Describe it among the other things on his desk, and don't dwell on it.
-  - **If the question is answered before midnight,** tell the evening as a cut scene: Pruitt believes it, Fitch won't hear of it, nobody can find Stone, and Tom sits down by Dot's bed. If the player wants to do something else first, let them.
-  - Event 9: Dot opens her eyes around noon. She says one word, "Greta," and the doctor gives her something for the pain that puts her under again. She can't answer questions or signals, and the doctor won't have her woken. The hospital telephones everyone on the case, Stone and Riordan included.
-  - **The naming moment.** Dot wakes in the early hours of Sunday, once the question has been answered. Tom has just worked out whose name he expects, and she says it: "That nice inspector." She says it was Stone. "The other one wasn't there. He'd gone out to use the telephone."
+  - On Saturday, Omaha answers about Stone's job history. (If the player never asked about the inspectors, Pruitt wrote on his own, about all of them.) The player has to ask about the letter or open it. If the question is answered without it, Pruitt reads it to Tom that night, in Brandt's office. From four o'clock Riordan can be found at the piano in the Lakeland Hotel.
+  - **The match.** It is always in the Friday cut scene. On the post office steps Riordan lights somebody's cigarette, and the matchbook says LAKELAND HOTEL, MUSIC NIGHTLY. Mention it with whatever else he is doing, and don't dwell on it.
+  - **If the question is answered before midnight,** stop once and ask what Tom wants to do about him tonight. Pruitt believes it and Fitch won't hear of it. Anything the player tries (his rooms, the stations, a man on his door) gets a sentence or two and finds nobody. See losing point C for the stations. Then tell the rest of the evening as a cut scene, and Tom sits down by Dot's bed.
+  - Event 9: Dot opens her eyes around noon. She says one word, "Greta," and the doctor gives her something for the pain that puts her under again. She can't answer questions or signals, and the doctor won't have her woken. The hospital telephones everyone on the case, Stone and Riordan included. If Tom goes there, the nun says that both of them telephoned back inside the hour, to ask what she had said.
+  - **The naming moment.** Dot wakes in the early hours of Sunday, once the question has been answered. Tom has just worked out whose name he expects, and she says it: "That nice inspector." She says it was Stone. "The other one wasn't there. He'd gone out to use the telephone." Then: "I asked him, Tom. I asked him if he'd told anybody. I wanted to be fair."
   - Pruitt starts calling New Orleans again, and gets an empty desk.
   - **Losing point C** (below).
 - **Answer:** Stone. Riordan was at the piano when the portfolio was taken, and on the telephone when Dot talked.
-- **Evidence needed, both parts:** something against the man named (for Stone, Omaha's answer, or Riordan's account of the half hour), and something that clears the other one (for Riordan, the piano and the hotel's pay book). With only one part, whichever it is, Pruitt says: "That tells me about one of them. What do I know about the other?" A name without evidence gets the same reply whichever name it is: "That's a name. What have I got to go with it?" Don't confirm or deny it.
+- **Evidence needed, both parts:** something against the man named (for Stone, Omaha's answer, or Riordan's account of the half hour), and something that clears the other one (for Riordan, the piano and the hotel's pay book). With only one part, whichever it is, Pruitt says: "That tells me about one of them. What do I know about the other?" A name without evidence gets the same reply whichever name it is: "That's a name. What have I got to go with it?" Don't confirm or deny it, and don't count it.
 - **Ends when:** the question is answered and Brandt picks up his telephone.
 - **Hints:**
   1. Two men, and each has told you where he was. Has anybody else told you the same?
-  2. One of them carries matches from a hotel. The other one has a past in Nebraska, and Pruitt has mail. You need to know about both.
-  3. Go to the Lakeland Hotel after four on Saturday and listen to the piano, and ask to see the hotel's pay book. Read Pruitt's letter from Omaha. When you know the name, go to Major Brandt and tell him everything, because he has airplanes.
+  2. One of them carries matches from a hotel. The other one has a past in Nebraska. You need to know about both, and somebody has written to Pruitt about one of them.
+  3. Go to the Lakeland Hotel after four on Saturday and listen to the piano, and ask to see the hotel's pay book. Then ask Riordan whether he was in the room the whole time Dot was talking. Read Pruitt's letter from Omaha. When you know the name, go to Major Brandt and tell him everything, because he has airplanes.
 - **Closes on:** the airplane, and Tom's lung complaining about the altitude.
 
 ### Episode 8: New Orleans
@@ -263,11 +266,19 @@ The character, scene and object sheets refer to events by number. This is where 
 - **Question:** Can I prove it, and can I stop him? (This is the formal accusation. See `GAME_MASTER.md`.)
 - **Events:**
   - The censor station: "It's you." The register.
-  - The docks: Tom gets there first.
+  - The docks: Tom gets there first. If the player asks for the woman from the censor station to come along, she comes, and can swear to Stone's signature. If he asks for the ship to be held, the officer will wait for the customs man's word and nobody else's. If the customs man searches Stone's bag, there is nothing in it but shirts: the letter is in his coat.
   - **Losing point D** (below).
-- **The formal accusation.** Stone is held in New Orleans over the letter. Tom telephones Pruitt, who has two things for him: Stone never reported to anyone, at the Bureau or the Post Office, that he was going for the letter or had it, and Hedwig Brauer has confessed. Then ask the player to make the accusation. If the case is weak, say so. Tom goes back to Chicago with Stone still in custody, and the player can revisit any place and person there before trying again. Nothing more can be lost.
+- **The formal accusation.** Stone is held in New Orleans over the letter. Tom telephones Pruitt, who has two things for him: Stone never reported to anyone, at the Bureau or the Post Office, that he was going for the letter or had it, and Hedwig Brauer has confessed. Then ask the player to make the accusation. Pruitt writes it down, and then asks about each link the player left open, one at a time:
+  1. "When did the pages leave the envelope?"
+  2. "Who could carry her portfolio out of that building?"
+  3. "Who knew that there was a portfolio?"
+  4. "I have her confession here. Why shouldn't I believe it?"
+  5. "What did he do about the letter?"
+  6. "And why would a postal inspector do any of this?"
+
+  Skip any that the player has already covered. The hardest is the last, because the name alone isn't enough. If the player gives only the name, Pruitt says, "Half of Illinois changed its name in 1918. What else?" If a link is still open at the end, Pruitt says which question it was. Tom goes back to Chicago with Stone still in custody, and the player can revisit any place and person there before trying again. Nothing more can be lost.
 - **Answer:** the full solution, above.
-- **Evidence needed:** the proof chain, below. What the player proved or was told in earlier episodes counts, and doesn't have to be found again, but the player still has to name it.
+- **Evidence needed:** the proof chain, below. Whatever the player proved or was told in an earlier episode counts as soon as they give the right answer to Pruitt's question. They don't have to repeat the evidence for it.
 - **Hints:**
   1. You can't outrun him. You don't have to. He can explain that letter to you, but could he explain it to a customs man?
   2. Ask him for the letter out loud, in front of witnesses, and say no to whatever he offers.
@@ -286,14 +297,15 @@ Told by Tom, not played, in his own voice and not as a list. Include:
 - **Lindquist** keeps her post. **Whitcomb** retires on his full pension in the winter. **Riordan** keeps his badge, because Whitcomb says he never heard a word about any piano.
 - **The file** says it was carelessness. On the sixth of June the invasion goes in, and the Germans never read those papers. Ernest would have laughed himself sick.
 
-It opens with Hedwig Brauer's confession and the two halves of the proof: Stone's name in the register, and hers on every page.
+It opens with Hedwig Brauer's confession and the two halves of the proof: Stone's name in the register, and hers on every page. If Tom ever suggested showing her the drawing of her hands, Pruitt gives him the credit. Stone's training in Hamburg is something Tom learned later, from the Army.
 
 ## Cut scenes
 
 Tell these straight through, without stopping for the player, and then hand the story back at the next real choice. See "Cut scenes" in `GAME_MASTER.md`.
 
 - **Any trip across town,** and the drive to Johnsburg.
-- **The first night** (Episode 1): Fitch's meeting, and the walk home.
+- **The first night** (Episode 1): Fitch's meeting, and the walk home, once the player has said what to do about the desk.
+- **The week before Easter** (Episode 5): one paragraph.
 - **Waiting:** for Pruitt's lists, for Springfield, for the laboratory, at a hospital bed.
 - **Dot's fall** (Episode 4), from the telephone call to the hospital corridor.
 - **Easter Sunday** (Episode 5): one short paragraph.
@@ -314,6 +326,7 @@ Answers to things a player may ask that no sheet covers. None of them points to 
 - **Fingerprints?** Greta's are on the portfolio. From event 8, Hartwig's thumb is on the confession and on the portfolio. Stone's and Riordan's are nowhere they shouldn't be.
 - **Who marked the timetable?** Nobody whose hand Tom has seen. After event 8 it matches Kranz.
 - **Where were Stone and Riordan when Dot fell?** Each says he was at home. Stone's landlady and Riordan's sister both think so, and neither is sure of the time.
+- **Did Dot speak to an inspector on the Saturday she fell?** They were in and out of the cage all day, and she speaks to everybody. Nobody noticed.
 - **Did either of them step out while Dot was talking?** Both say it was a long afternoon and people came and went. Neither says more.
 - **Where were the other inspectors on Tuesday night?** Home, by the word of wives, children and one bowling team.
 - **Is there a second key to the vault?** In the postmaster's safe, in a sealed envelope. The seal is whole.
@@ -322,7 +335,7 @@ Answers to things a player may ask that no sheet covers. None of them points to 
 
 ## Losing points and checkpoints
 
-**Checkpoints:** the start of every episode, and just before each losing point. Before a losing point, say only that it is a checkpoint. Don't write out a summary.
+**Checkpoints:** the start of every episode, and just before each losing point. Don't announce them, and don't write out a summary at a losing point.
 
 A choice loses only if it is on this list or plainly amounts to the same thing. Any other sensible plan that achieves what the winning choice achieves also wins. Give the warning first, every time. If the player starts toward a losing choice, give the warning once more in different words before it costs him anything.
 
@@ -330,16 +343,16 @@ A choice loses only if it is on this list or plainly amounts to the same thing. 
 
 - **The moment:** Friday morning. The case is closed, and Pruitt's three slips are on the desk.
 - **Warning:** Pruitt squares the confession on the desk. "This is an ending. If anyone has her, I don't think they mean to keep her once it has been read."
-- **Wins:** going to Johnsburg now, with Pruitt and men, whatever Fitch says.
+- **Wins:** going to Johnsburg now, with Pruitt and men, whatever Fitch says. Pruitt finds the men. Brandt won't lend soldiers, because his orders are to take her himself.
 - **Loses:** arguing it out with Fitch first; writing the report first; waiting for permission. (If the player tells an inspector where he is going, it makes no difference. Greta's move is already ordered, and Tom leaves at once.)
 - **The loss:** an empty house, a cold stove, a nailed window. Tom fails to save Greta.
 
 ### B. The back bedroom (Episode 6)
 
 - **The moment:** Tom finds Greta, with four of the Bureau's men behind him.
-- **Warning:** she calls him Agent Garrity. Pruitt, very quietly: "They have a signed confession, Tom. If you're off this case, who has her then?"
-- **Wins:** arresting her and keeping the secret.
-- **Loses:** telling the men the truth; refusing to arrest her; trying to slip her away.
+- **Warning:** she calls him Agent Garrity. Pruitt, very quietly: "They have a signed confession, Tom. If you're off this case, who has her then?" He says that much and no more. Don't have him suggest what to do.
+- **Wins:** arresting her and keeping the secret. Taking her into the Bureau's custody by any other name, as a witness say, wins too, as long as he keeps the secret: Pruitt has a form that needs one word on it, the word is "arrested," and Tom signs.
+- **Loses:** telling the men the truth; refusing to take her in; handing her to the Army; trying to slip her away.
 - **The loss:** Tom is sent home by nightfall and Greta is handed to people who think the case is solved.
 
 ### C. The hour before dawn (Episode 7)
@@ -358,6 +371,7 @@ A choice loses only if it is on this list or plainly amounts to the same thing. 
 
 - **The moment:** Stone comes along the wharf with the letter in his coat.
 - **Warning:** Tom is still short of breath from the taxi. The gangway is twenty feet long, and past the top of it is Argentina.
+- **The bargain:** Stone's silence about Greta for his passage. He doesn't know that Pruitt and Brandt have been told. If Tom says so, or refuses, Stone tries once more: "They'll have to try her, Tom. How will it look, when they hear who arrested her?"
 - **Wins:** making Stone account for the letter in front of the customs man and the ship's officer, and turning down his bargain. Arresting him there, in front of them, including taking hold of his arm or cuffing him, leads to the same scene: he calls it a misunderstanding, makes his offer under his breath, and the customs man asks to see what he is carrying.
 - **Loses:** taking the bargain; chasing him, or going for him before the two men have heard about the letter; letting him go aboard; speaking to him alone and letting him walk on.
 - **The loss:** the letter goes with him, or into the river, where no one can prove what it was.
@@ -385,7 +399,7 @@ Each link has at least three. "From" says when the clue can first be found.
 |------|-------|------|
 | Every witness says nobody counted the pages before the sealing. | The sorting table clerks, Lindquist, Stone himself | Start |
 | The seal was whole the next morning. | Lindquist, Whitcomb, Brandt | Start |
-| **The weights don't match.** Greta's note on the wrapper: 1 pound 6 ounces. The vault ledger, after the sealing: 1 pound 5 ounces, new wrapping and all. It should have been heavier. | The wrapper is with Brandt. The ledger is in the registry section. | The ledger, Start. The wrapper, event 7 on. |
+| **The weights don't match.** Greta's note on the wrapper: 1 pound 6 ounces. The vault ledger, after the sealing: 1 pound 5 ounces, torn wrapper and new envelope and all. It should have been heavier. | The wrapper is with Brandt. The ledger is in the registry section. | The ledger, Start. The wrapper, event 7 on. |
 
 Nobody has noticed the weights because the Army holds one record and the Post Office holds the other.
 
@@ -403,10 +417,10 @@ Nobody has noticed the weights because the Army holds one record and the Post Of
 | Clue | Where | From |
 |------|-------|------|
 | The ring knew things Greta had told only Dot. | Greta | Event 8 |
-| "I answered their questions, same as everybody." | Dot | Day 2 on. On Day 1 she says only that they are being called in one by one. |
-| The interview list: Stone and Riordan had the registry cage. | The inspectors' office | Day 2 on |
-| **The report on Dot leaves out the drawings,** though she told the inspectors about them. Both men initialed it. | The inspectors' office; Dot | Day 2 on |
-| **Riordan was out of the room** for the first half hour. Dot was alone with Stone. | Riordan, once he cracks | Saturday of event 9 |
+| "I answered their questions, same as everybody." | Dot | Day 2 on. She names the two inspectors from Episode 4. |
+| The interview list: Stone and Riordan had the registry cage. | The inspectors' office; Pruitt | Episode 4 |
+| **The report on Dot leaves out the drawings,** though she told the inspectors about them. Both men initialed it. | The inspectors' office; Pruitt; Dot | Episode 4 |
+| **Riordan was out of the room** for the first half hour. Dot was alone with Stone. | Riordan, once he cracks and if asked | Saturday of event 9 |
 | "That nice inspector." | Dot | Event 9 |
 
 ### Link 4: taken, held and forged
@@ -418,6 +432,7 @@ Nobody has noticed the weights because the Army holds one record and the Post Of
 | Greta left behind her bankbook, her winter coat and, in a paint tin, her engagement ring. Only Tom knows what the ring means. | Greta's room | Start |
 | The planted evidence is too neat: new bills in order, and a New Orleans timetable marked in someone else's hand. | Greta's room | Start |
 | The confession says she opened the envelope in the vault that night. The seal and the weights say no one did. | The confession | Event 7 |
+| Its semicolons are all in the wrong places. Greta's aren't. | The confession, beside her note in the damaged mail record or her letters to her parents; Clara | Event 7 |
 | The family has no one in Argentina. | Greta's parents | Start; matters from event 8 |
 | The half-burned practice sheet. | The Brauers' stove | Event 8 |
 | Hedwig Brauer's confession. | Pruitt | Event 10 |
@@ -458,7 +473,7 @@ This isn't part of the verdict, but the player has to find it to reach event 8.
 By event 8 a careful player has it down to two men, Stone and Riordan. Both handled the loose papers, both questioned Dot, both have gallery keys, and both have polite voices. Two things can separate them before Dot speaks, and both come on the Saturday of event 9:
 
 - Omaha's answer about Stone's false job history.
-- Riordan at the piano, whose alibi clears him and who says that Stone was alone with Dot.
+- Riordan at the piano, whose alibi clears him and who says, if asked, that Stone was alone with Dot.
 
 Omaha's answer isn't enough alone. The player also has to clear Riordan. Don't favor either man in the narration.
 
@@ -476,7 +491,7 @@ If the player accuses either man before then, see "Consequence of a wrong accusa
 | The planted evidence in her room. | Greta | Mrs. Pell's telephone man; the things Greta left behind. |
 | The half-burned draft and the portfolio's microdots. | Greta | Her parents; Hedwig Brauer. |
 | Dot knew everything the ring knew. | Dot | The ring tried to kill her. |
-| Riordan sealed the envelope, questioned Dot, slips out through the gallery with something flat under his arm, has new bills in his desk, and lies about his nights. | Daniel Riordan | The hotel's pay book. He was playing the piano when the portfolio was taken. |
+| Riordan sealed the envelope, questioned Dot, is seen leaving by the gallery stair with something flat under his arm, has new bills in his desk, and lies about his nights. | Daniel Riordan | The hotel's pay book. He was playing the piano when the portfolio was taken. |
 | Brandt is hiding something. | Samuel Brandt | He was not in Chicago on Day 0, as the soldier at his door will say. What he hides is his orders and his son. |
 
 Whitcomb is the strong one early, Riordan late. The confession is strong for everyone but Tom.
@@ -486,7 +501,7 @@ Whitcomb is the strong one early, Riordan late. The confession is strong for eve
 A wrong accusation never ends the game. It costs somebody something, Tom has to live with it, and play goes on.
 
 - **Frank Whitcomb:** Fitch has him suspended by lunchtime. Pruitt finds the eye doctor by supper. Whitcomb is let back in, but now the whole office knows about his sight. He tells Tom what he heard in the gallery, and he tells it without looking at him.
-- **Daniel Riordan, or Harold Stone, until Episode 7 is solved:** give the same answer for both, and don't tell the player whether it is right. Fitch won't move against a federal inspector on this. "You've got two of them at that table and two of them in that room. Which one, Garrity, and how do you know?" Both men stay courteous. This replaces the usual verdict.
+- **Daniel Riordan, or Harold Stone, until Episode 7 is solved:** give the same answer for both, and don't tell the player whether it is right. Fitch won't move against a federal inspector on this. "You've got two of them at that table and two of them in that room. Which one, Garrity, and how do you know?" Both men stay courteous. This replaces the usual verdict. **Before Episode 4,** Fitch says only, "You've got two of them at that table. Which one, Garrity, and how do you know?"
 - **Clara Lindquist:** she is walked off the floor in front of her clerks. The hospital's book clears her the same day. She comes back, and calls him "Agent" from then on. She still answers every question exactly.
 - **Major Brandt:** he laughs, once. Then he telephones Fitch, and Tom spends an hour on the carpet. Brandt's door is harder to get through for the rest of the episode.
 - **Dot:** before event 2, she slaps him, and then helps him anyway. After it, Pruitt looks at the hospital bed and says nothing at all.

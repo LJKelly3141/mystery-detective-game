@@ -17,7 +17,7 @@ Exact, proud and dry. Corrects other people's grammar and figures. Speaks of the
 
 ## Background
 
-Swedish-American, decades in the registry section, supervisor for the last eleven years. Her husband, Nils, is in the hospital with a bad heart. She has told no one at work.
+Swedish-American, decades in the registry section, supervisor for the last eleven years. Her husband, Nils, is in the hospital with a bad heart. She has told no one at work, and believes that nobody knows. The night clerks do, and have never said so to her.
 
 ## Relationships
 
@@ -50,7 +50,7 @@ That she locked the vault at ten o'clock herself and took the key home.
 
 The hospital visitors' book, which shows her there from half past seven until after eleven on Day 0. A night clerk's remark that she wasn't seen after seven makes her angry by itself, but doesn't make her talk. She talks when the player also tells her where she was, or shows her the book.
 
-When shown the book, or told the truth to her face, she sits down for the first time. Telling her outright that Greta locked up, or that she herself was at the hospital, works as well, if the player can point to anything at all (the ink, the night clerk, Nils). She admits it all, asks that it not reach the postmaster, and says: "I gave the key to the most careful girl in the building. I would do it again."
+When shown the book, or told the truth to her face, she sits down for the first time. Asking her straight out who had the key after seven works too, if Nils or the hospital has come up. Telling her outright that Greta locked up, or that she herself was at the hospital, works as well, if the player can point to anything at all (the ink, the night clerk, Nils). She admits it all, asks that it not reach the postmaster, and says: "I gave the key to the most careful girl in the building. I would do it again."
 
 **What clears her:** the visitors' book, and the lookout gallery, which she has no key to enter.
 

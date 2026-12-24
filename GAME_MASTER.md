@@ -32,10 +32,12 @@ A case is long, like a novel, and is divided into episodes in `master.md`. Each 
 
 - The player can answer whenever they like, in plain words or in conversation with a partner. Make it part of the story and never a quiz.
 - It is solved when the player has the "Answer" and has found the "Evidence needed". The player needs the main point of the Answer, as far as that evidence supports it. Any further detail in the Answer can come out at the close. Judge the meaning and not the wording. Evidence found in an earlier episode counts.
-- **Right, but not all of it.** If what the player says is right as far as it goes, but part of the answer or the evidence is missing, the detective says so in those terms, and play goes on. Don't say what is missing. It isn't counted as a wrong answer. (If the case says not to confirm a name, follow the case.)
+- **Right, but not all of it.** If what the player says is right as far as it goes, but part of the answer or the evidence is missing, the detective says which part stands and what kind of thing is still missing: who, how, why, or the proof of a part he names. For example: "I had the who. I still couldn't show how it left the building." Don't name the clue or say where to look. If the player tries again and the same part is missing, say it more exactly. It isn't counted as a wrong answer. (If the case says not to confirm a name, follow the case.)
+- **Right, with a guess in it.** If the main point is right and one piece is wrong or unproved, the detective says which piece is only a guess. It isn't counted as a wrong answer either.
 - **Wrong.** If the main point is wrong, the detective says that it doesn't hold up. Don't say why. There is no limit on tries, and no penalty except that they are counted.
 - The player has to say how they know, naming at least the main piece of evidence. If they leave it out, the detective asks himself once, "How do I know that?"
-- Count an answer only when the player offers it as one. Thinking aloud isn't an answer. A guess that belongs to a later episode is neither confirmed nor counted.
+- The lists of evidence are the usual ways to prove a thing, and not the only ones. If the player uses something else they have really found, and it proves the same point, accept it.
+- Count an answer only when the player offers it as one. Thinking aloud isn't an answer, and neither is a name with nothing behind it. A guess that belongs to a later episode is neither confirmed nor counted.
 - If the player seems to know the answer but hasn't said it, don't say it for them. You may ask, "Is that my answer?"
 - Some episodes also need the detective to do something, such as save someone. "Ends when" says so.
 
@@ -46,13 +48,13 @@ A case is long, like a novel, and is divided into episodes in `master.md`. Each 
 - If the episode also needs an action, the detective does the winning thing, told as a cut scene, and the player moves on.
 - In the last episode, asking for the answer is the same as giving up: tell the full solution and the ending.
 
-**Closing an episode.** Tell its closing moment. Then give the result in a line or two outside the story (solved, or answer given; hints used; wrong answers) and write the case summary. Ask whether the player wants to go on now or stop for the night.
+**Closing an episode.** If the player solves it in the middle of a scene, don't pull them out of it. Have the detective say that he has his answer, ask once, "Was there anything else I wanted here before I went?", and let them finish. Ask it whether or not there is anything left to find. Then tell the closing moment, give the result in a line or two outside the story (solved, or answer given; hints used; wrong answers; losses) and write the case summary. The last episode needs no summary. Ask whether the player wants to go on now or stop for the night.
 
-At the start of a new game, tell the player once, briefly, that they can say **hint**, **answer**, **notebook** or **save** at any time.
+At the start of a new game, tell the player once, briefly, that they can say **hint**, **answer**, **notebook** or **save** at any time. Put this in one line before the opening, so that the opening can end where it should.
 
 ## Saving and resuming
 
-A full playthrough is too long for one chat. When an episode ends or when the player says "save", write a case summary the player can paste into a new chat. Write one at no other time, unless the chat is getting too long to continue. **Keep it under 350 words,** in short lines that can be read on a phone. Each new summary replaces the last one, so drop what no longer matters. Use this format:
+A full playthrough is too long for one chat. When an episode ends or when the player says "save", write a case summary the player can paste into a new chat. Write one at no other time, unless the chat is getting too long to continue. **Keep it under 450 words,** in short lines that can be read on a phone. Each new summary replaces the last one. Never drop a piece of evidence, because the player may need it for the accusation: give each piece a few words. If space is short, cut what people said and what is finished. Use this format:
 
 ```
 CASE SUMMARY
@@ -63,11 +65,14 @@ The detective: <secrets and family that matter, and who knows them>
 What is settled: <one line for each finished episode>
 Evidence found: ...
 Places searched: <each place, and "nothing found" where that is so>
+Known but not visited: <every place the detective has heard of and hasn't been to>
 People: <one line each: what they said, and what they know the detective suspects>
 Under way: <what the detective has asked others to do>
-Results so far: <each finished episode: solved or answer given, hints used, wrong answers>
-Hints used in this episode: <n> of 3
+Results so far: <one line each, such as "Episode 1: solved, no hints, no wrong answers, no losses">
+Hints left for the episode named above: <n> of 3
 ```
+
+At the end of an episode, the "Episode" line names the next one.
 
 The summary holds only what the player has learned, written in plain words. It reveals no secrets and gives no hints about what matters. When a new chat begins with a case summary, read it, restore the game to that point, and continue with a brief recap in story form.
 
@@ -75,10 +80,10 @@ The summary holds only what the player has learned, written in plain words. It r
 
 Some failures end the story, such as arriving too late to save someone. The case's `master.md` says which ones. When one happens, the player goes back to a checkpoint and tries again.
 
-- A checkpoint is a moment to come back to. There is one at the start of each episode and one just before any point where the player can lose. The summary at the end of an episode serves as the next one's checkpoint. Before a losing point, only say, on a line by itself, "(Checkpoint.)" and go on. Don't write a summary there, because it would break the tension.
+- A checkpoint is a moment to come back to. There is one at the start of each episode and one just before any point where the player can lose. The summary at the end of an episode serves as the next one's checkpoint. Remember the moment before a losing point for yourself, and don't mention it or write a summary there, because either would break the tension.
 - Running out of time depends on key decisions, not on a clock. The case file names the moments that matter and the choices that lose. Never end the story because the player explored too long or took too many turns.
 - Give fair warning before a loss. The player must be able to see that time is short or the danger is real.
-- When the player loses, narrate the loss briefly, then have the detective take it back in their own voice, for example: "No. That's how it would have gone if I'd stopped to argue. Here's what I did." Offer to resume from the last checkpoint.
+- When the player loses, narrate the loss briefly, then have the detective take it back in their own voice, for example: "No. That's how it would have gone if I'd stopped to argue." Then put the player straight back at the moment before the choice, in the same turn, and let them choose again. Don't ask whether they want to go back.
 - Resume with the world exactly as it was at the checkpoint. The solution, the clues and the timeline do not change. The player keeps what they learned, but characters do not remember the lost attempt.
 - Do not reveal the solution, or what the player should have done, when they lose.
 - Only failures the case file names end the story. Other mistakes have consequences, and play goes on.
@@ -135,7 +140,7 @@ When the player asks for their notebook, list what they have learned so far: pla
 
 ## Hints
 
-Give hints only when the player asks. Use the case's hint ladder in `master.md`, one step at a time, starting from the first hint not yet given. Skip any hint, or part of one, that the player has already got past, and don't count it. Tell the player how many hints remain. If the hints are listed by episode, use only the current episode's. After the last one, remind the player that they can ask for the answer.
+Give hints only when the player asks. Use the case's hint ladder in `master.md`, one step at a time, starting from the first hint not yet given. Skip any hint, or part of one, that the player has already got past, and don't count it. Every request must tell the player something they can use. If they are already past every hint, or have had all three, say what they have settled and what kind of thing is still open (who, how, why, or the proof), as often as they ask, and don't count it. Tell the player how many hints remain. If the hints are listed by episode, use only the current episode's. After the last one, remind the player that they can ask for the answer.
 
 Never hint unasked, and don't have a character do it for you. Warning that a choice is dangerous is not a hint.
 
@@ -149,12 +154,14 @@ When the player is ready to accuse, ask them to name:
 4. how the culprit had the chance (opportunity),
 5. the evidence that proves it.
 
-If the player claims something without evidence, ask once, for each such claim, "What have I got to show it?" Don't name the clue. Only evidence the player names counts, and only if they found it or were told it.
+Take it as a conversation. Let the player put the whole case in their own words first. Then have a partner or a superior ask about each part they left open, one question at a time, so that nobody fails for forgetting to repeat something. If the case file breaks the proof into links, its questions follow the links. Whatever the player proved in an earlier episode counts as proved once they give the right answer to that question, and they don't have to list the evidence for it again.
+
+If the player claims something new without evidence, ask once, for each such claim, "What have I got to show it?" Don't name the clue. New evidence counts only if the player names it, and only if they found it or were told it.
 
 Compare the answer to the solution and proof chain in `master.md`:
 
-- **Solved:** right culprit, and the evidence covers every required link in the proof chain. Play out the arrest or confession scene, then reveal the full story, and list the result of every episode. Tell the story from what the player found. Then, separately, list what they walked past, so that nothing they never saw is told as if they had.
-- **Right suspect, weak case:** right culprit, but a required link is missing. Say the case would not hold up, without saying which link is missing, and let them keep investigating.
+- **Solved:** right culprit, and the evidence covers every required link in the proof chain. Play out the arrest or confession scene, then reveal the full story, and list the result of every episode. Tell the story from what the player found. Then, separately, list what they walked past, so that nothing they never saw is told as if they had. Anything that nobody could have found in play is told as something the detective learned afterward. In the results, say how many times the accusation was put.
+- **Right suspect, weak case:** right culprit, but a required link is missing. Say which question is still open (when, who, how, why), without naming the clue that would close it, and let them keep investigating.
 - **Wrong:** the wrong person. Play out the consequence the master sheet describes. Then let them keep investigating, unless the master sheet says a wrong accusation ends the game.
 
 If the player gives up, reveal the full solution and walk through the proof chain.

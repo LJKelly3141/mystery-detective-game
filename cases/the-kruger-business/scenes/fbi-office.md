@@ -7,7 +7,7 @@ The fourth floor, typewriters and cold coffee. Two desks pushed face to face: To
 ## Found by searching
 
 - **Asking Pruitt for records** gets, a day later: Stone's personnel file by way of the Post Office, Kranz's draft record once Kranz is named (at once, in Episode 6), and the 1918 change of name, but only on the Saturday of event 9, with Omaha's answer.
-- **Pruitt's file:** a copy of the inspectors' interview list and of the report on Dot, from Day 2 on.
+- **Pruitt's file:** a copy of the inspectors' interview list and of the report on Dot, from Episode 4 on. Until then they are on Fitch's desk.
 - **Tom's own drawer:** the torn half of his recusal, and Ernest's last letter.
 
 ## Objects here

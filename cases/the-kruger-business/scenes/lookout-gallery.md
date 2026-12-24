@@ -8,6 +8,7 @@ A door that looks like a cupboard, a steep stair, and then a wooden tunnel barel
 
 - **Looking around up there at all, with any light (Day 2 on):** the loose page from Greta's portfolio, against the wall near the second stair.
 - **The second stair:** leads down to the street side of the building. A man could leave this way without crossing the work floor. The dust on it is worn in the middle, as if someone does so often.
+- **Asking the man who sells papers at the corner, by the street door (Day 2 on):** a tall fellow, beautifully dressed, comes out of there some evenings with something flat under his arm. He always buys a paper and always says thank you. Which evenings? The man sells papers. He doesn't keep a diary.
 - **A folding chair and a cigar end, halfway along:** Whitcomb's.
 
 ## Objects here
@@ -16,7 +17,7 @@ A door that looks like a cupboard, a steep stair, and then a wooden tunnel barel
 
 ## Who may be here
 
-- Whitcomb, after nine at night, sitting in the dark.
+- Whitcomb, after nine at night, sitting in the dark. Stone's key is lent for the day, so in Episodes 1 and 2 nobody can get up there at night. From Episode 3, Stone lends it for as long as Tom likes.
 
 ## Exits
 

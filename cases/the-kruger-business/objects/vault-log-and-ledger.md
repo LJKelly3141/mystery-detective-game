@@ -11,11 +11,11 @@ Two bound books in the same neat hand. One says when the vault was locked and by
 ## On close examination
 
 - **The log:** "Locked 10:00 p.m., C. Lindquist," for Day 0. The ink matches the next morning's entries and not the evening's.
-- **The ledger:** the sealed envelope went in at **1 pound 5 ounces**. That is everything Greta weighed, torn wrapper and all, plus the new envelope around it.
+- **The ledger:** "In, 4:40 p.m. Out, 8:15 a.m., F. Whitcomb. One envelope, sealed, containing papers and original wrapper. **1 pound 5 ounces.**" Read the whole entry to the player, the original wrapper included. That is everything Greta weighed, torn wrapper and all, plus the new envelope around it.
 
 ## Unlocked by
 
-Nothing for either book. The ledger means something only after the player has seen the wrapper.
+Nothing for either book. The ledger means something only after the player has seen the wrapper, or has the Army's weight from Brandt.
 
 ## Link to the crime
 
