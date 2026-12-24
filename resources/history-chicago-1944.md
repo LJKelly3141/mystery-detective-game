@@ -117,15 +117,45 @@ Research for case 01: where a sleeper agent could realistically be placed to lea
 
 ## Anzio and death notices (checked 2026-12-23)
 
-All of this was seen only as search extracts, not on the pages themselves.
+Seen only as search extracts, except where marked "page read."
 
 - **Anzio:** the Allies landed on 22 January 1944 and were held on the beachhead until the breakout of 23 to 25 May. The U.S. 3rd Infantry Division fought there. After the German attack of 28 February to 3 March, the front was static until May. (U.S. Army, *Anzio Beachhead*, on HyperWar; Wikipedia)
 - **Death notices:** the War Department informed families by telegram and followed with a letter. Some families were first told "missing" and learned of the death weeks or months later. (Bataan Project soldier biographies)
 - **How long it took:** a British answer in Parliament in July 1944 gave about 14 days for casualties in Italy. No American figure found.
 - **For the story:** a death in mid to late March would fit a telegram in early to mid April. That is an inference from the British figure.
 
+- **The 3rd Infantry Division** was replaced by the 34th and moved to reserve beginning 28 March, after 67 days in the line. Easter was 9 April 1944. (dogfacesoldier.org; page read)
+
+## The penalty for espionage (checked 2026-12-23)
+
+- The Espionage Act of 1917, section 2(a): passing defense information to a foreign government "in time of war shall be punished by death or by imprisonment for not more than thirty years." (Wikisource, 40 Stat. 217; page read)
+
+## Gasoline rationing in spring 1944 (checked 2026-12-23)
+
+- **Rations:** A coupons gave most motorists 3 gallons a week, cut to 2 on 22 March 1944. B gave 8. R, for farm vehicles off the highway, was unlimited. (Sarah Sundin; page read) Two gallons was reckoned as about 30 miles. (search extract)
+- **License numbers:** drivers had to write their license number on each coupon, and enforcement agents could check the numbers. (Office of War Information, October 1943; page read)
+- **Serial numbers:** from 1 March 1944, B and C coupons carried serial numbers so stolen and counterfeit ones could be traced. (The Automobile and American Life; page read)
+- **Not found:** a documented case traced this way, or whether A coupons were also numbered.
+
+## Johnsburg, McHenry County (checked 2026-12-23)
+
+- Settled in 1841 by families from the Eifel region of Germany. (Wikipedia; page read) An old local index calls it the most pronounced German colony in the county. (search extract)
+- The distance to the Chicago post office is an estimate from map coordinates, not a road distance.
+
+## Chicago to New Orleans in 1944 (checked 2026-12-23)
+
+- The *Panama Limited* left Chicago at 3:15 p.m. and reached New Orleans at 9:15 a.m. (August 1944 timetable, Streamliner Schedules; search extract) Not checked for April.
+- **Not found:** the New Orleans censor station's hours, its rules for releasing mail to a postal inspector, or how long an Army flight from Chicago took.
+
 ## Sources
 
+- [Espionage Act of 1917 (Wikisource)](https://en.wikisource.org/wiki/Espionage_Act_of_1917)
+- [Gasoline rationing in World War II (Sarah Sundin)](https://www.sarahsundin.com/make-it-do-gasoline-rationing-in-world-war-ii-2/)
+- [Civilian Gasoline Supply, Office of War Information, 1943 (Univ. of Nebraska)](https://plainshumanities.unl.edu/homefront/homefront.docs.0015.html)
+- [The black market in gasoline during WWII (The Automobile and American Life)](https://automobileandamericanlife.blogspot.com/2009/10/blackmarket-in-gasoline-during-wwii-gas.html)
+- [Johnsburg, Illinois (Wikipedia)](https://en.wikipedia.org/wiki/Johnsburg,_Illinois)
+- [Panama Limited, August 1944 (Streamliner Schedules)](https://www.streamlinerschedules.com/concourse/track5/panamaltd194408.html)
+- [3rd Infantry Division at Anzio, Easter 1944 (dogfacesoldier.org)](http://www.dogfacesoldier.org/anzio/anzio-24.htm)
 - [Anzio Beachhead, American Forces in Action (HyperWar)](https://www.ibiblio.org/hyperwar/USA/USA-A-Anzio)
 - [Anzio landing (Wikipedia)](https://en.wikipedia.com/wiki/Anzio_landing)
 - [Casualties, next of kin (Hansard, 25 July 1944)](https://api.parliament.uk/historic-hansard/written-answers/1944/jul/25/casualties-information-next-of-kin)

@@ -171,7 +171,30 @@ Replaces the rescue at the New Orleans ship as the main line. Earlier passages a
 
 **Also decided 2026-12-23: Pruitt stays in Chicago, guards Greta and gets Hedwig's confession.** Stone, as an inspector on the case, can ask to question Greta in custody; Pruitt keeps him away with paperwork and procedure. When Tom flies south, Pruitt stays behind and gets the confession, so the two halves of the proof arrive together: Stone's signature from New Orleans and Hedwig's confession from Chicago. Possible scene: before Dot wakes, Stone asks politely to see the prisoner, and Pruitt turns him down on a technicality without knowing who he's talking to.
 
-To check: the wartime penalty for espionage; what access a postal inspector had to mail held by the censors.
+### Choices made on Logan's go-ahead (2026-12-23)
+
+Logan said to make these and record them. He can overturn any of them. Where one settles a "Proposed" or "Still open" note elsewhere in this file, this list governs.
+
+- **The portfolio** is found at the farmhouse and the Bureau takes it. Its few microdots make Greta look guiltier, and they tell Tom the missing portrait must carry the rest.
+- **The calendar:** Day 0 is Monday, 27 March; the story ends in New Orleans on Sunday, 16 April. See `case-01-timeline.md`.
+- **Ernest** is killed on 25 March 1944 with the 3rd Infantry Division, three days before it began coming out of the line. The telegram arrives on 8 April, the day before Easter.
+- **The farmhouse** is outside Johnsburg, in McHenry County, a real village with old German roots. The farm is invented. In a straight line it is roughly 45 miles from the post office, so a round trip is at least 90.
+- **The coupons:** the basic ration was cut to 2 gallons a week on 22 March, about 30 miles of driving. Kranz buys stolen B coupons. Since 1 March these carry serial numbers, and he has to write a license number on each one. The trail: serial numbers on the stolen list, a filling station near Johnsburg, and his license plate. The Brauers could buy farm gasoline freely, but Stone forbids it, because a jump in their use would be noticed.
+- **Pruitt spots that the gasoline numbers don't add up.**
+- **The false suspects' names:** Clara Lindquist, the registry supervisor, and Frank Whitcomb, the senior inspector. See `resources/names-case-01.md`.
+- **"Agent Garrity":** in front of others Greta has to call Tom that. A slip to "Thomas" would expose them.
+- **Stone does not send an anonymous tip about Tom.** It would invite the question of how he knew, and the answer is the portrait.
+- **Stone chose that ship so he could leave on it,** which is why the letter goes by sea. He uses his badge to get the letter from the censors.
+- **Hedwig confirms the letter later,** for players who miss the half-burned draft.
+- **The letter is addressed to "cousins"** in Buenos Aires, a mail drop. Greta does write to cousins, which is why it looks natural.
+
+Left for Logan: the confrontation at the docks, the case name, the repo name and the rewrite of the narrative's ending.
+
+**Weakest points:**
+- Stone gets the letter because it is Sunday and no one with authority is at the censor station until he is already at the door.
+- Chicago had its own censor station, so the story needs a reason the letter is examined in New Orleans.
+
+Checked 2026-12-23: the wartime penalty for espionage (death, or up to 30 years) and gasoline rationing. Not found: whether a postal inspector could take mail held by the censors. The story already allows for trickery if the rules forbade it. See `resources/history-chicago-1944.md`.
 
 **Open questions:**
 - To check: 1940s Army induction medical standards for an old lung wound.

@@ -42,3 +42,14 @@ None of these surnames appears among the real Duquesne or Pastorius agents.
 - Lincoln Square as the German North Side neighborhood for Hartwig's studio needs a source (Encyclopedia of Chicago).
 - Brauer, Hartwig and Kranz are not on the top-ranked surname list; frequency not verified beyond being recognizably German.
 -->
+
+## Names chosen for the false suspects (2026-12-23)
+
+| Role | Name | Born | Basis |
+|---|---|---|---|
+| Registry supervisor | Clara Lindquist | 1880s | Clara is 9th among U.S. girls in the 1880s. Lindquist is a Swedish surname, chosen for variety in the cast. |
+| Senior inspector | Frank Whitcomb | 1880s | Frank is 6th among U.S. boys in the 1880s. Whitcomb is an English surname. |
+
+- Source: [U.S. Social Security Administration, top names of the 1880s](https://www.ssa.gov/oact/babynames/decades/names1880s.html)
+- One web search found no real Chicago postal inspector named Whitcomb. Lindquist was not checked.
+- Not verified: how common either surname was in Chicago, or whether a woman held the registry supervisor's job in 1944.
