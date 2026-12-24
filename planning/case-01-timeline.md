@@ -15,8 +15,9 @@ Dates are written relative to **Day 0**, the day the envelope splits open, in la
 | 1880s | Greta's grandparents emigrate from northeast Germany to Chicago. | D |
 | c. 1912 | Tom and Ernest Garrity born, twins, Irish-American. | D (year from "early 30s") |
 | c. 1916 to 1919 | Greta Kruger born in Chicago, a natural-born citizen. | D (from "mid to late 20s") |
-| Their boyhood | The Garritys' mother dies. Their father is also dead by 1944, so Ernest is Tom's only family. When and how the father died is open. | D / ? |
+| Their boyhood | The Garritys' mother dies. Their father is also dead by 1944, so Ernest is Tom's only family. | D |
 | 1935 | Tom (born 1912) joins the FBI at 23, with the law degree Hoover required. DECIDED 2026-12-15. | D |
+| Mid-1930s | The Garritys' father dies of an illness, soon after Tom joins the Bureau. Ernest is with him at the end; Tom is away on a case. DECIDED 2026-12-23. | D |
 | 1937 | A bank robber shoots Tom through the left lung during a raid. He recovers well enough to keep his job. DECIDED 2026-12-15. | D |
 | 1930s | The future spy, who had lived in America for years, returns to Germany, is trained by German military intelligence in Hamburg, and is sent back before the war with an American accent, good papers and orders to get a government job and wait. Back in the U.S. by 1939 (DECIDED 2026-12-15). | D |
 | c. 1940 to 1943 | The spy joins the Post Office, first as a clerk (DECIDED 2026-12-15), and is appointed a postal inspector in 1943 amid the wartime turnover. The ring (four to six) gathers around a farmhouse north of Chicago. DECIDED 2026-12-15: a capable, well-trained sleeper cell, kept quiet and waiting; this is the biggest thing they have ever had. Their mistakes come from having to improvise on a job they did not plan, not from incompetence. | D |
@@ -113,7 +114,7 @@ Proposed, not decided: events 1 to 5 can be explored in almost any order; events
 4. **When the friend talks to the spy:** before Day 0 or after. DECIDED 2026-12-13: after, during his witness interviews. If before, the spy may already know her boyfriend is FBI.
 5. **Does the ring know Tom is FBI?** If they learn it mid-game, that is a dangerous turn. DECIDED 2026-12-15: they know he is FBI as soon as he starts investigating the incident (Stone, as the inspector on the case, sees him on it). Stone does not connect the agent to Greta's "Tom" until the turning point near the climax.
 6. **Ernest's service and death:** branch, theater and date. DECIDED 2026-12-23: infantry, killed at Anzio. Exact date and unit are open.
-7. **The father:** when and how he died.
+7. **The father:** when and how he died. DECIDED 2026-12-23: of an illness in the mid-1930s, with Ernest there and Tom away on a case.
 8. **The ring's members** and their mistakes; **the Army officer**, **the partner** and **the best friend** need names.
 9. **Where the letter is intercepted** in the best ending, and how 1940s communications reach it in time. DECIDED 2026-12-23: on Stone, at the New Orleans docks, after the scene at the censor station. Why a phone call does not stop him first (DECIDED 2026-12-23): Pruitt's call about the letter is what puts it in Stone's hands. How Tom learns of the letter (DECIDED 2026-12-23): a half-burned draft at the farmhouse.
 10. **Lesser endings**, when the player catches only the letter or only Greta. DECIDED 2026-12-23: no lesser endings. Reaching the farmhouse too late, or letting Stone get away with the letter, sends the player back to a checkpoint. Running out of time depends on key decisions from event 6 onward, not a story clock (DECIDED 2026-12-23). Still open: the list of those decisions.
