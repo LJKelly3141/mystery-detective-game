@@ -90,13 +90,15 @@ Proposed, not decided: events 1 to 5 can be explored in almost any order; events
 
 ## The ending (best outcome)
 
-**Being reworked (2026-12-23).** The rows below were written when Greta was to be rescued at the ship. She is now found at the farmhouse, so the rows about reaching her in New Orleans no longer hold for the main line. DECIDED 2026-12-23: the final race still ends in New Orleans, but for the letter: Tom flies down on Brandt's airplane to find it before the ship sails. DECIDED 2026-12-23: Stone runs to New Orleans once Dot wakes and his cover is gone, and Tom faces him there. The rest is open; see gap 11.
+**Being reworked (2026-12-23).** The rows below were written when Greta was to be rescued at the ship. She is now found at the farmhouse, so the rows about reaching her in New Orleans no longer hold for the main line. DECIDED 2026-12-23: the final race still ends in New Orleans, but for the letter: Tom flies down on Brandt's airplane to find it before the ship sails. DECIDED 2026-12-23: Stone runs to New Orleans once Dot wakes and his cover is gone, and Tom faces him there. DECIDED 2026-12-23: Tom catches the letter on Stone at the docks. The rest is open; see gap 11.
 
 | When | What happened | Tag |
 |------|---------------|-----|
-| Final day | Tom's partner wires or phones ahead to intercept the letter with the microdots. | D |
+| Final day | Tom's partner wires or phones ahead to intercept the letter with the microdots. (Needs rework 2026-12-23: Stone gets the letter first.) | D / ? |
 | Final day | The Army officer, now an ally, gets Tom onto a military aircraft to New Orleans. | D |
-| Final day | Tom reaches Greta and the portfolio before the ship sails. | D |
+| Final day | At the censor station, the censor recognizes Tom from the portrait and says a postal inspector has already signed for the letter (DECIDED 2026-12-23). | D |
+| Final day | Tom catches Stone at the docks with the letter on him, before he can board (DECIDED 2026-12-23). | D |
+| Final day | SUPERSEDED 2026-12-23 for the main line: Tom reaches Greta and the portfolio before the ship sails. | D |
 | After | The case is buried in secret files. The record says the Chicago scare was carelessness, not espionage. | D (history as cover-up) |
 | 6 June 1944 | D-Day. | History |
 
@@ -110,7 +112,7 @@ Proposed, not decided: events 1 to 5 can be explored in almost any order; events
 6. **Ernest's service and death:** branch, theater and date.
 7. **The father:** when and how he died.
 8. **The ring's members** and their mistakes; **the Army officer**, **the partner** and **the best friend** need names.
-9. **Where the letter is intercepted** in the best ending, and how 1940s communications reach it in time.
+9. **Where the letter is intercepted** in the best ending, and how 1940s communications reach it in time. DECIDED 2026-12-23: on Stone, at the New Orleans docks, after the scene at the censor station. Still open: why a phone call from Chicago does not stop him first.
 10. **Lesser endings**, when the player catches only the letter or only Greta. Proposed 2026-12-23, not decided: if Tom reaches the farmhouse too late, Greta is already on her way to New Orleans.
 11. **The endgame after the farmhouse** (opened 2026-12-23): New Orleans is DECIDED, with the letter leaving from there by sea (route plausible, not proven; see `resources/history-chicago-1944.md`). Stone running there and facing Tom is DECIDED. Still open: how the confrontation plays out, what Pruitt does (proposed: he keeps Greta safe in custody, including from Stone), what happens to the portfolio, and how Brandt helps.
 12. **The order of the Day ? rows.** DECIDED 2026-12-23: see the numbered list at the top of "The investigation." Exact days are still open.

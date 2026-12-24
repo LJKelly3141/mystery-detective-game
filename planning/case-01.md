@@ -148,6 +148,8 @@ Replaces the rescue at the New Orleans ship as the main line. Earlier passages a
 
 **Also decided 2026-12-23:** Stone runs to New Orleans once Dot wakes and his cover is gone, and Tom faces him there. Proposed, not decided: he uses his inspector's badge to try to get the letter out of the mail; he plans to leave on the same ship, and chose it for that reason, which would explain why the letter goes by sea; Tom's lung means he has to outthink Stone, not outrun him.
 
+**Also decided 2026-12-23: Tom catches the letter on Stone at the docks.** Just before, at the censor station, the censor recognizes Tom from the portrait ("It's you") and tells him a postal inspector signed for the letter an hour ago. The portrait that let Stone recognize Tom now tells Tom that Stone has the letter. If the rules barred an inspector from taking it, Stone gets it by trickery.
+
 To check: the wartime penalty for espionage; what access a postal inspector had to mail held by the censors.
 
 **Open questions:**
